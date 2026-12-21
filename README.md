@@ -18,6 +18,10 @@ podkladu pro externí experty, potvrzeno 30. 11. 2026).
 alkohol (2 modeloví uživatelé) · kokain · kratom (2 modely) · kava kava ·
 THC-P · kannabihexol (THCH) · THCB — celkem 9 hodnocení.
 
+## Jazyk stránky
+
+HTML artefakt (`index.html`) je lokalizován do češtiny (včetně popisků a doporučení); doslovné citace zdrojů (věty z abstraktů s PMID, termíny MedDRA, názvy studií) zůstávají v angličtině. Soubory `findings/*.json` jsou strojový zdroj v angličtině.
+
 ## Jak číst stupně
 
 Škála 1–5. Jde o **strojový návrh ke kontrole**, ne finální expertní hodnocení.
