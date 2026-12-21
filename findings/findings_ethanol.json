@@ -539,6 +539,36 @@
                 "zdroj_evidence": "C",
                 "slozka": null,
                 "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 31214036: „Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation,…“",
+                "detail": "Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation, stimulating autophagy, modulating inflammation, reducing oxidative stress, and by inducing death of activated hepatic stellate cells. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „death“.]",
+                "zdroj": "pubmed:31214036",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "death",
+                "dalsi_kandidati": [
+                  "popis"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31214036",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Frontiers in pharmacology",
+                  "cisla": [],
+                  "hledano_pod": "popis"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -554,19 +584,14 @@
                 "klicove_slovo": "withdrawal"
               },
               {
-                "signal": "[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“",
-                "cil": "4",
-                "klicove_slovo": "use disorder"
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
               },
               {
-                "signal": "[B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“",
-                "cil": "4",
-                "klicove_slovo": "addiction"
-              },
-              {
-                "signal": "[B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“",
-                "cil": "4",
-                "klicove_slovo": "addiction"
+                "signal": "[F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
               },
               {
                 "signal": "Legal EU-regulated production carries real quality control - but illicit/counterfeit…",
@@ -582,7 +607,7 @@
             "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (3 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Chronic hepatotoxicity — real-world vs. QSAR blind spot“ → kritérium 3; „Withdrawal severity (delirium tremens)“ → kritérium 4; „[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts…“ → kritérium 4; „[B] PMID 34836193: „These come in many different forms such…“ → kritérium 4; „[B] PMID 33042719: „A three-stage framework of addiction…“ → kritérium 4; „Legal EU-regulated production carries real quality control…“ → kritérium b; „Tier A: alcohol's association with violence, accidents and…“ → kritérium 10. Zjištění: Tier B/near-A: human oral LD50 ~7,060 mg/kg is independently corroborated across… (závažnost 4) — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Acute respiratory/CNS depression (závažnost 4) — predikce in silico, experimentální a klinické studie; FDA adverse events (FAERS) (závažnost 4) — regulační a dozorové zdroje; GABA/NMDA mechanism not detected by QSAR target panel (závažnost 3) — predikce in silico; LD50 (acute oral) (závažnost 2) — predikce in silico. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (3 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Chronic hepatotoxicity — real-world vs. QSAR blind spot“ → kritérium 3; „Withdrawal severity (delirium tremens)“ → kritérium 4; „[F] PMID 3201786: „The present investigation examined the…“ → kritérium 7; „[F] PMID 1511230: „In a longitudinal component of the…“ → kritérium 7; „Legal EU-regulated production carries real quality control…“ → kritérium b; „Tier A: alcohol's association with violence, accidents and…“ → kritérium 10. Zjištění: Tier B/near-A: human oral LD50 ~7,060 mg/kg is independently corroborated across… (závažnost 4) — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Acute respiratory/CNS depression (závažnost 4) — predikce in silico, experimentální a klinické studie; FDA adverse events (FAERS) (závažnost 4) — regulační a dozorové zdroje; GABA/NMDA mechanism not detected by QSAR target panel (závažnost 3) — predikce in silico; LD50 (acute oral) (závažnost 2) — predikce in silico; [B] PMID 31214036: „Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
           },
           {
             "c": "2",
@@ -662,6 +687,36 @@
                 "ucel": ""
               },
               {
+                "signal": "[F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“",
+                "detail": "Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an abnormal tone examination. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „prenatal“.]",
+                "zdroj": "pubmed:10878153",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "prenatal",
+                "dalsi_kandidati": [
+                  "7"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "10878153",
+                  "tier": "F",
+                  "rok": "2000",
+                  "journal": "Pediatrics",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic…",
                 "detail": "Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic weight-of-evidence review - causally linked to cancers of oral cavity, pharynx, larynx, oesophagus, liver, colorectum, and breast.",
                 "zdroj": "panel_matrix (ručně ověřeno)",
@@ -719,11 +774,17 @@
               }
             ],
             "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+                "cil": "b",
+                "klicove_slovo": "transmission"
+              }
+            ],
             "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit. Zjištění: Carcinogenicity (IARC Group 1) (závažnost 4) — experimentální a klinické studie, epidemiologické studie, predikce in silico; AMES mutagenicity: Negative (pkCSM). 0 PAINS/Brenk structural alerts — a simple, — typ evidence k určení [uklidňující zjištění]; WHO-IARC automated check — false negative (corrected here) — typ evidence k určení [datová mezera]; Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Tier A: fetal alcohol spectrum disorder is one of the most thoroughly documented… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 42652792: „The real clinical picture of children…“ → kritérium b. Zjištění: Carcinogenicity (IARC Group 1) (závažnost 4) — experimentální a klinické studie, epidemiologické studie, predikce in silico; AMES mutagenicity: Negative (pkCSM). 0 PAINS/Brenk structural alerts — a simple, — typ evidence k určení [uklidňující zjištění]; WHO-IARC automated check — false negative (corrected here) — typ evidence k určení [datová mezera]; [F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Tier A: fetal alcohol spectrum disorder is one of the most thoroughly documented… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
           },
           {
             "c": "3",
@@ -765,9 +826,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 7595179: „Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been…“",
-                "detail": "Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been promising, and encourage further studies aimed at elucidating potential risks in relation to potential improvement of quality of life and, perhaps, longevity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „hormonal“.]",
-                "zdroj": "pubmed:7595179",
+                "signal": "[B] PMID 40411688: „Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked…“",
+                "detail": "Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked to potential health benefits including improved digestive health, enhanced immune function, and antioxidant activity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+                "zdroj": "pubmed:40411688",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -777,17 +838,16 @@
                   "neurceno"
                 ],
                 "cil": "3",
-                "klicove_slovo": "hormonal",
+                "klicove_slovo": "immun",
                 "dalsi_kandidati": [
-                  "K3",
-                  "K4"
+                  "popis"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "7595179",
+                  "pmid": "40411688",
                   "tier": "B",
-                  "rok": "1995",
-                  "journal": "Journal of internal medicine",
+                  "rok": "2025",
+                  "journal": "Current nutrition reports",
                   "cisla": [],
                   "hledano_pod": "K4"
                 },
@@ -796,9 +856,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 33417072: „The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and…“",
-                "detail": "The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and renal elimination processes. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „renal“.]",
-                "zdroj": "pubmed:33417072",
+                "signal": "[B] PMID 17554232: „Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein…“",
+                "detail": "Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein metabolism, this being the main cause of atherosclerotic changes in cardiovascular diseases. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „cardiovascular“.]",
+                "zdroj": "pubmed:17554232",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -808,18 +868,48 @@
                   "neurceno"
                 ],
                 "cil": "3",
-                "klicove_slovo": "renal",
+                "klicove_slovo": "cardiovascular",
                 "dalsi_kandidati": [
                   "popis"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "33417072",
+                  "pmid": "17554232",
                   "tier": "B",
-                  "rok": "2021",
-                  "journal": "The AAPS journal",
+                  "rok": "2007",
+                  "journal": "Postepy higieny i medycyny doswiadczalnej (Online)",
                   "cisla": [],
-                  "hledano_pod": "popis"
+                  "hledano_pod": "K4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 31214036: „Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex…“",
+                "detail": "Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex immunomodulatory, antioxidant, anxiolytic, and antiepileptic properties. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+                "zdroj": "pubmed:31214036",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "immun",
+                "dalsi_kandidati": [
+                  "K4"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31214036",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Frontiers in pharmacology",
+                  "cisla": [],
+                  "hledano_pod": "K4"
                 },
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
@@ -832,6 +922,16 @@
               "QSAR chronic-exposure blind spot"
             ],
             "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
+                "cil": "4",
+                "klicove_slovo": "dependence"
+              },
+              {
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
+              },
               {
                 "signal": "Tier A: one of the leading global causes of liver disease and a well-documented cause of…",
                 "cil": "6",
@@ -846,7 +946,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Older epidemiology suggested cardiovascular benefit from light drinking; substantially… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“]; [B] PMID 7595179: „Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33417072: „The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Older epidemiology suggested cardiovascular benefit from light drinking; substantially… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“]; [B] PMID 40411688: „Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 17554232: „Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31214036: „Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "4",
@@ -860,9 +960,70 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“",
-                "detail": "Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually in the United States. [čísla ve větě: 140,000 deaths]",
-                "zdroj": "pubmed:38261428",
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
+                "detail": "Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is ethanol's actions in the brain that explain (1) acute ethanol-related behavioral changes, such as stimulant followed by depressant effects, and (2) chronic changes in behavior, including escalated use, tolerance, compulsive seeking, and dependence.",
+                "zdroj": "pubmed:29268093",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [
+                  "6",
+                  "3"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "29268093",
+                  "tier": "B",
+                  "rok": "2017",
+                  "journal": "Neuron",
+                  "cisla": [],
+                  "hledano_pod": "4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“",
+                "detail": "Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic alkalosis (owing to vomiting) and respiratory alkalosis (owing to pain or delirium tremens).",
+                "zdroj": "pubmed:8325283",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "delirium tremens",
+                "dalsi_kandidati": [
+                  "5"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "8325283",
+                  "tier": "B",
+                  "rok": "1993",
+                  "journal": "Endocrinology and metabolism clinics of North America",
+                  "cisla": [],
+                  "hledano_pod": "4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“",
+                "detail": "Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive function leading to excessive consumption of alcohol, despite negative health and social consequences and feelings of withdrawal when access to alcohol is prevented. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
+                "zdroj": "pubmed:35625928",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -874,167 +1035,18 @@
                 "cil": "4",
                 "klicove_slovo": "use disorder",
                 "dalsi_kandidati": [
-                  "1"
+                  "6"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "38261428",
+                  "pmid": "35625928",
                   "tier": "B",
-                  "rok": "2024",
-                  "journal": "Annual review of pharmacology and toxicology",
-                  "cisla": [
-                    "140,000 deaths"
-                  ],
-                  "hledano_pod": "4"
+                  "rok": "2022",
+                  "journal": "Biomedicines",
+                  "cisla": [],
+                  "hledano_pod": "7"
                 },
                 "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“",
-                "detail": "These come in many different forms such as the consequences of damage during intoxication, e.g., from falls and fights, damage from withdrawal, damage from the toxicity of alcohol and its metabolites and altered brain structure and function with implications for behavioral processes such as craving and addiction.",
-                "zdroj": "pubmed:34836193",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [
-                  "1"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "34836193",
-                  "tier": "B",
-                  "rok": "2021",
-                  "journal": "Nutrients",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 18654058: „Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive…“",
-                "detail": "Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive uncontrolled substance use despite physical, psychological, or social consequences.",
-                "zdroj": "pubmed:18654058",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "dependence",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "18654058",
-                  "tier": "B",
-                  "rok": "2008",
-                  "journal": "Postgraduate medicine",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[A] PMID 36884150: „In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological…“",
-                "detail": "In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological gambling was renamed \"gambling disorder\" and moved to the Substance-Related and Addiction Disorders chapter to acknowledge that research suggests that pathological gambling and alcohol and drug addiction are related.",
-                "zdroj": "pubmed:36884150",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "36884150",
-                  "tier": "A",
-                  "rok": "2023",
-                  "journal": "Journal of gambling studies",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "A",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“",
-                "detail": "A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect; preoccupation/anticipation) has been useful for conceptualizing the complexities of AUD and other addictions.",
-                "zdroj": "pubmed:33042719",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [
-                  "1"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "33042719",
-                  "tier": "B",
-                  "rok": "2020",
-                  "journal": "Alcohol research : current reviews",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
-                "detail": "The odds of most psychiatric disorders studied were significantly increased in PWE compared with those without epilepsy, including anxiety (odds ratio [OR], 2.11; 95% CI, 1.73-2.58); depression (OR, 2.45; 95% CI, 1.94-3.09); bipolar disorder (OR, 3.12; 95% CI, 2.23-4.36); suicidal ideation (OR, 2.25; 95% CI, 1.75-2.88) but not suicide attempt (OR, 3.17; 95% CI, 0.49-20.46); psychotic disorder (OR, 3.98; 95% CI, 2.57-6.15); schizophrenia (OR, 3.72; 95% CI, 2.44-5.67); obsessive-compulsive disorder (OR, 2.71; 95% CI, 1.76-4.15); posttraumatic stress disorder (OR, 1.76; 95% CI, 1.14-2.73); eating disorders (OR, 1.87; 95% CI, 1.73-2.01); alcohol misuse (OR, 3.64; 95% CI, 2.27-5.83) and alcohol dependence (OR, 4.94; 95% CI, 3.50-6.96) but not alcohol abuse (OR, 2.10; 95% CI, 0.60-7.37); substance use disorder (OR, 2.75; 95% CI, 1.61-4.72); autism spectrum disorder (OR, 10.67; 95% CI, 6.35-17.91); and attention-deficit/hyperactivity disorder (OR, 3.93; 95% CI, 3.80-4.08). [Hledáno pod kritérium 5 — Akutní psychiatrická toxicita, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
-                "zdroj": "pubmed:39585664",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "4",
-                "klicove_slovo": "dependence",
-                "dalsi_kandidati": [
-                  "6",
-                  "5"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "39585664",
-                  "tier": "A",
-                  "rok": "2025",
-                  "journal": "JAMA neurology",
-                  "cisla": [],
-                  "hledano_pod": "5"
-                },
-                "zdroj_evidence": "A",
                 "slozka": null,
                 "ucel": ""
               }
@@ -1047,7 +1059,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 18654058: „Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 36884150: „In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "5",
@@ -1056,39 +1068,10 @@
             "model": "socialni",
             "stupen": null,
             "znacka": "",
-            "jistota": 2,
-            "rozliseni_modelu": "nerozlišeno v datech",
+            "jistota": null,
+            "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [
-              {
-                "signal": "[A] PMID 31618428: „Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as…“",
-                "detail": "Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as schizophrenia.",
-                "zdroj": "pubmed:31618428",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "5",
-                "klicove_slovo": "substance-induced psychos",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "31618428",
-                  "tier": "A",
-                  "rok": "2020",
-                  "journal": "Schizophrenia bulletin",
-                  "cisla": [],
-                  "hledano_pod": "5"
-                },
-                "zdroj_evidence": "A",
-                "slozka": null,
-                "ucel": ""
-              }
-            ],
+            "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
@@ -1097,15 +1080,15 @@
                 "klicove_slovo": "withdrawal"
               },
               {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
+                "signal": "[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“",
                 "cil": "4",
-                "klicove_slovo": "dependence"
+                "klicove_slovo": "delirium tremens"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [A] PMID 31618428: „Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]."
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 2 položky evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „Withdrawal severity (delirium tremens)“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „withdrawal“); „[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are…“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „delirium tremens“). Hranici je potřeba rozhodnout ručně."
           },
           {
             "c": "6",
@@ -1118,36 +1101,6 @@
             "rozliseni_modelu": "nerozlišeno v datech",
             "opora_typ": null,
             "polozky": [
-              {
-                "signal": "[B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“",
-                "detail": "This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating behavior, psychological conflicts, fluency in talk, social anxiety, violent crimes and the interaction of alcohol and social norms. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
-                "zdroj": "pubmed:9852367",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "6",
-                "klicove_slovo": "anxiety",
-                "dalsi_kandidati": [
-                  "9"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "9852367",
-                  "tier": "B",
-                  "rok": "1998",
-                  "journal": "European addiction research",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
               {
                 "signal": "Tier A: one of the leading global causes of liver disease and a well-documented cause of…",
                 "detail": "Tier A: one of the leading global causes of liver disease and a well-documented cause of neurological damage (Wernicke-Korsakoff syndrome) - though this profile's own QSAR tools miss both entirely (acute single-dose models can't see chronic-exposure damage).",
@@ -1226,20 +1179,20 @@
                 "klicove_slovo": "chronic"
               },
               {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
                 "cil": "4",
                 "klicove_slovo": "dependence"
               },
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
+                "signal": "[B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“",
+                "cil": "4",
+                "klicove_slovo": "use disorder"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A: one of the leading global causes of liver disease and a well-documented cause of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Not a gap here, unlike every other substance in this register: alcohol's association with… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Tier A: one of the leading global causes of liver disease and a well-documented cause of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Not a gap here, unlike every other substance in this register: alcohol's association with… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
           },
           {
             "c": "7",
@@ -1253,9 +1206,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[B] PMID 16926658: „The problem of poverty leads to increased use of both legal and illegal drugs.“",
-                "detail": "The problem of poverty leads to increased use of both legal and illegal drugs.",
-                "zdroj": "pubmed:16926658",
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "detail": "The present investigation examined the temporal relationships between changes in coronary artery heart disease (CAHD) mortality rates from whites (1938-1980) and changes in national measures of dietary elements, tobacco consumption, alcohol consumption, and unemployment.",
+                "zdroj": "pubmed:3201786",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1265,41 +1218,114 @@
                   "neurceno"
                 ],
                 "cil": "7",
-                "klicove_slovo": "poverty",
-                "dalsi_kandidati": [],
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [
+                  "1",
+                  "3"
+                ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "16926658",
-                  "tier": "B",
-                  "rok": "2006",
-                  "journal": "European journal of cardiovascular prevention and rehabilitation : official journal of the European Society of Cardiology, Working Groups on Epidemiology & Prevention and Cardiac Rehabilitation and Exercise Physiology",
+                  "pmid": "3201786",
+                  "tier": "F",
+                  "rok": "1988",
+                  "journal": "The Yale journal of biology and medicine",
                   "cisla": [],
                   "hledano_pod": "7"
                 },
                 "zdroj_evidence": "neurceno",
-                "slozka": null,
+                "slozka": "7a",
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“",
+                "detail": "In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was assessed during 1984-90, and also the association between previous experience of unemployment and high alcohol consumption.",
+                "zdroj": "pubmed:1511230",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [
+                  "1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "1511230",
+                  "tier": "F",
+                  "rok": "1992",
+                  "journal": "British journal of addiction",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "A",
+                "slozka": "7a",
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 15770116: „As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public…“",
+                "detail": "As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public assistance for housing, and to be unemployed.",
+                "zdroj": "pubmed:15770116",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "15770116",
+                  "tier": "F",
+                  "rok": "2005",
+                  "journal": "Alcoholism, clinical and experimental research",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
                 "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
+                "signal": "[F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“",
+                "cil": "2",
+                "klicove_slovo": "prenatal"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[A] PMID 31904248: „Results also showed that…“ → b.Zjištění: [B] PMID 16926658: „The problem of poverty leads to increased use of both legal and illegal drugs.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje A/C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[F] PMID 10878153: „Race, ethanol exposure, prenatal care,…“ → 2.Zjištění: [F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“ — rutinní statistiky a registry [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 15770116: „As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
+              "A",
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": [
+                  "A"
+                ]
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -1314,11 +1340,17 @@
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+                "cil": "b",
+                "klicove_slovo": "transmission"
+              }
+            ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[B] PMID 42652792: „The real clinical picture of children…“ → b.Zjištění: .",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
@@ -1340,9 +1372,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[B] PMID 34444939: „The review summarises evidence for pharmacological and physiological effects that support postulated causal…“",
-                "detail": "The review summarises evidence for pharmacological and physiological effects that support postulated causal pathways, highlights findings and knowledge gaps relevant to specific forms of injury (i.e., violence, suicide and self-harm, road injury, falls, burns, workplace injuries) and lays out options for evidence-based prevention.",
-                "zdroj": "pubmed:34444939",
+                "signal": "[B] PMID 31858579: „There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly…“",
+                "detail": "There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly reported.",
+                "zdroj": "pubmed:31858579",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1352,42 +1384,14 @@
                   "neurceno"
                 ],
                 "cil": "9",
-                "klicove_slovo": "violence",
+                "klicove_slovo": "assault",
                 "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "34444939",
-                  "tier": "B",
-                  "rok": "2021",
-                  "journal": "Nutrients",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 30612261: „Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this…“",
-                "detail": "Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this way.",
-                "zdroj": "pubmed:30612261",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "9",
-                "klicove_slovo": "homicide",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "30612261",
+                  "pmid": "31858579",
                   "tier": "B",
                   "rok": "2019",
-                  "journal": "Forensic science, medicine, and pathology",
+                  "journal": "European review for medical and pharmacological sciences",
                   "cisla": [],
                   "hledano_pod": "9"
                 },
@@ -1399,16 +1403,6 @@
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
-              },
-              {
-                "signal": "[B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“",
-                "cil": "6",
-                "klicove_slovo": "anxiety"
-              },
-              {
                 "signal": "Tier A: alcohol's association with violence, accidents and drink-driving fatalities is…",
                 "cil": "10",
                 "klicove_slovo": "driving"
@@ -1417,7 +1411,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 34444939: „The review summarises evidence for pharmacological and physiological effects that support postulated causal…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 30612261: „Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 31858579: „There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "10",
@@ -1580,6 +1574,36 @@
                 "zdroj_evidence": "C",
                 "slozka": null,
                 "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 31214036: „Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation,…“",
+                "detail": "Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation, stimulating autophagy, modulating inflammation, reducing oxidative stress, and by inducing death of activated hepatic stellate cells. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „death“.]",
+                "zdroj": "pubmed:31214036",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "death",
+                "dalsi_kandidati": [
+                  "popis"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31214036",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Frontiers in pharmacology",
+                  "cisla": [],
+                  "hledano_pod": "popis"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [
@@ -1597,19 +1621,14 @@
                 "klicove_slovo": "withdrawal"
               },
               {
-                "signal": "[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“",
-                "cil": "4",
-                "klicove_slovo": "use disorder"
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
               },
               {
-                "signal": "[B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“",
-                "cil": "4",
-                "klicove_slovo": "addiction"
-              },
-              {
-                "signal": "[B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“",
-                "cil": "4",
-                "klicove_slovo": "addiction"
+                "signal": "[F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
               },
               {
                 "signal": "Legal EU-regulated production carries real quality control - but illicit/counterfeit…",
@@ -1625,7 +1644,7 @@
             "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; evidence v počtu 1 položka se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Chronic hepatotoxicity — real-world vs. QSAR blind spot“ → kritérium 3; „Withdrawal severity (delirium tremens)“ → kritérium 4; „[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts…“ → kritérium 4; „[B] PMID 34836193: „These come in many different forms such…“ → kritérium 4; „[B] PMID 33042719: „A three-stage framework of addiction…“ → kritérium 4; „Legal EU-regulated production carries real quality control…“ → kritérium b; „Tier A: alcohol's association with violence, accidents and…“ → kritérium 10. Zjištění: Acute respiratory/CNS depression (závažnost 4) — predikce in silico, experimentální a klinické studie; FDA adverse events (FAERS) (závažnost 4) — regulační a dozorové zdroje; GABA/NMDA mechanism not detected by QSAR target panel (závažnost 3) — predikce in silico; LD50 (acute oral) (závažnost 2) — predikce in silico. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; evidence v počtu 1 položka se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Chronic hepatotoxicity — real-world vs. QSAR blind spot“ → kritérium 3; „Withdrawal severity (delirium tremens)“ → kritérium 4; „[F] PMID 3201786: „The present investigation examined the…“ → kritérium 7; „[F] PMID 1511230: „In a longitudinal component of the…“ → kritérium 7; „Legal EU-regulated production carries real quality control…“ → kritérium b; „Tier A: alcohol's association with violence, accidents and…“ → kritérium 10. Zjištění: Acute respiratory/CNS depression (závažnost 4) — predikce in silico, experimentální a klinické studie; FDA adverse events (FAERS) (závažnost 4) — regulační a dozorové zdroje; GABA/NMDA mechanism not detected by QSAR target panel (závažnost 3) — predikce in silico; LD50 (acute oral) (závažnost 2) — predikce in silico; [B] PMID 31214036: „Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
           },
           {
             "c": "2",
@@ -1705,6 +1724,36 @@
                 "ucel": ""
               },
               {
+                "signal": "[F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“",
+                "detail": "Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an abnormal tone examination. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „prenatal“.]",
+                "zdroj": "pubmed:10878153",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "prenatal",
+                "dalsi_kandidati": [
+                  "7"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "10878153",
+                  "tier": "F",
+                  "rok": "2000",
+                  "journal": "Pediatrics",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic…",
                 "detail": "Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic weight-of-evidence review - causally linked to cancers of oral cavity, pharynx, larynx, oesophagus, liver, colorectum, and breast.",
                 "zdroj": "panel_matrix (ručně ověřeno)",
@@ -1762,11 +1811,17 @@
               }
             ],
             "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+                "cil": "b",
+                "klicove_slovo": "transmission"
+              }
+            ],
             "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit. Zjištění: Carcinogenicity (IARC Group 1) (závažnost 4) — experimentální a klinické studie, epidemiologické studie, predikce in silico; AMES mutagenicity: Negative (pkCSM). 0 PAINS/Brenk structural alerts — a simple, — typ evidence k určení [uklidňující zjištění]; WHO-IARC automated check — false negative (corrected here) — typ evidence k určení [datová mezera]; Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Tier A: fetal alcohol spectrum disorder is one of the most thoroughly documented… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 42652792: „The real clinical picture of children…“ → kritérium b. Zjištění: Carcinogenicity (IARC Group 1) (závažnost 4) — experimentální a klinické studie, epidemiologické studie, predikce in silico; AMES mutagenicity: Negative (pkCSM). 0 PAINS/Brenk structural alerts — a simple, — typ evidence k určení [uklidňující zjištění]; WHO-IARC automated check — false negative (corrected here) — typ evidence k určení [datová mezera]; [F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A: IARC Group 1 carcinogen since 1988 (Monograph 44), a formal systematic… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Tier A: fetal alcohol spectrum disorder is one of the most thoroughly documented… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
           },
           {
             "c": "3",
@@ -1852,9 +1907,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 7595179: „Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been…“",
-                "detail": "Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been promising, and encourage further studies aimed at elucidating potential risks in relation to potential improvement of quality of life and, perhaps, longevity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „hormonal“.]",
-                "zdroj": "pubmed:7595179",
+                "signal": "[B] PMID 40411688: „Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked…“",
+                "detail": "Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked to potential health benefits including improved digestive health, enhanced immune function, and antioxidant activity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+                "zdroj": "pubmed:40411688",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1864,17 +1919,16 @@
                   "neurceno"
                 ],
                 "cil": "3",
-                "klicove_slovo": "hormonal",
+                "klicove_slovo": "immun",
                 "dalsi_kandidati": [
-                  "K3",
-                  "K4"
+                  "popis"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "7595179",
+                  "pmid": "40411688",
                   "tier": "B",
-                  "rok": "1995",
-                  "journal": "Journal of internal medicine",
+                  "rok": "2025",
+                  "journal": "Current nutrition reports",
                   "cisla": [],
                   "hledano_pod": "K4"
                 },
@@ -1883,9 +1937,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 33417072: „The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and…“",
-                "detail": "The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and renal elimination processes. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „renal“.]",
-                "zdroj": "pubmed:33417072",
+                "signal": "[B] PMID 17554232: „Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein…“",
+                "detail": "Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein metabolism, this being the main cause of atherosclerotic changes in cardiovascular diseases. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „cardiovascular“.]",
+                "zdroj": "pubmed:17554232",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1895,18 +1949,48 @@
                   "neurceno"
                 ],
                 "cil": "3",
-                "klicove_slovo": "renal",
+                "klicove_slovo": "cardiovascular",
                 "dalsi_kandidati": [
                   "popis"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "33417072",
+                  "pmid": "17554232",
                   "tier": "B",
-                  "rok": "2021",
-                  "journal": "The AAPS journal",
+                  "rok": "2007",
+                  "journal": "Postepy higieny i medycyny doswiadczalnej (Online)",
                   "cisla": [],
-                  "hledano_pod": "popis"
+                  "hledano_pod": "K4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 31214036: „Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex…“",
+                "detail": "Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex immunomodulatory, antioxidant, anxiolytic, and antiepileptic properties. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+                "zdroj": "pubmed:31214036",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "immun",
+                "dalsi_kandidati": [
+                  "K4"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31214036",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Frontiers in pharmacology",
+                  "cisla": [],
+                  "hledano_pod": "K4"
                 },
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
@@ -1917,6 +2001,16 @@
               "Older epidemiology suggested cardiovascular benefit from light drinking; substantially…"
             ],
             "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
+                "cil": "4",
+                "klicove_slovo": "dependence"
+              },
+              {
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
+              },
               {
                 "signal": "Tier A: one of the leading global causes of liver disease and a well-documented cause of…",
                 "cil": "6",
@@ -1931,7 +2025,7 @@
             "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; evidence v počtu 1 položka se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Tier A: one of the leading global causes of liver disease…“ → kritérium 6; „Tier A: fetal alcohol spectrum disorder is one of the most…“ → kritérium 2. Zjištění: Chronic hepatotoxicity — real-world vs. QSAR blind spot (závažnost 4) — predikce in silico, experimentální a klinické studie; Chronic neurotoxicity — real-world vs. QSAR blind spot (závažnost 3) — predikce in silico, experimentální a klinické studie; QSAR chronic-exposure blind spot — predikce in silico [datová mezera]; [B] PMID 7595179: „Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33417072: „The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; evidence v počtu 1 položka se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 29268093: „Although environmental and genetic…“ → kritérium 4; „[F] PMID 3201786: „The present investigation examined the…“ → kritérium 7; „Tier A: one of the leading global causes of liver disease…“ → kritérium 6; „Tier A: fetal alcohol spectrum disorder is one of the most…“ → kritérium 2. Zjištění: Chronic hepatotoxicity — real-world vs. QSAR blind spot (závažnost 4) — predikce in silico, experimentální a klinické studie; Chronic neurotoxicity — real-world vs. QSAR blind spot (závažnost 3) — predikce in silico, experimentální a klinické studie; QSAR chronic-exposure blind spot — predikce in silico [datová mezera]; [B] PMID 40411688: „Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 17554232: „Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31214036: „Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
           },
           {
             "c": "4",
@@ -1994,9 +2088,70 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“",
-                "detail": "Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually in the United States. [čísla ve větě: 140,000 deaths]",
-                "zdroj": "pubmed:38261428",
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
+                "detail": "Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is ethanol's actions in the brain that explain (1) acute ethanol-related behavioral changes, such as stimulant followed by depressant effects, and (2) chronic changes in behavior, including escalated use, tolerance, compulsive seeking, and dependence.",
+                "zdroj": "pubmed:29268093",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [
+                  "6",
+                  "3"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "29268093",
+                  "tier": "B",
+                  "rok": "2017",
+                  "journal": "Neuron",
+                  "cisla": [],
+                  "hledano_pod": "4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“",
+                "detail": "Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic alkalosis (owing to vomiting) and respiratory alkalosis (owing to pain or delirium tremens).",
+                "zdroj": "pubmed:8325283",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "delirium tremens",
+                "dalsi_kandidati": [
+                  "5"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "8325283",
+                  "tier": "B",
+                  "rok": "1993",
+                  "journal": "Endocrinology and metabolism clinics of North America",
+                  "cisla": [],
+                  "hledano_pod": "4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“",
+                "detail": "Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive function leading to excessive consumption of alcohol, despite negative health and social consequences and feelings of withdrawal when access to alcohol is prevented. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
+                "zdroj": "pubmed:35625928",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -2008,167 +2163,18 @@
                 "cil": "4",
                 "klicove_slovo": "use disorder",
                 "dalsi_kandidati": [
-                  "1"
+                  "6"
                 ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "38261428",
+                  "pmid": "35625928",
                   "tier": "B",
-                  "rok": "2024",
-                  "journal": "Annual review of pharmacology and toxicology",
-                  "cisla": [
-                    "140,000 deaths"
-                  ],
-                  "hledano_pod": "4"
+                  "rok": "2022",
+                  "journal": "Biomedicines",
+                  "cisla": [],
+                  "hledano_pod": "7"
                 },
                 "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“",
-                "detail": "These come in many different forms such as the consequences of damage during intoxication, e.g., from falls and fights, damage from withdrawal, damage from the toxicity of alcohol and its metabolites and altered brain structure and function with implications for behavioral processes such as craving and addiction.",
-                "zdroj": "pubmed:34836193",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [
-                  "1"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "34836193",
-                  "tier": "B",
-                  "rok": "2021",
-                  "journal": "Nutrients",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 18654058: „Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive…“",
-                "detail": "Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive uncontrolled substance use despite physical, psychological, or social consequences.",
-                "zdroj": "pubmed:18654058",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "dependence",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "18654058",
-                  "tier": "B",
-                  "rok": "2008",
-                  "journal": "Postgraduate medicine",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[A] PMID 36884150: „In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological…“",
-                "detail": "In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological gambling was renamed \"gambling disorder\" and moved to the Substance-Related and Addiction Disorders chapter to acknowledge that research suggests that pathological gambling and alcohol and drug addiction are related.",
-                "zdroj": "pubmed:36884150",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "36884150",
-                  "tier": "A",
-                  "rok": "2023",
-                  "journal": "Journal of gambling studies",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "A",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“",
-                "detail": "A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect; preoccupation/anticipation) has been useful for conceptualizing the complexities of AUD and other addictions.",
-                "zdroj": "pubmed:33042719",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "addiction",
-                "dalsi_kandidati": [
-                  "1"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "33042719",
-                  "tier": "B",
-                  "rok": "2020",
-                  "journal": "Alcohol research : current reviews",
-                  "cisla": [],
-                  "hledano_pod": "4"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
-                "detail": "The odds of most psychiatric disorders studied were significantly increased in PWE compared with those without epilepsy, including anxiety (odds ratio [OR], 2.11; 95% CI, 1.73-2.58); depression (OR, 2.45; 95% CI, 1.94-3.09); bipolar disorder (OR, 3.12; 95% CI, 2.23-4.36); suicidal ideation (OR, 2.25; 95% CI, 1.75-2.88) but not suicide attempt (OR, 3.17; 95% CI, 0.49-20.46); psychotic disorder (OR, 3.98; 95% CI, 2.57-6.15); schizophrenia (OR, 3.72; 95% CI, 2.44-5.67); obsessive-compulsive disorder (OR, 2.71; 95% CI, 1.76-4.15); posttraumatic stress disorder (OR, 1.76; 95% CI, 1.14-2.73); eating disorders (OR, 1.87; 95% CI, 1.73-2.01); alcohol misuse (OR, 3.64; 95% CI, 2.27-5.83) and alcohol dependence (OR, 4.94; 95% CI, 3.50-6.96) but not alcohol abuse (OR, 2.10; 95% CI, 0.60-7.37); substance use disorder (OR, 2.75; 95% CI, 1.61-4.72); autism spectrum disorder (OR, 10.67; 95% CI, 6.35-17.91); and attention-deficit/hyperactivity disorder (OR, 3.93; 95% CI, 3.80-4.08). [Hledáno pod kritérium 5 — Akutní psychiatrická toxicita, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
-                "zdroj": "pubmed:39585664",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "4",
-                "klicove_slovo": "dependence",
-                "dalsi_kandidati": [
-                  "6",
-                  "5"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "39585664",
-                  "tier": "A",
-                  "rok": "2025",
-                  "journal": "JAMA neurology",
-                  "cisla": [],
-                  "hledano_pod": "5"
-                },
-                "zdroj_evidence": "A",
                 "slozka": null,
                 "ucel": ""
               }
@@ -2178,7 +2184,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost. Zjištění: Withdrawal severity (delirium tremens) (závažnost 4) — experimentální a klinické studie; Tier A: alcohol use disorder is one of the most extensively studied dependence syndromes… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; [B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 18654058: „Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 36884150: „In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost. Zjištění: Withdrawal severity (delirium tremens) (závažnost 4) — experimentální a klinické studie; Tier A: alcohol use disorder is one of the most extensively studied dependence syndromes… (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; [B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "5",
@@ -2187,39 +2193,10 @@
             "model": "nadmerne",
             "stupen": null,
             "znacka": "",
-            "jistota": 2,
-            "rozliseni_modelu": "nerozlišeno v datech",
+            "jistota": null,
+            "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [
-              {
-                "signal": "[A] PMID 31618428: „Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as…“",
-                "detail": "Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as schizophrenia.",
-                "zdroj": "pubmed:31618428",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "5",
-                "klicove_slovo": "substance-induced psychos",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "31618428",
-                  "tier": "A",
-                  "rok": "2020",
-                  "journal": "Schizophrenia bulletin",
-                  "cisla": [],
-                  "hledano_pod": "5"
-                },
-                "zdroj_evidence": "A",
-                "slozka": null,
-                "ucel": ""
-              }
-            ],
+            "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
@@ -2228,15 +2205,15 @@
                 "klicove_slovo": "withdrawal"
               },
               {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
+                "signal": "[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“",
                 "cil": "4",
-                "klicove_slovo": "dependence"
+                "klicove_slovo": "delirium tremens"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [A] PMID 31618428: „Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]."
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 2 položky evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „Withdrawal severity (delirium tremens)“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „withdrawal“); „[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are…“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „delirium tremens“). Hranici je potřeba rozhodnout ručně."
           },
           {
             "c": "6",
@@ -2249,36 +2226,6 @@
             "rozliseni_modelu": "nerozlišeno v datech",
             "opora_typ": null,
             "polozky": [
-              {
-                "signal": "[B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“",
-                "detail": "This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating behavior, psychological conflicts, fluency in talk, social anxiety, violent crimes and the interaction of alcohol and social norms. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
-                "zdroj": "pubmed:9852367",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "6",
-                "klicove_slovo": "anxiety",
-                "dalsi_kandidati": [
-                  "9"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "9852367",
-                  "tier": "B",
-                  "rok": "1998",
-                  "journal": "European addiction research",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
               {
                 "signal": "Tier A: one of the leading global causes of liver disease and a well-documented cause of…",
                 "detail": "Tier A: one of the leading global causes of liver disease and a well-documented cause of neurological damage (Wernicke-Korsakoff syndrome) - though this profile's own QSAR tools miss both entirely (acute single-dose models can't see chronic-exposure damage).",
@@ -2357,20 +2304,20 @@
                 "klicove_slovo": "chronic"
               },
               {
-                "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
+                "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
                 "cil": "4",
                 "klicove_slovo": "dependence"
               },
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
+                "signal": "[B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“",
+                "cil": "4",
+                "klicove_slovo": "use disorder"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A: one of the leading global causes of liver disease and a well-documented cause of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Not a gap here, unlike every other substance in this register: alcohol's association with… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Tier A: one of the leading global causes of liver disease and a well-documented cause of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Not a gap here, unlike every other substance in this register: alcohol's association with… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
           },
           {
             "c": "7",
@@ -2384,9 +2331,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[B] PMID 16926658: „The problem of poverty leads to increased use of both legal and illegal drugs.“",
-                "detail": "The problem of poverty leads to increased use of both legal and illegal drugs.",
-                "zdroj": "pubmed:16926658",
+                "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+                "detail": "The present investigation examined the temporal relationships between changes in coronary artery heart disease (CAHD) mortality rates from whites (1938-1980) and changes in national measures of dietary elements, tobacco consumption, alcohol consumption, and unemployment.",
+                "zdroj": "pubmed:3201786",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -2396,41 +2343,114 @@
                   "neurceno"
                 ],
                 "cil": "7",
-                "klicove_slovo": "poverty",
-                "dalsi_kandidati": [],
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [
+                  "1",
+                  "3"
+                ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "16926658",
-                  "tier": "B",
-                  "rok": "2006",
-                  "journal": "European journal of cardiovascular prevention and rehabilitation : official journal of the European Society of Cardiology, Working Groups on Epidemiology & Prevention and Cardiac Rehabilitation and Exercise Physiology",
+                  "pmid": "3201786",
+                  "tier": "F",
+                  "rok": "1988",
+                  "journal": "The Yale journal of biology and medicine",
                   "cisla": [],
                   "hledano_pod": "7"
                 },
                 "zdroj_evidence": "neurceno",
-                "slozka": null,
+                "slozka": "7a",
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“",
+                "detail": "In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was assessed during 1984-90, and also the association between previous experience of unemployment and high alcohol consumption.",
+                "zdroj": "pubmed:1511230",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [
+                  "1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "1511230",
+                  "tier": "F",
+                  "rok": "1992",
+                  "journal": "British journal of addiction",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "A",
+                "slozka": "7a",
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 15770116: „As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public…“",
+                "detail": "As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public assistance for housing, and to be unemployed.",
+                "zdroj": "pubmed:15770116",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "15770116",
+                  "tier": "F",
+                  "rok": "2005",
+                  "journal": "Alcoholism, clinical and experimental research",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
                 "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
+                "signal": "[F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“",
+                "cil": "2",
+                "klicove_slovo": "prenatal"
               }
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[A] PMID 31904248: „Results also showed that…“ → b.Zjištění: [B] PMID 16926658: „The problem of poverty leads to increased use of both legal and illegal drugs.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje A/C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[F] PMID 10878153: „Race, ethanol exposure, prenatal care,…“ → 2.Zjištění: [F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“ — rutinní statistiky a registry [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 15770116: „As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
+              "A",
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": [
+                  "A"
+                ]
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -2445,11 +2465,17 @@
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+                "cil": "b",
+                "klicove_slovo": "transmission"
+              }
+            ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[B] PMID 42652792: „The real clinical picture of children…“ → b.Zjištění: .",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
@@ -2471,9 +2497,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[B] PMID 34444939: „The review summarises evidence for pharmacological and physiological effects that support postulated causal…“",
-                "detail": "The review summarises evidence for pharmacological and physiological effects that support postulated causal pathways, highlights findings and knowledge gaps relevant to specific forms of injury (i.e., violence, suicide and self-harm, road injury, falls, burns, workplace injuries) and lays out options for evidence-based prevention.",
-                "zdroj": "pubmed:34444939",
+                "signal": "[B] PMID 31858579: „There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly…“",
+                "detail": "There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly reported.",
+                "zdroj": "pubmed:31858579",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -2483,42 +2509,14 @@
                   "neurceno"
                 ],
                 "cil": "9",
-                "klicove_slovo": "violence",
+                "klicove_slovo": "assault",
                 "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "34444939",
-                  "tier": "B",
-                  "rok": "2021",
-                  "journal": "Nutrients",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 30612261: „Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this…“",
-                "detail": "Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this way.",
-                "zdroj": "pubmed:30612261",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "9",
-                "klicove_slovo": "homicide",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "30612261",
+                  "pmid": "31858579",
                   "tier": "B",
                   "rok": "2019",
-                  "journal": "Forensic science, medicine, and pathology",
+                  "journal": "European review for medical and pharmacological sciences",
                   "cisla": [],
                   "hledano_pod": "9"
                 },
@@ -2530,16 +2528,6 @@
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
-                "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-                "cil": "b",
-                "klicove_slovo": "smoking"
-              },
-              {
-                "signal": "[B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“",
-                "cil": "6",
-                "klicove_slovo": "anxiety"
-              },
-              {
                 "signal": "Tier A: alcohol's association with violence, accidents and drink-driving fatalities is…",
                 "cil": "10",
                 "klicove_slovo": "driving"
@@ -2548,7 +2536,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 34444939: „The review summarises evidence for pharmacological and physiological effects that support postulated causal…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 30612261: „Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 31858579: „There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "10",
@@ -2657,9 +2645,9 @@
             "ucel": ""
           },
           {
-            "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-            "detail": "Results also showed that self-regulation in early school years was negatively related to unemployment, aggressive and criminal behavior, depression and anxiety, obesity, cigarette smoking, alcohol and substance abuse, and symptoms of physical illness in adulthood (∼age 38). [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „smoking“.]",
-            "zdroj": "pubmed:31904248",
+            "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+            "detail": "The real clinical picture of children with FASD is further complicated by three factors to which we devote separate sections in this paper: prenatal co-exposure to nicotine, cannabinoids, and opioids; the loss of vertical microbiota transmission and breastfeeding in children transferred to foster care (where the prevalence of FASD is 18.8% and in children's homes in some regions reaches up to 80%); and the substantial over-representation of preterm and small-for-gestational-age (SGA) infants (in the Hasken et al. cohort, 18.4% of children with FASD were born preterm and 51.4% were born SGA). [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „transmission“.]",
+            "zdroj": "pubmed:42652792",
             "stupen_signalu": null,
             "povaha": "extrakce",
             "podtypy_evidence": [
@@ -2669,20 +2657,20 @@
               "lide"
             ],
             "cil": "b",
-            "klicove_slovo": "smoking",
+            "klicove_slovo": "transmission",
             "dalsi_kandidati": [
-              "6",
-              "9",
-              "7"
+              "2",
+              "8",
+              "K1"
             ],
             "pasmo": null,
             "extrakce": {
-              "pmid": "31904248",
-              "tier": "A",
-              "rok": "2020",
-              "journal": "Psychological bulletin",
+              "pmid": "42652792",
+              "tier": "B",
+              "rok": "2026",
+              "journal": "Journal of clinical medicine",
               "cisla": [],
-              "hledano_pod": "7"
+              "hledano_pod": "8"
             },
             "zdroj_evidence": "A",
             "slozka": null,
@@ -2744,7 +2732,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: Legal production is subject to purity and concentration quality control (labelle — typ evidence k určení [uklidňující zjištění]; [A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; Oral only, extremely well documented, no injection/smoking route. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Legal EU-regulated production carries real quality control - but illicit/counterfeit… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“].",
+        "popis": "Zjištění: Legal production is subject to purity and concentration quality control (labelle — typ evidence k určení [uklidňující zjištění]; [B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; Oral only, extremely well documented, no injection/smoking route. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Legal EU-regulated production carries real quality control - but illicit/counterfeit… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“].",
         "chybi_povinna_data": false
       }
     },
@@ -2788,9 +2776,9 @@
         "druh": "kontext",
         "polozky": [
           {
-            "signal": "[B] PMID 21366359: „The elimination half-life of duloxetine is approximately 10-12 hours and the volume of distribution is…“",
-            "detail": "The elimination half-life of duloxetine is approximately 10-12 hours and the volume of distribution is approximately 1640 L. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „distribution“.]",
-            "zdroj": "pubmed:21366359",
+            "signal": "[B] PMID 30205806: „It is noteworthy that research has been carried out on the enhancement of silimarin's bioavailability,…“",
+            "detail": "It is noteworthy that research has been carried out on the enhancement of silimarin's bioavailability, especially by the preparation of specific nanoformulas, and its probable additional use together with the chemotherapeutic regimens in the near future. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „availability“.]",
+            "zdroj": "pubmed:30205806",
             "stupen_signalu": null,
             "povaha": "extrakce",
             "podtypy_evidence": [
@@ -2800,16 +2788,17 @@
               "neurceno"
             ],
             "cil": "K2",
-            "klicove_slovo": "distribution",
+            "klicove_slovo": "availability",
             "dalsi_kandidati": [
+              "K4",
               "popis"
             ],
             "pasmo": null,
             "extrakce": {
-              "pmid": "21366359",
+              "pmid": "30205806",
               "tier": "B",
-              "rok": "2011",
-              "journal": "Clinical pharmacokinetics",
+              "rok": "2018",
+              "journal": "Anti-cancer agents in medicinal chemistry",
               "cisla": [],
               "hledano_pod": "popis"
             },
@@ -2844,108 +2833,21 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: [B] PMID 21366359: „The elimination half-life of duloxetine is approximately 10-12 hours and the volume of distribution is…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Fully legal, regulated, documented supply chain. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "popis": "Zjištění: [B] PMID 30205806: „It is noteworthy that research has been carried out on the enhancement of silimarin's bioavailability,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Fully legal, regulated, documented supply chain. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
         "chybi_povinna_data": false
       },
       "K3": {
         "nazev": "Substituční a tržní potenciál",
         "druh": "kontext",
         "polozky": [],
-        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 630 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 167 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
         "chybi_povinna_data": false
       },
       "K4": {
         "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
         "druh": "kontext",
-        "polozky": [
-          {
-            "signal": "[A] PMID 33887125: „There might be a potential role of fecal microbiota transplant in the treatment of GFS.“",
-            "detail": "There might be a potential role of fecal microbiota transplant in the treatment of GFS.",
-            "zdroj": "pubmed:33887125",
-            "stupen_signalu": null,
-            "povaha": "extrakce",
-            "podtypy_evidence": [
-              "epidemiologicke"
-            ],
-            "typy_evidence": [
-              "lide"
-            ],
-            "cil": "K4",
-            "klicove_slovo": "hledáno pod parametry tohoto místa",
-            "dalsi_kandidati": [],
-            "pasmo": null,
-            "extrakce": {
-              "pmid": "33887125",
-              "tier": "A",
-              "rok": "2021",
-              "journal": "United European gastroenterology journal",
-              "cisla": [],
-              "hledano_pod": "K4"
-            },
-            "zdroj_evidence": "A",
-            "slozka": null,
-            "ucel": ""
-          },
-          {
-            "signal": "[B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“",
-            "detail": "Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential of kratom alkaloids.",
-            "zdroj": "pubmed:37266191",
-            "stupen_signalu": null,
-            "povaha": "extrakce",
-            "podtypy_evidence": [
-              "neurceno"
-            ],
-            "typy_evidence": [
-              "neurceno"
-            ],
-            "cil": "K4",
-            "klicove_slovo": "therapeutic",
-            "dalsi_kandidati": [],
-            "pasmo": null,
-            "extrakce": {
-              "pmid": "37266191",
-              "tier": "B",
-              "rok": "2023",
-              "journal": "Current addiction reports",
-              "cisla": [],
-              "hledano_pod": "K4"
-            },
-            "zdroj_evidence": "neurceno",
-            "slozka": null,
-            "ucel": ""
-          },
-          {
-            "signal": "[B] PMID 12452737: „The elimination half-life of sertraline ranges from 22-36 hours, and once-daily administration is…“",
-            "detail": "The elimination half-life of sertraline ranges from 22-36 hours, and once-daily administration is therapeutically effective. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „therapeutic“.]",
-            "zdroj": "pubmed:12452737",
-            "stupen_signalu": null,
-            "povaha": "extrakce",
-            "podtypy_evidence": [
-              "neurceno"
-            ],
-            "typy_evidence": [
-              "neurceno"
-            ],
-            "cil": "K4",
-            "klicove_slovo": "therapeutic",
-            "dalsi_kandidati": [
-              "popis"
-            ],
-            "pasmo": null,
-            "extrakce": {
-              "pmid": "12452737",
-              "tier": "B",
-              "rok": "2002",
-              "journal": "Clinical pharmacokinetics",
-              "cisla": [],
-              "hledano_pod": "popis"
-            },
-            "zdroj_evidence": "neurceno",
-            "slozka": null,
-            "ucel": ""
-          }
-        ],
-        "popis": "Zjištění: [A] PMID 33887125: „There might be a potential role of fecal microbiota transplant in the treatment of GFS.“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 12452737: „The elimination half-life of sertraline ranges from 22-36 hours, and once-daily administration is…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Legitimní využití látky, Self-medication / perceived-benefit motive 3965 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
         "chybi_povinna_data": false
       },
       "K5": {
@@ -2982,9 +2884,9 @@
       "druh": "popis látky",
       "polozky": [
         {
-          "signal": "[B] PMID 38484117: „Studies have highlighted the pharmacological properties of pineapple peel, such as its potential…“",
-          "detail": "Studies have highlighted the pharmacological properties of pineapple peel, such as its potential anti-parasitic effects, alleviation of constipation, and benefits for individuals with irritable bowel syndrome (IBS). [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-          "zdroj": "pubmed:38484117",
+          "signal": "[B] PMID 37049411: „This is in part due to the inhibitory effect of ethanol on the absorption of vital nutrients, including…“",
+          "detail": "This is in part due to the inhibitory effect of ethanol on the absorption of vital nutrients, including glucose, amino acids, lipids, water, vitamins, and minerals within the small intestine.",
+          "zdroj": "pubmed:37049411",
           "stupen_signalu": null,
           "povaha": "extrakce",
           "podtypy_evidence": [
@@ -2994,107 +2896,107 @@
             "neurceno"
           ],
           "cil": "popis",
-          "klicove_slovo": "benefit",
+          "klicove_slovo": "absorption",
           "dalsi_kandidati": [],
           "pasmo": null,
           "extrakce": {
-            "pmid": "38484117",
+            "pmid": "37049411",
             "tier": "B",
-            "rok": "2024",
-            "journal": "Chemistry & biodiversity",
-            "cisla": [],
-            "hledano_pod": "K4"
-          },
-          "zdroj_evidence": "neurceno",
-          "slozka": null,
-          "ucel": ""
-        },
-        {
-          "signal": "[B] PMID 27021149: „A number of countries, such as Portugal and the Czech Republic, decriminalised minor drug offenses years ago,…“",
-          "detail": "A number of countries, such as Portugal and the Czech Republic, decriminalised minor drug offenses years ago, with significant savings of money, less incarceration, significant public health benefits, and no significant increase in drug use. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-          "zdroj": "pubmed:27021149",
-          "stupen_signalu": null,
-          "povaha": "extrakce",
-          "podtypy_evidence": [
-            "neurceno"
-          ],
-          "typy_evidence": [
-            "neurceno"
-          ],
-          "cil": "popis",
-          "klicove_slovo": "benefit",
-          "dalsi_kandidati": [],
-          "pasmo": null,
-          "extrakce": {
-            "pmid": "27021149",
-            "tier": "B",
-            "rok": "2016",
-            "journal": "Lancet (London, England)",
-            "cisla": [],
-            "hledano_pod": "K4"
-          },
-          "zdroj_evidence": "neurceno",
-          "slozka": null,
-          "ucel": ""
-        },
-        {
-          "signal": "[B] PMID 34071962: „Metabolites and byproducts generated during alcohol metabolism cause liver damage, leading to ALD via several…“",
-          "detail": "Metabolites and byproducts generated during alcohol metabolism cause liver damage, leading to ALD via several mechanisms, such as impairing lipid metabolism, intensifying inflammatory reactions, and inducing fibrosis.",
-          "zdroj": "pubmed:34071962",
-          "stupen_signalu": null,
-          "povaha": "extrakce",
-          "podtypy_evidence": [
-            "neurceno"
-          ],
-          "typy_evidence": [
-            "neurceno"
-          ],
-          "cil": "popis",
-          "klicove_slovo": "metabolism",
-          "dalsi_kandidati": [],
-          "pasmo": null,
-          "extrakce": {
-            "pmid": "34071962",
-            "tier": "B",
-            "rok": "2021",
-            "journal": "International journal of molecular sciences",
-            "cisla": [],
-            "hledano_pod": "popis"
-          },
-          "zdroj_evidence": "neurceno",
-          "slozka": null,
-          "ucel": ""
-        },
-        {
-          "signal": "[A] PMID 38084817: „There was no difference at short-term follow-up (SMD 0.07, 95% CI -0.03 to 0.17; 14 studies, 3066…“",
-          "detail": "There was no difference at short-term follow-up (SMD 0.07, 95% CI -0.03 to 0.17; 14 studies, 3066 participants), a very small benefit of MI at medium-term follow-up (SMD 0.12, 95% CI 0.02 to 0.22; 9 studies, 1624 participants), and no difference at long-term follow-up (SMD 0.06, 95% CI -0.05 to 0.17; 8 studies, 1449 participants), all with low-certainty evidence.",
-          "zdroj": "pubmed:38084817",
-          "stupen_signalu": null,
-          "povaha": "extrakce",
-          "podtypy_evidence": [
-            "epidemiologicke"
-          ],
-          "typy_evidence": [
-            "lide"
-          ],
-          "cil": "popis",
-          "klicove_slovo": "benefit",
-          "dalsi_kandidati": [],
-          "pasmo": null,
-          "extrakce": {
-            "pmid": "38084817",
-            "tier": "A",
             "rok": "2023",
-            "journal": "The Cochrane database of systematic reviews",
+            "journal": "Nutrients",
             "cisla": [],
             "hledano_pod": "popis"
           },
-          "zdroj_evidence": "A",
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
+        },
+        {
+          "signal": "[B] PMID 18847571: „Delta-9-tetrahydrocannabinol (Delta-9-THC) is the main psychoactive ingredient of cannabis.“",
+          "detail": "Delta-9-tetrahydrocannabinol (Delta-9-THC) is the main psychoactive ingredient of cannabis.",
+          "zdroj": "pubmed:18847571",
+          "stupen_signalu": null,
+          "povaha": "extrakce",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "psychoactiv",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "extrakce": {
+            "pmid": "18847571",
+            "tier": "B",
+            "rok": "2008",
+            "journal": "Annales pharmaceutiques francaises",
+            "cisla": [],
+            "hledano_pod": "popis"
+          },
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
+        },
+        {
+          "signal": "[B] PMID 24992464: „Ethanol decreases DHA-promoted PS synthesis and accumulation in neurons, which may contribute to the…“",
+          "detail": "Ethanol decreases DHA-promoted PS synthesis and accumulation in neurons, which may contribute to the deleterious effects of ethanol intake.",
+          "zdroj": "pubmed:24992464",
+          "stupen_signalu": null,
+          "povaha": "extrakce",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "accumulation",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "extrakce": {
+            "pmid": "24992464",
+            "tier": "B",
+            "rok": "2014",
+            "journal": "Progress in lipid research",
+            "cisla": [],
+            "hledano_pod": "popis"
+          },
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
+        },
+        {
+          "signal": "[B] PMID 17197373: „The distortions in reward processing and altered response to substances of abuse also increase the likelihood…“",
+          "detail": "The distortions in reward processing and altered response to substances of abuse also increase the likelihood that individuals with schizophrenia will self-medicate their subjective distress with abused substances.",
+          "zdroj": "pubmed:17197373",
+          "stupen_signalu": null,
+          "povaha": "extrakce",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "hledáno pod parametry tohoto místa",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "extrakce": {
+            "pmid": "17197373",
+            "tier": "B",
+            "rok": "2006",
+            "journal": "Neurotoxicity research",
+            "cisla": [],
+            "hledano_pod": "popis"
+          },
+          "zdroj_evidence": "neurceno",
           "slozka": null,
           "ucel": ""
         }
       ],
-      "popis": "Zjištění: [B] PMID 38484117: „Studies have highlighted the pharmacological properties of pineapple peel, such as its potential…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 27021149: „A number of countries, such as Portugal and the Czech Republic, decriminalised minor drug offenses years ago,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 34071962: „Metabolites and byproducts generated during alcohol metabolism cause liver damage, leading to ALD via several…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 38084817: „There was no difference at short-term follow-up (SMD 0.07, 95% CI -0.03 to 0.17; 14 studies, 3066…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena].",
+      "popis": "Zjištění: [B] PMID 37049411: „This is in part due to the inhibitory effect of ethanol on the absorption of vital nutrients, including…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 18847571: „Delta-9-tetrahydrocannabinol (Delta-9-THC) is the main psychoactive ingredient of cannabis.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 24992464: „Ethanol decreases DHA-promoted PS synthesis and accumulation in neurons, which may contribute to the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 17197373: „The distortions in reward processing and altered response to substances of abuse also increase the likelihood…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
       "chybi_povinna_data": false
     },
     "odvozene_produkty": {
@@ -3174,9 +3076,64 @@
   },
   "extrahovana_evidence": [
     {
-      "signal": "[B] PMID 38261428: „Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually…“",
-      "detail": "Alcohol use disorder (AUD) afflicts over 29 million individuals and causes more than 140,000 deaths annually in the United States. [čísla ve větě: 140,000 deaths]",
-      "zdroj": "pubmed:38261428",
+      "signal": "[B] PMID 29268093: „Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is…“",
+      "detail": "Although environmental and genetic factors contribute to the etiology of alcohol use disorders, it is ethanol's actions in the brain that explain (1) acute ethanol-related behavioral changes, such as stimulant followed by depressant effects, and (2) chronic changes in behavior, including escalated use, tolerance, compulsive seeking, and dependence.",
+      "zdroj": "pubmed:29268093",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "dependence",
+      "dalsi_kandidati": [
+        "6",
+        "3"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "29268093",
+        "tier": "B",
+        "rok": "2017",
+        "journal": "Neuron",
+        "cisla": [],
+        "hledano_pod": "4"
+      }
+    },
+    {
+      "signal": "[B] PMID 8325283: „Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic…“",
+      "detail": "Despite the ketoacidosis, blood pH findings are variable, depending on the severity of coexisting metabolic alkalosis (owing to vomiting) and respiratory alkalosis (owing to pain or delirium tremens).",
+      "zdroj": "pubmed:8325283",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "delirium tremens",
+      "dalsi_kandidati": [
+        "5"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "8325283",
+        "tier": "B",
+        "rok": "1993",
+        "journal": "Endocrinology and metabolism clinics of North America",
+        "cisla": [],
+        "hledano_pod": "4"
+      }
+    },
+    {
+      "signal": "[B] PMID 35625928: „Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive…“",
+      "detail": "Alcohol use disorder (AUD) encompasses the dysregulation of multiple brain circuits involved in executive function leading to excessive consumption of alcohol, despite negative health and social consequences and feelings of withdrawal when access to alcohol is prevented. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
+      "zdroj": "pubmed:35625928",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3188,210 +3145,22 @@
       "cil": "4",
       "klicove_slovo": "use disorder",
       "dalsi_kandidati": [
-        "1"
+        "6"
       ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "38261428",
+        "pmid": "35625928",
         "tier": "B",
-        "rok": "2024",
-        "journal": "Annual review of pharmacology and toxicology",
-        "cisla": [
-          "140,000 deaths"
-        ],
-        "hledano_pod": "4"
-      }
-    },
-    {
-      "signal": "[B] PMID 34836193: „These come in many different forms such as the consequences of damage during intoxication, e.g., from falls…“",
-      "detail": "These come in many different forms such as the consequences of damage during intoxication, e.g., from falls and fights, damage from withdrawal, damage from the toxicity of alcohol and its metabolites and altered brain structure and function with implications for behavioral processes such as craving and addiction.",
-      "zdroj": "pubmed:34836193",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "4",
-      "klicove_slovo": "addiction",
-      "dalsi_kandidati": [
-        "1"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "34836193",
-        "tier": "B",
-        "rok": "2021",
-        "journal": "Nutrients",
-        "cisla": [],
-        "hledano_pod": "4"
-      }
-    },
-    {
-      "signal": "[B] PMID 18654058: „Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive…“",
-      "detail": "Addiction--psychological dependence with or without tolerance and withdrawal--is essentially compulsive uncontrolled substance use despite physical, psychological, or social consequences.",
-      "zdroj": "pubmed:18654058",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "4",
-      "klicove_slovo": "dependence",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "18654058",
-        "tier": "B",
-        "rok": "2008",
-        "journal": "Postgraduate medicine",
-        "cisla": [],
-        "hledano_pod": "4"
-      }
-    },
-    {
-      "signal": "[A] PMID 36884150: „In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological…“",
-      "detail": "In the fifth edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), pathological gambling was renamed \"gambling disorder\" and moved to the Substance-Related and Addiction Disorders chapter to acknowledge that research suggests that pathological gambling and alcohol and drug addiction are related.",
-      "zdroj": "pubmed:36884150",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "epidemiologicke"
-      ],
-      "typy_evidence": [
-        "lide"
-      ],
-      "cil": "4",
-      "klicove_slovo": "addiction",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "36884150",
-        "tier": "A",
-        "rok": "2023",
-        "journal": "Journal of gambling studies",
-        "cisla": [],
-        "hledano_pod": "4"
-      }
-    },
-    {
-      "signal": "[B] PMID 33042719: „A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect;…“",
-      "detail": "A three-stage framework of addiction (binge/intoxication; withdrawal/negative affect; preoccupation/anticipation) has been useful for conceptualizing the complexities of AUD and other addictions.",
-      "zdroj": "pubmed:33042719",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "4",
-      "klicove_slovo": "addiction",
-      "dalsi_kandidati": [
-        "1"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "33042719",
-        "tier": "B",
-        "rok": "2020",
-        "journal": "Alcohol research : current reviews",
-        "cisla": [],
-        "hledano_pod": "4"
-      }
-    },
-    {
-      "signal": "[A] PMID 31618428: „Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as…“",
-      "detail": "Some people who experience substance-induced psychosis later develop an enduring psychotic disorder such as schizophrenia.",
-      "zdroj": "pubmed:31618428",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "epidemiologicke"
-      ],
-      "typy_evidence": [
-        "lide"
-      ],
-      "cil": "5",
-      "klicove_slovo": "substance-induced psychos",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "31618428",
-        "tier": "A",
-        "rok": "2020",
-        "journal": "Schizophrenia bulletin",
-        "cisla": [],
-        "hledano_pod": "5"
-      }
-    },
-    {
-      "signal": "[A] PMID 39585664: „The odds of most psychiatric disorders studied were significantly increased in PWE compared with those…“",
-      "detail": "The odds of most psychiatric disorders studied were significantly increased in PWE compared with those without epilepsy, including anxiety (odds ratio [OR], 2.11; 95% CI, 1.73-2.58); depression (OR, 2.45; 95% CI, 1.94-3.09); bipolar disorder (OR, 3.12; 95% CI, 2.23-4.36); suicidal ideation (OR, 2.25; 95% CI, 1.75-2.88) but not suicide attempt (OR, 3.17; 95% CI, 0.49-20.46); psychotic disorder (OR, 3.98; 95% CI, 2.57-6.15); schizophrenia (OR, 3.72; 95% CI, 2.44-5.67); obsessive-compulsive disorder (OR, 2.71; 95% CI, 1.76-4.15); posttraumatic stress disorder (OR, 1.76; 95% CI, 1.14-2.73); eating disorders (OR, 1.87; 95% CI, 1.73-2.01); alcohol misuse (OR, 3.64; 95% CI, 2.27-5.83) and alcohol dependence (OR, 4.94; 95% CI, 3.50-6.96) but not alcohol abuse (OR, 2.10; 95% CI, 0.60-7.37); substance use disorder (OR, 2.75; 95% CI, 1.61-4.72); autism spectrum disorder (OR, 10.67; 95% CI, 6.35-17.91); and attention-deficit/hyperactivity disorder (OR, 3.93; 95% CI, 3.80-4.08). [Hledáno pod kritérium 5 — Akutní psychiatrická toxicita, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
-      "zdroj": "pubmed:39585664",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "epidemiologicke"
-      ],
-      "typy_evidence": [
-        "lide"
-      ],
-      "cil": "4",
-      "klicove_slovo": "dependence",
-      "dalsi_kandidati": [
-        "6",
-        "5"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "39585664",
-        "tier": "A",
-        "rok": "2025",
-        "journal": "JAMA neurology",
-        "cisla": [],
-        "hledano_pod": "5"
-      }
-    },
-    {
-      "signal": "[A] PMID 31904248: „Results also showed that self-regulation in early school years was negatively related to unemployment,…“",
-      "detail": "Results also showed that self-regulation in early school years was negatively related to unemployment, aggressive and criminal behavior, depression and anxiety, obesity, cigarette smoking, alcohol and substance abuse, and symptoms of physical illness in adulthood (∼age 38). [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „smoking“.]",
-      "zdroj": "pubmed:31904248",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "epidemiologicke"
-      ],
-      "typy_evidence": [
-        "lide"
-      ],
-      "cil": "b",
-      "klicove_slovo": "smoking",
-      "dalsi_kandidati": [
-        "6",
-        "9",
-        "7"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "31904248",
-        "tier": "A",
-        "rok": "2020",
-        "journal": "Psychological bulletin",
+        "rok": "2022",
+        "journal": "Biomedicines",
         "cisla": [],
         "hledano_pod": "7"
       }
     },
     {
-      "signal": "[B] PMID 16926658: „The problem of poverty leads to increased use of both legal and illegal drugs.“",
-      "detail": "The problem of poverty leads to increased use of both legal and illegal drugs.",
-      "zdroj": "pubmed:16926658",
+      "signal": "[F] PMID 3201786: „The present investigation examined the temporal relationships between changes in coronary artery heart…“",
+      "detail": "The present investigation examined the temporal relationships between changes in coronary artery heart disease (CAHD) mortality rates from whites (1938-1980) and changes in national measures of dietary elements, tobacco consumption, alcohol consumption, and unemployment.",
+      "zdroj": "pubmed:3201786",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3401,74 +3170,52 @@
         "neurceno"
       ],
       "cil": "7",
-      "klicove_slovo": "poverty",
-      "dalsi_kandidati": [],
+      "klicove_slovo": "unemploy",
+      "dalsi_kandidati": [
+        "1",
+        "3"
+      ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "16926658",
-        "tier": "B",
-        "rok": "2006",
-        "journal": "European journal of cardiovascular prevention and rehabilitation : official journal of the European Society of Cardiology, Working Groups on Epidemiology & Prevention and Cardiac Rehabilitation and Exercise Physiology",
+        "pmid": "3201786",
+        "tier": "F",
+        "rok": "1988",
+        "journal": "The Yale journal of biology and medicine",
         "cisla": [],
         "hledano_pod": "7"
       }
     },
     {
-      "signal": "[B] PMID 34444939: „The review summarises evidence for pharmacological and physiological effects that support postulated causal…“",
-      "detail": "The review summarises evidence for pharmacological and physiological effects that support postulated causal pathways, highlights findings and knowledge gaps relevant to specific forms of injury (i.e., violence, suicide and self-harm, road injury, falls, burns, workplace injuries) and lays out options for evidence-based prevention.",
-      "zdroj": "pubmed:34444939",
+      "signal": "[F] PMID 1511230: „In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was…“",
+      "detail": "In a longitudinal component of the study, hospitalization and mortality with alcohol-related diagnosis was assessed during 1984-90, and also the association between previous experience of unemployment and high alcohol consumption.",
+      "zdroj": "pubmed:1511230",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
-        "neurceno"
+        "registry"
       ],
       "typy_evidence": [
-        "neurceno"
+        "lide"
       ],
-      "cil": "9",
-      "klicove_slovo": "violence",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "34444939",
-        "tier": "B",
-        "rok": "2021",
-        "journal": "Nutrients",
-        "cisla": [],
-        "hledano_pod": "9"
-      }
-    },
-    {
-      "signal": "[B] PMID 9852367: „This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating…“",
-      "detail": "This report reviews the effect of alcohol on nerve functions, on human sexuality, aggression, eating behavior, psychological conflicts, fluency in talk, social anxiety, violent crimes and the interaction of alcohol and social norms. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
-      "zdroj": "pubmed:9852367",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "6",
-      "klicove_slovo": "anxiety",
+      "cil": "7",
+      "klicove_slovo": "unemploy",
       "dalsi_kandidati": [
-        "9"
+        "1"
       ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "9852367",
-        "tier": "B",
-        "rok": "1998",
-        "journal": "European addiction research",
+        "pmid": "1511230",
+        "tier": "F",
+        "rok": "1992",
+        "journal": "British journal of addiction",
         "cisla": [],
-        "hledano_pod": "9"
+        "hledano_pod": "7"
       }
     },
     {
-      "signal": "[B] PMID 30612261: „Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this…“",
-      "detail": "Homicide of a child by drowning occurs occasionally, but it is much rarer that an adult is murdered in this way.",
-      "zdroj": "pubmed:30612261",
+      "signal": "[F] PMID 10878153: „Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an…“",
+      "detail": "Race, ethanol exposure, prenatal care, homelessness, and head circumference were not predictive of an abnormal tone examination. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „prenatal“.]",
+      "zdroj": "pubmed:10878153",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3477,23 +3224,25 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "9",
-      "klicove_slovo": "homicide",
-      "dalsi_kandidati": [],
+      "cil": "2",
+      "klicove_slovo": "prenatal",
+      "dalsi_kandidati": [
+        "7"
+      ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "30612261",
-        "tier": "B",
-        "rok": "2019",
-        "journal": "Forensic science, medicine, and pathology",
+        "pmid": "10878153",
+        "tier": "F",
+        "rok": "2000",
+        "journal": "Pediatrics",
         "cisla": [],
-        "hledano_pod": "9"
+        "hledano_pod": "7"
       }
     },
     {
-      "signal": "[B] PMID 38484117: „Studies have highlighted the pharmacological properties of pineapple peel, such as its potential…“",
-      "detail": "Studies have highlighted the pharmacological properties of pineapple peel, such as its potential anti-parasitic effects, alleviation of constipation, and benefits for individuals with irritable bowel syndrome (IBS). [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-      "zdroj": "pubmed:38484117",
+      "signal": "[F] PMID 15770116: „As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public…“",
+      "detail": "As compared with RB and HL drinkers, MLB drinkers were more likely to be homeless, to receive public assistance for housing, and to be unemployed.",
+      "zdroj": "pubmed:15770116",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3502,23 +3251,23 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "popis",
-      "klicove_slovo": "benefit",
+      "cil": "7",
+      "klicove_slovo": "unemploy",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "38484117",
-        "tier": "B",
-        "rok": "2024",
-        "journal": "Chemistry & biodiversity",
+        "pmid": "15770116",
+        "tier": "F",
+        "rok": "2005",
+        "journal": "Alcoholism, clinical and experimental research",
         "cisla": [],
-        "hledano_pod": "K4"
+        "hledano_pod": "7"
       }
     },
     {
-      "signal": "[A] PMID 33887125: „There might be a potential role of fecal microbiota transplant in the treatment of GFS.“",
-      "detail": "There might be a potential role of fecal microbiota transplant in the treatment of GFS.",
-      "zdroj": "pubmed:33887125",
+      "signal": "[B] PMID 42652792: „The real clinical picture of children with FASD is further complicated by three factors to which we devote…“",
+      "detail": "The real clinical picture of children with FASD is further complicated by three factors to which we devote separate sections in this paper: prenatal co-exposure to nicotine, cannabinoids, and opioids; the loss of vertical microbiota transmission and breastfeeding in children transferred to foster care (where the prevalence of FASD is 18.8% and in children's homes in some regions reaches up to 80%); and the substantial over-representation of preterm and small-for-gestational-age (SGA) infants (in the Hasken et al. cohort, 18.4% of children with FASD were born preterm and 51.4% were born SGA). [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „transmission“.]",
+      "zdroj": "pubmed:42652792",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3527,23 +3276,52 @@
       "typy_evidence": [
         "lide"
       ],
-      "cil": "K4",
-      "klicove_slovo": "hledáno pod parametry tohoto místa",
-      "dalsi_kandidati": [],
+      "cil": "b",
+      "klicove_slovo": "transmission",
+      "dalsi_kandidati": [
+        "2",
+        "8",
+        "K1"
+      ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "33887125",
-        "tier": "A",
-        "rok": "2021",
-        "journal": "United European gastroenterology journal",
+        "pmid": "42652792",
+        "tier": "B",
+        "rok": "2026",
+        "journal": "Journal of clinical medicine",
         "cisla": [],
-        "hledano_pod": "K4"
+        "hledano_pod": "8"
       }
     },
     {
-      "signal": "[B] PMID 7595179: „Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been…“",
-      "detail": "Preventive and therapeutic trials with hormonal substitution therapy to treat these aberrations have been promising, and encourage further studies aimed at elucidating potential risks in relation to potential improvement of quality of life and, perhaps, longevity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „hormonal“.]",
-      "zdroj": "pubmed:7595179",
+      "signal": "[B] PMID 31858579: „There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly…“",
+      "detail": "There are no accurate estimates of the number of DFSA occurring each year, although assaults are increasingly reported.",
+      "zdroj": "pubmed:31858579",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "9",
+      "klicove_slovo": "assault",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "31858579",
+        "tier": "B",
+        "rok": "2019",
+        "journal": "European review for medical and pharmacological sciences",
+        "cisla": [],
+        "hledano_pod": "9"
+      }
+    },
+    {
+      "signal": "[B] PMID 40411688: „Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked…“",
+      "detail": "Kombucha contains bioactive compounds such as organic acids, antioxidants, and probiotics, which are linked to potential health benefits including improved digestive health, enhanced immune function, and antioxidant activity. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+      "zdroj": "pubmed:40411688",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3553,154 +3331,78 @@
         "neurceno"
       ],
       "cil": "3",
-      "klicove_slovo": "hormonal",
+      "klicove_slovo": "immun",
       "dalsi_kandidati": [
-        "K3",
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "40411688",
+        "tier": "B",
+        "rok": "2025",
+        "journal": "Current nutrition reports",
+        "cisla": [],
+        "hledano_pod": "K4"
+      }
+    },
+    {
+      "signal": "[B] PMID 17554232: „Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein…“",
+      "detail": "Niacin has been used for decades in the treatment of patients with disturbed lipid and lipoprotein metabolism, this being the main cause of atherosclerotic changes in cardiovascular diseases. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „cardiovascular“.]",
+      "zdroj": "pubmed:17554232",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "3",
+      "klicove_slovo": "cardiovascular",
+      "dalsi_kandidati": [
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "17554232",
+        "tier": "B",
+        "rok": "2007",
+        "journal": "Postepy higieny i medycyny doswiadczalnej (Online)",
+        "cisla": [],
+        "hledano_pod": "K4"
+      }
+    },
+    {
+      "signal": "[B] PMID 31214036: „Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex…“",
+      "detail": "Cannabidiol (CBD) is a natural component of cannabis that possesses a widespread and complex immunomodulatory, antioxidant, anxiolytic, and antiepileptic properties. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+      "zdroj": "pubmed:31214036",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "3",
+      "klicove_slovo": "immun",
+      "dalsi_kandidati": [
         "K4"
       ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "7595179",
+        "pmid": "31214036",
         "tier": "B",
-        "rok": "1995",
-        "journal": "Journal of internal medicine",
+        "rok": "2019",
+        "journal": "Frontiers in pharmacology",
         "cisla": [],
         "hledano_pod": "K4"
       }
     },
     {
-      "signal": "[B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“",
-      "detail": "Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential of kratom alkaloids.",
-      "zdroj": "pubmed:37266191",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "K4",
-      "klicove_slovo": "therapeutic",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "37266191",
-        "tier": "B",
-        "rok": "2023",
-        "journal": "Current addiction reports",
-        "cisla": [],
-        "hledano_pod": "K4"
-      }
-    },
-    {
-      "signal": "[B] PMID 27021149: „A number of countries, such as Portugal and the Czech Republic, decriminalised minor drug offenses years ago,…“",
-      "detail": "A number of countries, such as Portugal and the Czech Republic, decriminalised minor drug offenses years ago, with significant savings of money, less incarceration, significant public health benefits, and no significant increase in drug use. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-      "zdroj": "pubmed:27021149",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "popis",
-      "klicove_slovo": "benefit",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "27021149",
-        "tier": "B",
-        "rok": "2016",
-        "journal": "Lancet (London, England)",
-        "cisla": [],
-        "hledano_pod": "K4"
-      }
-    },
-    {
-      "signal": "[B] PMID 12452737: „The elimination half-life of sertraline ranges from 22-36 hours, and once-daily administration is…“",
-      "detail": "The elimination half-life of sertraline ranges from 22-36 hours, and once-daily administration is therapeutically effective. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „therapeutic“.]",
-      "zdroj": "pubmed:12452737",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "K4",
-      "klicove_slovo": "therapeutic",
-      "dalsi_kandidati": [
-        "popis"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "12452737",
-        "tier": "B",
-        "rok": "2002",
-        "journal": "Clinical pharmacokinetics",
-        "cisla": [],
-        "hledano_pod": "popis"
-      }
-    },
-    {
-      "signal": "[B] PMID 34071962: „Metabolites and byproducts generated during alcohol metabolism cause liver damage, leading to ALD via several…“",
-      "detail": "Metabolites and byproducts generated during alcohol metabolism cause liver damage, leading to ALD via several mechanisms, such as impairing lipid metabolism, intensifying inflammatory reactions, and inducing fibrosis.",
-      "zdroj": "pubmed:34071962",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "popis",
-      "klicove_slovo": "metabolism",
-      "dalsi_kandidati": [],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "34071962",
-        "tier": "B",
-        "rok": "2021",
-        "journal": "International journal of molecular sciences",
-        "cisla": [],
-        "hledano_pod": "popis"
-      }
-    },
-    {
-      "signal": "[B] PMID 33417072: „The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and…“",
-      "detail": "The pharmacokinetics of GHB are complex and include nonlinear absorption, metabolism, tissue uptake, and renal elimination processes. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „renal“.]",
-      "zdroj": "pubmed:33417072",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "3",
-      "klicove_slovo": "renal",
-      "dalsi_kandidati": [
-        "popis"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "33417072",
-        "tier": "B",
-        "rok": "2021",
-        "journal": "The AAPS journal",
-        "cisla": [],
-        "hledano_pod": "popis"
-      }
-    },
-    {
-      "signal": "[B] PMID 21366359: „The elimination half-life of duloxetine is approximately 10-12 hours and the volume of distribution is…“",
-      "detail": "The elimination half-life of duloxetine is approximately 10-12 hours and the volume of distribution is approximately 1640 L. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „distribution“.]",
-      "zdroj": "pubmed:21366359",
+      "signal": "[B] PMID 30205806: „It is noteworthy that research has been carried out on the enhancement of silimarin's bioavailability,…“",
+      "detail": "It is noteworthy that research has been carried out on the enhancement of silimarin's bioavailability, especially by the preparation of specific nanoformulas, and its probable additional use together with the chemotherapeutic regimens in the near future. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „availability“.]",
+      "zdroj": "pubmed:30205806",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3710,41 +3412,144 @@
         "neurceno"
       ],
       "cil": "K2",
-      "klicove_slovo": "distribution",
+      "klicove_slovo": "availability",
       "dalsi_kandidati": [
+        "K4",
         "popis"
       ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "21366359",
+        "pmid": "30205806",
         "tier": "B",
-        "rok": "2011",
-        "journal": "Clinical pharmacokinetics",
+        "rok": "2018",
+        "journal": "Anti-cancer agents in medicinal chemistry",
         "cisla": [],
         "hledano_pod": "popis"
       }
     },
     {
-      "signal": "[A] PMID 38084817: „There was no difference at short-term follow-up (SMD 0.07, 95% CI -0.03 to 0.17; 14 studies, 3066…“",
-      "detail": "There was no difference at short-term follow-up (SMD 0.07, 95% CI -0.03 to 0.17; 14 studies, 3066 participants), a very small benefit of MI at medium-term follow-up (SMD 0.12, 95% CI 0.02 to 0.22; 9 studies, 1624 participants), and no difference at long-term follow-up (SMD 0.06, 95% CI -0.05 to 0.17; 8 studies, 1449 participants), all with low-certainty evidence.",
-      "zdroj": "pubmed:38084817",
+      "signal": "[B] PMID 37049411: „This is in part due to the inhibitory effect of ethanol on the absorption of vital nutrients, including…“",
+      "detail": "This is in part due to the inhibitory effect of ethanol on the absorption of vital nutrients, including glucose, amino acids, lipids, water, vitamins, and minerals within the small intestine.",
+      "zdroj": "pubmed:37049411",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
-        "epidemiologicke"
+        "neurceno"
       ],
       "typy_evidence": [
-        "lide"
+        "neurceno"
       ],
       "cil": "popis",
-      "klicove_slovo": "benefit",
+      "klicove_slovo": "absorption",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "38084817",
-        "tier": "A",
+        "pmid": "37049411",
+        "tier": "B",
         "rok": "2023",
-        "journal": "The Cochrane database of systematic reviews",
+        "journal": "Nutrients",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 18847571: „Delta-9-tetrahydrocannabinol (Delta-9-THC) is the main psychoactive ingredient of cannabis.“",
+      "detail": "Delta-9-tetrahydrocannabinol (Delta-9-THC) is the main psychoactive ingredient of cannabis.",
+      "zdroj": "pubmed:18847571",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "popis",
+      "klicove_slovo": "psychoactiv",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "18847571",
+        "tier": "B",
+        "rok": "2008",
+        "journal": "Annales pharmaceutiques francaises",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 24992464: „Ethanol decreases DHA-promoted PS synthesis and accumulation in neurons, which may contribute to the…“",
+      "detail": "Ethanol decreases DHA-promoted PS synthesis and accumulation in neurons, which may contribute to the deleterious effects of ethanol intake.",
+      "zdroj": "pubmed:24992464",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "popis",
+      "klicove_slovo": "accumulation",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "24992464",
+        "tier": "B",
+        "rok": "2014",
+        "journal": "Progress in lipid research",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 31214036: „Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation,…“",
+      "detail": "Moreover, CBD reduces alcohol-related steatosis and fibrosis in the liver by reducing lipid accumulation, stimulating autophagy, modulating inflammation, reducing oxidative stress, and by inducing death of activated hepatic stellate cells. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „death“.]",
+      "zdroj": "pubmed:31214036",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "1",
+      "klicove_slovo": "death",
+      "dalsi_kandidati": [
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "31214036",
+        "tier": "B",
+        "rok": "2019",
+        "journal": "Frontiers in pharmacology",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 17197373: „The distortions in reward processing and altered response to substances of abuse also increase the likelihood…“",
+      "detail": "The distortions in reward processing and altered response to substances of abuse also increase the likelihood that individuals with schizophrenia will self-medicate their subjective distress with abused substances.",
+      "zdroj": "pubmed:17197373",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "popis",
+      "klicove_slovo": "hledáno pod parametry tohoto místa",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "17197373",
+        "tier": "B",
+        "rok": "2006",
+        "journal": "Neurotoxicity research",
         "cisla": [],
         "hledano_pod": "popis"
       }
@@ -3753,9 +3558,9 @@
   "extrakce_bez_vysledku": [
     {
       "druh": "kriterium",
-      "klic": "8",
-      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
-      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+      "klic": "5",
+      "nazev": "Akutní psychiatrická toxicita",
+      "duvod": "prohledáno 4 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
     },
     {
       "druh": "kontext",

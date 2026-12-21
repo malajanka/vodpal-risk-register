@@ -1140,36 +1140,6 @@
                 "ucel": ""
               },
               {
-                "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
-                "detail": "Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption was unlikely to have been a major driver of sociopolitical complexity, underscoring the importance of controlling for nonindependence in cross-cultural studies. [Hledáno pod kritérium 10 — Nehody: doprava, práce, obsluha zařízení, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
-                "zdroj": "pubmed:41730102",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "4",
-                "klicove_slovo": "dependence",
-                "dalsi_kandidati": [
-                  "10"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "41730102",
-                  "tier": "F",
-                  "rok": "2026",
-                  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-                  "cisla": [],
-                  "hledano_pod": "10"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              },
-              {
                 "signal": "[B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly…",
                 "detail": "[B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly habit forming and have tendencies of withdrawal symptoms.\"",
                 "zdroj": "panel_matrix (ručně ověřeno)",
@@ -1207,7 +1177,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Dependence potential — typ evidence k určení [datová mezera]; [F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Dependence potential — typ evidence k určení [datová mezera]; [B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
           },
           {
             "c": "5",
@@ -1244,36 +1214,6 @@
             "rozliseni_modelu": "",
             "opora_typ": null,
             "polozky": [
-              {
-                "signal": "[B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“",
-                "detail": "The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs. [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
-                "zdroj": "pubmed:9432751",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "epidemiologicke"
-                ],
-                "typy_evidence": [
-                  "lide"
-                ],
-                "cil": "6",
-                "klicove_slovo": "anxiety",
-                "dalsi_kandidati": [
-                  "K1"
-                ],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "9432751",
-                  "tier": "B",
-                  "rok": "1997",
-                  "journal": "Therapeutische Umschau. Revue therapeutique",
-                  "cisla": [],
-                  "hledano_pod": "K1"
-                },
-                "zdroj_evidence": "A",
-                "slozka": null,
-                "ucel": ""
-              },
               {
                 "signal": "[B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of…",
                 "detail": "[B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.\" [B] PMID 33027883: \"Kava is also marketed as a dietary supplement in the U.S. and is gaining popularity as a recreational drink in Western countries.\"",
@@ -1319,7 +1259,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
           },
           {
             "c": "7",
@@ -1331,20 +1271,58 @@
             "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[F] PMID 16203308: „Unemployment was highest among those with a history of petrol sniffing.“",
+                "detail": "Unemployment was highest among those with a history of petrol sniffing.",
+                "zdroj": "pubmed:16203308",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "16203308",
+                  "tier": "F",
+                  "rok": "1995",
+                  "journal": "Drug and alcohol review",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
+                "ucel": ""
+              }
+            ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z2 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zduvodneni": "Závažnost Z2 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: [F] PMID 16203308: „Unemployment was highest among those with a history of petrol sniffing.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 2,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": []
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -1352,21 +1330,52 @@
             "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
             "kratky": "Blízcí a děti",
             "model": "tradicni",
-            "stupen": null,
+            "stupen": "2",
             "znacka": "?",
             "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[F] PMID 16442871: „Caregivers had a mean age of 27.8+/-8.32 years and 38.8% (n=994) denoted using herbs.“",
+                "detail": "Caregivers had a mean age of 27.8+/-8.32 years and 38.8% (n=994) denoted using herbs. [čísla ve větě: n=994]",
+                "zdroj": "pubmed:16442871",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "8",
+                "klicove_slovo": "caregiv",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "16442871",
+                  "tier": "F",
+                  "rok": "2006",
+                  "journal": "Journal of the American Dietetic Association",
+                  "cisla": [
+                    "n=994"
+                  ],
+                  "hledano_pod": "8"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": "pravděpodobnost"
+              }
+            ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z2 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "stav": "návrh",
+            "zduvodneni": "Dvoukrok: závažnost Z2 × pravděpodobnost P-střední (38.8 %) → stupeň 2 podle křížové tabulky protokolu v2. Zdroje evidence: C — jen odvození (C), značka nízké jistoty „?“. Zjištění: [F] PMID 16442871: „Caregivers had a mean age of 27.8+/-8.32 years and 38.8% (n=994) denoted using herbs.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 2,
-            "pravdepodobnost": null,
-            "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
+            "pravdepodobnost": "střední",
+            "pravdepodobnost_dukaz": "38.8 %",
             "zdroje_evidence": [
               "C"
             ],
@@ -1427,22 +1436,45 @@
             "model": "tradicni",
             "stupen": null,
             "znacka": "",
-            "jistota": null,
+            "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [],
-            "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [
+            "polozky": [
               {
-                "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
-                "cil": "4",
-                "klicove_slovo": "dependence"
+                "signal": "[F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“",
+                "detail": "In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the influence blood cases.",
+                "zdroj": "pubmed:29659874",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "10",
+                "klicove_slovo": "driving",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "29659874",
+                  "tier": "F",
+                  "rok": "2018",
+                  "journal": "Journal of analytical toxicology",
+                  "cisla": [],
+                  "hledano_pod": "10"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "evidence přiřazena jinam",
-            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 1 položka evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „[F] PMID 41730102: „Despite the cultural significance of kava in many…“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „dependence“). Hranici je potřeba rozhodnout ručně."
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           }
         ]
       }
@@ -1565,9 +1597,9 @@
         "druh": "kontext",
         "polozky": [
           {
-            "signal": "[B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“",
-            "detail": "They have been consumed among Pacific Islanders for centuries.",
-            "zdroj": "pubmed:33027883",
+            "signal": "[B] PMID 21219501: „Evidence appraised on study design (level of evidence) and standard epidemiological criteria for causality.“",
+            "detail": "Evidence appraised on study design (level of evidence) and standard epidemiological criteria for causality.",
+            "zdroj": "pubmed:21219501",
             "stupen_signalu": null,
             "povaha": "extrakce",
             "podtypy_evidence": [
@@ -1577,14 +1609,14 @@
               "neurceno"
             ],
             "cil": "K1",
-            "klicove_slovo": "for centuries",
+            "klicove_slovo": "hledáno pod parametry tohoto místa",
             "dalsi_kandidati": [],
             "pasmo": null,
             "extrakce": {
-              "pmid": "33027883",
+              "pmid": "21219501",
               "tier": "B",
-              "rok": "2020",
-              "journal": "Nutrients",
+              "rok": "2011",
+              "journal": "Drug and alcohol review",
               "cisla": [],
               "hledano_pod": "K1"
             },
@@ -1593,7 +1625,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: [B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+        "popis": "Zjištění: [B] PMID 21219501: „Evidence appraised on study design (level of evidence) and standard epidemiological criteria for causality.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
         "chybi_povinna_data": false
       },
       "K2": {
@@ -1831,37 +1863,9 @@
           "zdroj_evidence": "C",
           "slozka": null,
           "ucel": ""
-        },
-        {
-          "signal": "[F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“",
-          "detail": "Humans have been using psychoactive substances for millennia, despite their potential negative health and social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „psychoactiv“.]",
-          "zdroj": "pubmed:41730102",
-          "stupen_signalu": null,
-          "povaha": "extrakce",
-          "podtypy_evidence": [
-            "neurceno"
-          ],
-          "typy_evidence": [
-            "neurceno"
-          ],
-          "cil": "popis",
-          "klicove_slovo": "psychoactiv",
-          "dalsi_kandidati": [],
-          "pasmo": null,
-          "extrakce": {
-            "pmid": "41730102",
-            "tier": "F",
-            "rok": "2026",
-            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-            "cisla": [],
-            "hledano_pod": "7"
-          },
-          "zdroj_evidence": "neurceno",
-          "slozka": null,
-          "ucel": ""
         }
       ],
-      "popis": "Zjištění: BBB penetration (závažnost 3) — predikce in silico; [F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+      "popis": "Zjištění: BBB penetration (závažnost 3) — predikce in silico.",
       "chybi_povinna_data": false
     },
     "odvozene_produkty": {
@@ -1886,9 +1890,9 @@
   },
   "extrahovana_evidence": [
     {
-      "signal": "[F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“",
-      "detail": "Humans have been using psychoactive substances for millennia, despite their potential negative health and social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „psychoactiv“.]",
-      "zdroj": "pubmed:41730102",
+      "signal": "[F] PMID 16203308: „Unemployment was highest among those with a history of petrol sniffing.“",
+      "detail": "Unemployment was highest among those with a history of petrol sniffing.",
+      "zdroj": "pubmed:16203308",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -1897,23 +1901,23 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "popis",
-      "klicove_slovo": "psychoactiv",
+      "cil": "7",
+      "klicove_slovo": "unemploy",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "41730102",
+        "pmid": "16203308",
         "tier": "F",
-        "rok": "2026",
-        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "rok": "1995",
+        "journal": "Drug and alcohol review",
         "cisla": [],
         "hledano_pod": "7"
       }
     },
     {
-      "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
-      "detail": "Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption was unlikely to have been a major driver of sociopolitical complexity, underscoring the importance of controlling for nonindependence in cross-cultural studies. [Hledáno pod kritérium 10 — Nehody: doprava, práce, obsluha zařízení, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
-      "zdroj": "pubmed:41730102",
+      "signal": "[F] PMID 16442871: „Caregivers had a mean age of 27.8+/-8.32 years and 38.8% (n=994) denoted using herbs.“",
+      "detail": "Caregivers had a mean age of 27.8+/-8.32 years and 38.8% (n=994) denoted using herbs. [čísla ve větě: n=994]",
+      "zdroj": "pubmed:16442871",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -1922,17 +1926,42 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "4",
-      "klicove_slovo": "dependence",
-      "dalsi_kandidati": [
-        "10"
-      ],
+      "cil": "8",
+      "klicove_slovo": "caregiv",
+      "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "41730102",
+        "pmid": "16442871",
         "tier": "F",
-        "rok": "2026",
-        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "rok": "2006",
+        "journal": "Journal of the American Dietetic Association",
+        "cisla": [
+          "n=994"
+        ],
+        "hledano_pod": "8"
+      }
+    },
+    {
+      "signal": "[F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“",
+      "detail": "In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the influence blood cases.",
+      "zdroj": "pubmed:29659874",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "10",
+      "klicove_slovo": "driving",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "29659874",
+        "tier": "F",
+        "rok": "2018",
+        "journal": "Journal of analytical toxicology",
         "cisla": [],
         "hledano_pod": "10"
       }
@@ -1967,36 +1996,9 @@
       }
     },
     {
-      "signal": "[B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“",
-      "detail": "The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs. [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
-      "zdroj": "pubmed:9432751",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "epidemiologicke"
-      ],
-      "typy_evidence": [
-        "lide"
-      ],
-      "cil": "6",
-      "klicove_slovo": "anxiety",
-      "dalsi_kandidati": [
-        "K1"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "9432751",
-        "tier": "B",
-        "rok": "1997",
-        "journal": "Therapeutische Umschau. Revue therapeutique",
-        "cisla": [],
-        "hledano_pod": "K1"
-      }
-    },
-    {
-      "signal": "[B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“",
-      "detail": "They have been consumed among Pacific Islanders for centuries.",
-      "zdroj": "pubmed:33027883",
+      "signal": "[B] PMID 21219501: „Evidence appraised on study design (level of evidence) and standard epidemiological criteria for causality.“",
+      "detail": "Evidence appraised on study design (level of evidence) and standard epidemiological criteria for causality.",
+      "zdroj": "pubmed:21219501",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -2006,14 +2008,14 @@
         "neurceno"
       ],
       "cil": "K1",
-      "klicove_slovo": "for centuries",
+      "klicove_slovo": "hledáno pod parametry tohoto místa",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "33027883",
+        "pmid": "21219501",
         "tier": "B",
-        "rok": "2020",
-        "journal": "Nutrients",
+        "rok": "2011",
+        "journal": "Drug and alcohol review",
         "cisla": [],
         "hledano_pod": "K1"
       }
@@ -2025,12 +2027,6 @@
       "klic": "5",
       "nazev": "Akutní psychiatrická toxicita",
       "duvod": "prohledáno 2 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
-    },
-    {
-      "druh": "kriterium",
-      "klic": "8",
-      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
-      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
     },
     {
       "druh": "kontext",

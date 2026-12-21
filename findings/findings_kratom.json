@@ -626,6 +626,36 @@
                 "ucel": ""
               },
               {
+                "signal": "[B] PMID 41275505: „Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar…“",
+                "detail": "Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar affinity, greater efficacy than mitragynine, and often exceeding the potency of morphine. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „μ-opioid“.]",
+                "zdroj": "pubmed:41275505",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "μ-opioid",
+                "dalsi_kandidati": [
+                  "K4"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "41275505",
+                  "tier": "B",
+                  "rok": "2025",
+                  "journal": "Pharmaceutical biology",
+                  "cisla": [],
+                  "hledano_pod": "K4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement.",
                 "detail": "Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement.",
                 "zdroj": "panel_matrix (ručně ověřeno)",
@@ -714,6 +744,11 @@
                 "klicove_slovo": "dependence"
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
+              },
+              {
                 "signal": "[B] PMID 24619569: „Adverse health and social consequences relate to the use of unknown and contaminated (end) substances,…“",
                 "cil": "b",
                 "klicove_slovo": "contaminat"
@@ -737,7 +772,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; neklinická evidence (5 položek) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: „Animal experiments demonstrate robust…“ → kritérium 4; „[B] PMID 24619569: „Adverse health and social consequences…“ → kritérium b; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 24619569: \"Adverse health and social consequences…“ → kritérium b; „[B] PMID 28911631: \"Therefore, the United Nations Office on…“ → kritérium b. Zjištění: Opioid receptor agonism (mitragynine) (závažnost 3) — odvození z podobných látek nebo chemické třídy (read-across); FDA adverse events (závažnost 4) — regulační a dozorové zdroje; Respiratory toxicity (mitragynine) — downgraded from HIGH (závažnost 3) — predikce in silico, studie na zvířatech; hERG II inhibition (závažnost 3) — predikce in silico; LD50 (acute, oral, in silico) (závažnost 2) — predikce in silico; Opioid potency in humans — typ evidence k určení [datová mezera]; Respiratory depression threshold — typ evidence k určení [datová mezera]; Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement. (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; MOE 263-2,105 at realistic whole-leaf doses, narrowing to ~70 at self-reported extremes.… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Hepatotoxicity: Tier F (pkCSM/Deep-PK, internally discordant) + Tier D (case reports) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; neklinická evidence (5 položek) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: „Animal experiments demonstrate robust…“ → kritérium 4; „[B] PMID 31099038: „Serious effects of seizure (6.1%),…“ → kritérium 4; „[B] PMID 24619569: „Adverse health and social consequences…“ → kritérium b; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 24619569: \"Adverse health and social consequences…“ → kritérium b; „[B] PMID 28911631: \"Therefore, the United Nations Office on…“ → kritérium b. Zjištění: Opioid receptor agonism (mitragynine) (závažnost 3) — odvození z podobných látek nebo chemické třídy (read-across); FDA adverse events (závažnost 4) — regulační a dozorové zdroje; Respiratory toxicity (mitragynine) — downgraded from HIGH (závažnost 3) — predikce in silico, studie na zvířatech; hERG II inhibition (závažnost 3) — predikce in silico; LD50 (acute, oral, in silico) (závažnost 2) — predikce in silico; Opioid potency in humans — typ evidence k určení [datová mezera]; Respiratory depression threshold — typ evidence k určení [datová mezera]; [B] PMID 41275505: „Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement. (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; MOE 263-2,105 at realistic whole-leaf doses, narrowing to ~70 at self-reported extremes.… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Hepatotoxicity: Tier F (pkCSM/Deep-PK, internally discordant) + Tier D (case reports) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
           },
           {
             "c": "2",
@@ -977,6 +1012,38 @@
                 "ucel": ""
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "detail": "Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%), coma (2.3%), and cardiac or respiratory arrest (0.6%) were also reported. [Hledáno pod kritérium 6 — Chronické poruchy duševního zdraví a kognice, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+                "zdroj": "pubmed:31099038",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "withdrawal",
+                "dalsi_kandidati": [
+                  "6",
+                  "5",
+                  "1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31099038",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Pharmacotherapy",
+                  "cisla": [],
+                  "hledano_pod": "6"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "[B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“",
                 "detail": "A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and adverse effects to increase understanding and evaluate potential use as an alternative treatment for opioid dependence. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
                 "zdroj": "pubmed:31999896",
@@ -1007,9 +1074,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 39134892: „Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with…“",
-                "detail": "Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with assessment, diagnostic, and therapeutic recommendations for KUD. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
-                "zdroj": "pubmed:39134892",
+                "signal": "[B] PMID 42520100: „Common motivations for kratom use included pain relief, self-treatment of mental health conditions,…“",
+                "detail": "Common motivations for kratom use included pain relief, self-treatment of mental health conditions, mitigation of substance withdrawal, and enhancement of energy or mood. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+                "zdroj": "pubmed:42520100",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1019,16 +1086,14 @@
                   "neurceno"
                 ],
                 "cil": "4",
-                "klicove_slovo": "use disorder",
-                "dalsi_kandidati": [
-                  "K4"
-                ],
+                "klicove_slovo": "withdrawal",
+                "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "39134892",
+                  "pmid": "42520100",
                   "tier": "B",
-                  "rok": "2024",
-                  "journal": "Current psychiatry reports",
+                  "rok": "2027",
+                  "journal": "Substance use & misuse",
                   "cisla": [],
                   "hledano_pod": "K4"
                 },
@@ -1069,11 +1134,6 @@
             ],
             "prirazeno_jinam": [
               {
-                "signal": "[B] PMID 26511390: „Relatively new to the illicit market and used in a manner different from its traditional applications,…“",
-                "cil": "K2",
-                "klicove_slovo": "illicit market"
-              },
-              {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
                 "klicove_slovo": "benzodiazepin"
@@ -1092,7 +1152,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (1 položka), proto je označený „?“; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; evidence v počtu 2 položky se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 26511390: „Relatively new to the illicit market…“ → kritérium K2; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 32682371: \"The prevalence of kratom use has…“ → kritérium K2; „[B] PMID 41275505: \"Regulatory surveillance, poison-center…“ → kritérium K2. Zjištění: [B] PMID 41275505: „Animal experiments demonstrate robust antinociceptive effects, respiratory depression, tolerance, dependence,…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 39134892: „Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Decent individual tiers that actively disagree - certainty scored down accordingly. (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (1 položka), proto je označený „?“; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; evidence v počtu 2 položky se váže na jiného modelového uživatele a do tohoto stupně nevstupuje; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 32682371: \"The prevalence of kratom use has…“ → kritérium K2; „[B] PMID 41275505: \"Regulatory surveillance, poison-center…“ → kritérium K2. Zjištění: [B] PMID 41275505: „Animal experiments demonstrate robust antinociceptive effects, respiratory depression, tolerance, dependence,…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 42520100: „Common motivations for kratom use included pain relief, self-treatment of mental health conditions,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Decent individual tiers that actively disagree - certainty scored down accordingly. (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
           },
           {
             "c": "5",
@@ -1140,6 +1200,11 @@
                 "signal": "[F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“",
                 "cil": "6",
                 "klicove_slovo": "mood disorder"
+              },
+              {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
               },
               {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
@@ -1192,34 +1257,6 @@
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
                 "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 27018165: „Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant,…“",
-                "detail": "Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant, and muscle relaxant properties.",
-                "zdroj": "pubmed:27018165",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "6",
-                "klicove_slovo": "depress",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "27018165",
-                  "tier": "B",
-                  "rok": "2016",
-                  "journal": "Brain research bulletin",
-                  "cisla": [],
-                  "hledano_pod": "6"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -1245,6 +1282,11 @@
                 "klicove_slovo": "dependence"
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
+              },
+              {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
                 "klicove_slovo": "benzodiazepin"
@@ -1253,7 +1295,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 27018165: „Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "7",
@@ -1263,22 +1305,60 @@
             "stupen": null,
             "znacka": "?",
             "jistota": 2,
-            "rozliseni_modelu": "",
+            "rozliseni_modelu": "nerozlišeno v datech",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[F] PMID 32285981: „Results were inconclusive on whether there was a difference in kratom use by race, household income or…“",
+                "detail": "Results were inconclusive on whether there was a difference in kratom use by race, household income or employment status.",
+                "zdroj": "pubmed:32285981",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "employment",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "32285981",
+                  "tier": "F",
+                  "rok": "2021",
+                  "journal": "Addiction (Abingdon, England)",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
+                "ucel": ""
+              }
+            ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: [F] PMID 32285981: „Results were inconclusive on whether there was a difference in kratom use by race, household income or…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": []
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -1314,46 +1394,12 @@
             "model": "list_nizka",
             "stupen": null,
             "znacka": "",
-            "jistota": 2,
-            "rozliseni_modelu": "nerozlišeno v datech",
+            "jistota": null,
+            "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [
-              {
-                "signal": "[F] PMID 36864012: „All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the…“",
-                "detail": "All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the spread of these drugs and their abuse.",
-                "zdroj": "pubmed:36864012",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "9",
-                "klicove_slovo": "criminal justice",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "36864012",
-                  "tier": "F",
-                  "rok": "2024",
-                  "journal": "Journal of psychoactive drugs",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              }
-            ],
+            "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
-              {
-                "signal": "[F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“",
-                "cil": "10",
-                "klicove_slovo": "driver"
-              },
               {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
@@ -1367,8 +1413,8 @@
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 36864012: „All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 2 položky evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → modifikátor a — Interakce a kombinované užívání (podle slova „benzodiazepin“); „[B] PMID 28911631: \"Therefore, the United Nations Office on Drugs and…“ → modifikátor b — Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí (podle slova „vaping“). Hranici je potřeba rozhodnout ručně."
           },
           {
             "c": "10",
@@ -1382,9 +1428,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“",
-                "detail": "In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA, USA. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „driver“.]",
-                "zdroj": "pubmed:37670456",
+                "signal": "[F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“",
+                "detail": "In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the influence blood cases.",
+                "zdroj": "pubmed:29659874",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1394,18 +1440,16 @@
                   "neurceno"
                 ],
                 "cil": "10",
-                "klicove_slovo": "driver",
-                "dalsi_kandidati": [
-                  "9"
-                ],
+                "klicove_slovo": "driving",
+                "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "37670456",
+                  "pmid": "29659874",
                   "tier": "F",
-                  "rok": "2023",
+                  "rok": "2018",
                   "journal": "Journal of analytical toxicology",
                   "cisla": [],
-                  "hledano_pod": "9"
+                  "hledano_pod": "10"
                 },
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
@@ -1438,7 +1482,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           }
         ]
       },
@@ -1619,6 +1663,36 @@
                 "ucel": ""
               },
               {
+                "signal": "[B] PMID 41275505: „Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar…“",
+                "detail": "Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar affinity, greater efficacy than mitragynine, and often exceeding the potency of morphine. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „μ-opioid“.]",
+                "zdroj": "pubmed:41275505",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "μ-opioid",
+                "dalsi_kandidati": [
+                  "K4"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "41275505",
+                  "tier": "B",
+                  "rok": "2025",
+                  "journal": "Pharmaceutical biology",
+                  "cisla": [],
+                  "hledano_pod": "K4"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement.",
                 "detail": "Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement.",
                 "zdroj": "panel_matrix (ručně ověřeno)",
@@ -1707,6 +1781,11 @@
                 "klicove_slovo": "dependence"
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
+              },
+              {
                 "signal": "[B] PMID 24619569: „Adverse health and social consequences relate to the use of unknown and contaminated (end) substances,…“",
                 "cil": "b",
                 "klicove_slovo": "contaminat"
@@ -1730,7 +1809,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; neklinická evidence (5 položek) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: „Animal experiments demonstrate robust…“ → kritérium 4; „[B] PMID 24619569: „Adverse health and social consequences…“ → kritérium b; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 24619569: \"Adverse health and social consequences…“ → kritérium b; „[B] PMID 28911631: \"Therefore, the United Nations Office on…“ → kritérium b. Zjištění: Opioid receptor agonism (mitragynine) (závažnost 3) — odvození z podobných látek nebo chemické třídy (read-across); FDA adverse events (závažnost 4) — regulační a dozorové zdroje; Respiratory toxicity (mitragynine) — downgraded from HIGH (závažnost 3) — predikce in silico, studie na zvířatech; hERG II inhibition (závažnost 3) — predikce in silico; LD50 (acute, oral, in silico) (závažnost 2) — predikce in silico; Opioid potency in humans — typ evidence k určení [datová mezera]; Respiratory depression threshold — typ evidence k určení [datová mezera]; Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement. (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; MOE 263-2,105 at realistic whole-leaf doses, narrowing to ~70 at self-reported extremes.… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Hepatotoxicity: Tier F (pkCSM/Deep-PK, internally discordant) + Tier D (case reports) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; neklinická evidence (5 položek) stojí vedle ní jako podpora; sebraná data neoddělují modelové uživatele, takže se stupeň u obou modelů neliší jen proto, že ho nebylo z čeho rozlišit; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: „Animal experiments demonstrate robust…“ → kritérium 4; „[B] PMID 31099038: „Serious effects of seizure (6.1%),…“ → kritérium 4; „[B] PMID 24619569: „Adverse health and social consequences…“ → kritérium b; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 24619569: \"Adverse health and social consequences…“ → kritérium b; „[B] PMID 28911631: \"Therefore, the United Nations Office on…“ → kritérium b. Zjištění: Opioid receptor agonism (mitragynine) (závažnost 3) — odvození z podobných látek nebo chemické třídy (read-across); FDA adverse events (závažnost 4) — regulační a dozorové zdroje; Respiratory toxicity (mitragynine) — downgraded from HIGH (závažnost 3) — predikce in silico, studie na zvířatech; hERG II inhibition (závažnost 3) — predikce in silico; LD50 (acute, oral, in silico) (závažnost 2) — predikce in silico; Opioid potency in humans — typ evidence k určení [datová mezera]; Respiratory depression threshold — typ evidence k určení [datová mezera]; [B] PMID 41275505: „Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier B: rat dose-response study (Psychopharmacology 2022) + human PK content measurement. (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; MOE 263-2,105 at realistic whole-leaf doses, narrowing to ~70 at self-reported extremes.… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Hepatotoxicity: Tier F (pkCSM/Deep-PK, internally discordant) + Tier D (case reports) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
           },
           {
             "c": "2",
@@ -1998,6 +2077,38 @@
                 "ucel": ""
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "detail": "Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%), coma (2.3%), and cardiac or respiratory arrest (0.6%) were also reported. [Hledáno pod kritérium 6 — Chronické poruchy duševního zdraví a kognice, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+                "zdroj": "pubmed:31099038",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "withdrawal",
+                "dalsi_kandidati": [
+                  "6",
+                  "5",
+                  "1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "31099038",
+                  "tier": "B",
+                  "rok": "2019",
+                  "journal": "Pharmacotherapy",
+                  "cisla": [],
+                  "hledano_pod": "6"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
                 "signal": "[B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“",
                 "detail": "A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and adverse effects to increase understanding and evaluate potential use as an alternative treatment for opioid dependence. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
                 "zdroj": "pubmed:31999896",
@@ -2028,9 +2139,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 39134892: „Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with…“",
-                "detail": "Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with assessment, diagnostic, and therapeutic recommendations for KUD. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
-                "zdroj": "pubmed:39134892",
+                "signal": "[B] PMID 42520100: „Common motivations for kratom use included pain relief, self-treatment of mental health conditions,…“",
+                "detail": "Common motivations for kratom use included pain relief, self-treatment of mental health conditions, mitigation of substance withdrawal, and enhancement of energy or mood. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+                "zdroj": "pubmed:42520100",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -2040,16 +2151,14 @@
                   "neurceno"
                 ],
                 "cil": "4",
-                "klicove_slovo": "use disorder",
-                "dalsi_kandidati": [
-                  "K4"
-                ],
+                "klicove_slovo": "withdrawal",
+                "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "39134892",
+                  "pmid": "42520100",
                   "tier": "B",
-                  "rok": "2024",
-                  "journal": "Current psychiatry reports",
+                  "rok": "2027",
+                  "journal": "Substance use & misuse",
                   "cisla": [],
                   "hledano_pod": "K4"
                 },
@@ -2087,11 +2196,6 @@
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
-                "signal": "[B] PMID 26511390: „Relatively new to the illicit market and used in a manner different from its traditional applications,…“",
-                "cil": "K2",
-                "klicove_slovo": "illicit market"
-              },
-              {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
                 "klicove_slovo": "benzodiazepin"
@@ -2110,7 +2214,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 26511390: „Relatively new to the illicit market…“ → kritérium K2; „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 32682371: \"The prevalence of kratom use has…“ → kritérium K2; „[B] PMID 41275505: \"Regulatory surveillance, poison-center…“ → kritérium K2. Zjištění: Dependence / withdrawal (závažnost 3) — experimentální a klinické studie; Tier C (FAERS) + Tier B (Vicknasingam 2020, Huestis 2022 - no measurable withdrawal) +… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; [B] PMID 41275505: „Animal experiments demonstrate robust antinociceptive effects, respiratory depression, tolerance, dependence,…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 39134892: „Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Decent individual tiers that actively disagree - certainty scored down accordingly. (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → kritérium a; „[B] PMID 32682371: \"The prevalence of kratom use has…“ → kritérium K2; „[B] PMID 41275505: \"Regulatory surveillance, poison-center…“ → kritérium K2. Zjištění: Dependence / withdrawal (závažnost 3) — experimentální a klinické studie; Tier C (FAERS) + Tier B (Vicknasingam 2020, Huestis 2022 - no measurable withdrawal) +… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; [B] PMID 41275505: „Animal experiments demonstrate robust antinociceptive effects, respiratory depression, tolerance, dependence,…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 31999896: „A review of the literature was performed to characterize kratom's pharmacology, clinical efficacy, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 42520100: „Common motivations for kratom use included pain relief, self-treatment of mental health conditions,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Decent individual tiers that actively disagree - certainty scored down accordingly. (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
           },
           {
             "c": "5",
@@ -2158,6 +2262,11 @@
                 "signal": "[F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“",
                 "cil": "6",
                 "klicove_slovo": "mood disorder"
+              },
+              {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
               },
               {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
@@ -2210,34 +2319,6 @@
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
                 "ucel": ""
-              },
-              {
-                "signal": "[B] PMID 27018165: „Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant,…“",
-                "detail": "Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant, and muscle relaxant properties.",
-                "zdroj": "pubmed:27018165",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "6",
-                "klicove_slovo": "depress",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "27018165",
-                  "tier": "B",
-                  "rok": "2016",
-                  "journal": "Brain research bulletin",
-                  "cisla": [],
-                  "hledano_pod": "6"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -2263,6 +2344,11 @@
                 "klicove_slovo": "dependence"
               },
               {
+                "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+                "cil": "4",
+                "klicove_slovo": "withdrawal"
+              },
+              {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
                 "klicove_slovo": "benzodiazepin"
@@ -2271,7 +2357,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 27018165: „Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38153407: „While observations suggest a possible association between kratom use and individuals with post-secondary…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "7",
@@ -2281,22 +2367,60 @@
             "stupen": null,
             "znacka": "?",
             "jistota": 2,
-            "rozliseni_modelu": "",
+            "rozliseni_modelu": "nerozlišeno v datech",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[F] PMID 32285981: „Results were inconclusive on whether there was a difference in kratom use by race, household income or…“",
+                "detail": "Results were inconclusive on whether there was a difference in kratom use by race, household income or employment status.",
+                "zdroj": "pubmed:32285981",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "employment",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "32285981",
+                  "tier": "F",
+                  "rok": "2021",
+                  "journal": "Addiction (Abingdon, England)",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
+                "ucel": ""
+              }
+            ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zduvodneni": "Závažnost Z5 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: [F] PMID 32285981: „Results were inconclusive on whether there was a difference in kratom use by race, household income or…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 5,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": []
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -2332,46 +2456,12 @@
             "model": "list_vysoka",
             "stupen": null,
             "znacka": "",
-            "jistota": 2,
-            "rozliseni_modelu": "nerozlišeno v datech",
+            "jistota": null,
+            "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [
-              {
-                "signal": "[F] PMID 36864012: „All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the…“",
-                "detail": "All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the spread of these drugs and their abuse.",
-                "zdroj": "pubmed:36864012",
-                "stupen_signalu": null,
-                "povaha": "extrakce",
-                "podtypy_evidence": [
-                  "neurceno"
-                ],
-                "typy_evidence": [
-                  "neurceno"
-                ],
-                "cil": "9",
-                "klicove_slovo": "criminal justice",
-                "dalsi_kandidati": [],
-                "pasmo": null,
-                "extrakce": {
-                  "pmid": "36864012",
-                  "tier": "F",
-                  "rok": "2024",
-                  "journal": "Journal of psychoactive drugs",
-                  "cisla": [],
-                  "hledano_pod": "9"
-                },
-                "zdroj_evidence": "neurceno",
-                "slozka": null,
-                "ucel": ""
-              }
-            ],
+            "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
-              {
-                "signal": "[F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“",
-                "cil": "10",
-                "klicove_slovo": "driver"
-              },
               {
                 "signal": "[B] PMID 41275505: \"Animal experiments demonstrate robust antinociceptive effects,…",
                 "cil": "a",
@@ -2385,8 +2475,8 @@
             ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 36864012: „All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 2 položky evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „[B] PMID 41275505: \"Animal experiments demonstrate robust…“ → modifikátor a — Interakce a kombinované užívání (podle slova „benzodiazepin“); „[B] PMID 28911631: \"Therefore, the United Nations Office on Drugs and…“ → modifikátor b — Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí (podle slova „vaping“). Hranici je potřeba rozhodnout ručně."
           },
           {
             "c": "10",
@@ -2400,9 +2490,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“",
-                "detail": "In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA, USA. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „driver“.]",
-                "zdroj": "pubmed:37670456",
+                "signal": "[F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“",
+                "detail": "In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the influence blood cases.",
+                "zdroj": "pubmed:29659874",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -2412,18 +2502,16 @@
                   "neurceno"
                 ],
                 "cil": "10",
-                "klicove_slovo": "driver",
-                "dalsi_kandidati": [
-                  "9"
-                ],
+                "klicove_slovo": "driving",
+                "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "37670456",
+                  "pmid": "29659874",
                   "tier": "F",
-                  "rok": "2023",
+                  "rok": "2018",
                   "journal": "Journal of analytical toxicology",
                   "cisla": [],
-                  "hledano_pod": "9"
+                  "hledano_pod": "10"
                 },
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
@@ -2456,7 +2544,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           }
         ]
       }
@@ -2905,37 +2993,6 @@
             "ucel": ""
           },
           {
-            "signal": "[B] PMID 26511390: „Relatively new to the illicit market and used in a manner different from its traditional applications,…“",
-            "detail": "Relatively new to the illicit market and used in a manner different from its traditional applications, preparations of kratom are touted by many as a safe and legal psychoactive product that improves mood, relieves pain, and may provide benefits in opiate addiction. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „illicit market“.]",
-            "zdroj": "pubmed:26511390",
-            "stupen_signalu": null,
-            "povaha": "extrakce",
-            "podtypy_evidence": [
-              "neurceno"
-            ],
-            "typy_evidence": [
-              "neurceno"
-            ],
-            "cil": "K2",
-            "klicove_slovo": "illicit market",
-            "dalsi_kandidati": [
-              "4",
-              "popis"
-            ],
-            "pasmo": null,
-            "extrakce": {
-              "pmid": "26511390",
-              "tier": "B",
-              "rok": "2016",
-              "journal": "International journal of legal medicine",
-              "cisla": [],
-              "hledano_pod": "K4"
-            },
-            "zdroj_evidence": "neurceno",
-            "slozka": null,
-            "ucel": ""
-          },
-          {
             "signal": "[B] PMID 32682371: \"The prevalence of kratom use has drastically increased worldwide,…",
             "detail": "[B] PMID 32682371: \"The prevalence of kratom use has drastically increased worldwide, raising concerns among healthcare providers, particularly regarding the availability of efficacious treatment options for kratom dependence.\" [B] PMID 31595417: \"While traditional drugs of abuse such as cocaine remain popular, recreational use of newer synthetic drugs has continued to increase, but the prevalence of use is likely underestimated.\" [B] PMID 27018165: \"This substance has become widely available in other countries like Europe and United States due to its opium- and coca-like effects.\"",
             "zdroj": "panel_matrix (ručně ověřeno)",
@@ -2994,7 +3051,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: Not under UN international scheduling convention. — typ evidence k určení [uklidňující zjištění]; [B] PMID 26511390: „Relatively new to the illicit market and used in a manner different from its traditional applications,…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 32682371: \"The prevalence of kratom use has drastically increased worldwide,… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]; [B] PMID 41275505: \"Regulatory surveillance, poison-center data, and marketplace audits… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "popis": "Zjištění: Not under UN international scheduling convention. — typ evidence k určení [uklidňující zjištění]; [B] PMID 32682371: \"The prevalence of kratom use has drastically increased worldwide,… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]; [B] PMID 41275505: \"Regulatory surveillance, poison-center data, and marketplace audits… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
         "chybi_povinna_data": false
       },
       "K3": {
@@ -3066,6 +3123,36 @@
             "ucel": ""
           },
           {
+            "signal": "[A] PMID 32858563: „This study includes a systematic review assessing treatment of kratom-dependent patients with…“",
+            "detail": "This study includes a systematic review assessing treatment of kratom-dependent patients with buprenorphine-naloxone; a case series of our kratom-dependent patients; calculation of the correlation between the kratom dose and the buprenorphine-naloxone dose required to treat kratom-associated OUD; and our proposed starting doses for using buprenorphine-naloxone to treat kratom OUD.",
+            "zdroj": "pubmed:32858563",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "epidemiologicke",
+              "kazuistiky"
+            ],
+            "typy_evidence": [
+              "lide",
+              "lide"
+            ],
+            "cil": "K4",
+            "klicove_slovo": "hledáno pod parametry tohoto místa",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "32858563",
+              "tier": "A",
+              "rok": "2021",
+              "journal": "Journal of addiction medicine",
+              "cisla": [],
+              "hledano_pod": "K4"
+            },
+            "zdroj_evidence": "A",
+            "slozka": null,
+            "ucel": ""
+          },
+          {
             "signal": "[B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“",
             "detail": "Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential of kratom alkaloids.",
             "zdroj": "pubmed:37266191",
@@ -3094,7 +3181,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: [B] PMID 38217374: „While awaiting clinical trial results, the pre-clinical evidence suggests a range of potential therapeutic…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+        "popis": "Zjištění: [B] PMID 38217374: „While awaiting clinical trial results, the pre-clinical evidence suggests a range of potential therapeutic…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena]; [A] PMID 32858563: „This study includes a systematic review assessing treatment of kratom-dependent patients with…“ — epidemiologické studie, kazuistiky a hlášení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 37266191: „Such data describe real-world kratom use, leaving unaddressed human abuse liability or therapeutic potential…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
         "chybi_povinna_data": false
       },
       "K5": {
@@ -3161,9 +3248,9 @@
           "ucel": ""
         },
         {
-          "signal": "[F] PMID 38105430: „Posts predominantly identified benefits but also negative outcomes of kratom use.“",
-          "detail": "Posts predominantly identified benefits but also negative outcomes of kratom use. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-          "zdroj": "pubmed:38105430",
+          "signal": "[F] PMID 35389321: „PWUKs report a dose-dependent benefit for alleviating pain and relieving negative moods.“",
+          "detail": "PWUKs report a dose-dependent benefit for alleviating pain and relieving negative moods. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
+          "zdroj": "pubmed:35389321",
           "stupen_signalu": null,
           "povaha": "extrakce",
           "podtypy_evidence": [
@@ -3177,10 +3264,10 @@
           "dalsi_kandidati": [],
           "pasmo": null,
           "extrakce": {
-            "pmid": "38105430",
+            "pmid": "35389321",
             "tier": "F",
-            "rok": "2024",
-            "journal": "Journal of addictive diseases",
+            "rok": "2022",
+            "journal": "The American journal of drug and alcohol abuse",
             "cisla": [],
             "hledano_pod": "K4"
           },
@@ -3189,7 +3276,7 @@
           "ucel": ""
         }
       ],
-      "popis": "Zjištění: BBB penetration (závažnost 4) — predikce in silico; [F] PMID 38105430: „Posts predominantly identified benefits but also negative outcomes of kratom use.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+      "popis": "Zjištění: BBB penetration (závažnost 4) — predikce in silico; [F] PMID 35389321: „PWUKs report a dose-dependent benefit for alleviating pain and relieving negative moods.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
       "chybi_povinna_data": false
     },
     "odvozene_produkty": {
@@ -3294,9 +3381,9 @@
       }
     },
     {
-      "signal": "[B] PMID 27018165: „Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant,…“",
-      "detail": "Findings also showed that M. speciosa extracts possess antinociceptive, anti-inflammatory, anti-depressant, and muscle relaxant properties.",
-      "zdroj": "pubmed:27018165",
+      "signal": "[B] PMID 31099038: „Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%),…“",
+      "detail": "Serious effects of seizure (6.1%), withdrawal (6.1%), hallucinations (4.8%), respiratory depression (2.8%), coma (2.3%), and cardiac or respiratory arrest (0.6%) were also reported. [Hledáno pod kritérium 6 — Chronické poruchy duševního zdraví a kognice, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+      "zdroj": "pubmed:31099038",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3305,15 +3392,19 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "6",
-      "klicove_slovo": "depress",
-      "dalsi_kandidati": [],
+      "cil": "4",
+      "klicove_slovo": "withdrawal",
+      "dalsi_kandidati": [
+        "6",
+        "5",
+        "1"
+      ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "27018165",
+        "pmid": "31099038",
         "tier": "B",
-        "rok": "2016",
-        "journal": "Brain research bulletin",
+        "rok": "2019",
+        "journal": "Pharmacotherapy",
         "cisla": [],
         "hledano_pod": "6"
       }
@@ -3371,9 +3462,34 @@
       }
     },
     {
-      "signal": "[F] PMID 37670456: „In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA,…“",
-      "detail": "In this paper, we evaluate 3 years (2017-2019) worth of DUID data from arrested drivers in Orange County, CA, USA. [Hledáno pod kritérium 9 — Násilí, kriminalita a narušení veřejného pořádku pod vlivem, ale podle pravidla S4 patří věta sem, podle slova „driver“.]",
-      "zdroj": "pubmed:37670456",
+      "signal": "[F] PMID 32285981: „Results were inconclusive on whether there was a difference in kratom use by race, household income or…“",
+      "detail": "Results were inconclusive on whether there was a difference in kratom use by race, household income or employment status.",
+      "zdroj": "pubmed:32285981",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "7",
+      "klicove_slovo": "employment",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "32285981",
+        "tier": "F",
+        "rok": "2021",
+        "journal": "Addiction (Abingdon, England)",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[F] PMID 29659874: „In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the…“",
+      "detail": "In 2017 carfentanil was the second most frequently detected drug, after ethanol, in driving under the influence blood cases.",
+      "zdroj": "pubmed:29659874",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3383,43 +3499,16 @@
         "neurceno"
       ],
       "cil": "10",
-      "klicove_slovo": "driver",
-      "dalsi_kandidati": [
-        "9"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "37670456",
-        "tier": "F",
-        "rok": "2023",
-        "journal": "Journal of analytical toxicology",
-        "cisla": [],
-        "hledano_pod": "9"
-      }
-    },
-    {
-      "signal": "[F] PMID 36864012: „All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the…“",
-      "detail": "All drugs were primarily covered in a criminal justice context, and articles highlighted concern about the spread of these drugs and their abuse.",
-      "zdroj": "pubmed:36864012",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "9",
-      "klicove_slovo": "criminal justice",
+      "klicove_slovo": "driving",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "36864012",
+        "pmid": "29659874",
         "tier": "F",
-        "rok": "2024",
-        "journal": "Journal of psychoactive drugs",
+        "rok": "2018",
+        "journal": "Journal of analytical toxicology",
         "cisla": [],
-        "hledano_pod": "9"
+        "hledano_pod": "10"
       }
     },
     {
@@ -3477,33 +3566,6 @@
       }
     },
     {
-      "signal": "[B] PMID 39134892: „Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with…“",
-      "detail": "Similarities and differences between kratom use disorder (KUD) and other SUDs are explored, along with assessment, diagnostic, and therapeutic recommendations for KUD. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
-      "zdroj": "pubmed:39134892",
-      "stupen_signalu": null,
-      "povaha": "extrakce",
-      "podtypy_evidence": [
-        "neurceno"
-      ],
-      "typy_evidence": [
-        "neurceno"
-      ],
-      "cil": "4",
-      "klicove_slovo": "use disorder",
-      "dalsi_kandidati": [
-        "K4"
-      ],
-      "pasmo": null,
-      "extrakce": {
-        "pmid": "39134892",
-        "tier": "B",
-        "rok": "2024",
-        "journal": "Current psychiatry reports",
-        "cisla": [],
-        "hledano_pod": "K4"
-      }
-    },
-    {
       "signal": "[B] PMID 38217374: „While awaiting clinical trial results, the pre-clinical evidence suggests a range of potential therapeutic…“",
       "detail": "While awaiting clinical trial results, the pre-clinical evidence suggests a range of potential therapeutic applications for kratom with careful consideration of potential adverse effects.",
       "zdroj": "pubmed:38217374",
@@ -3529,9 +3591,9 @@
       }
     },
     {
-      "signal": "[B] PMID 26511390: „Relatively new to the illicit market and used in a manner different from its traditional applications,…“",
-      "detail": "Relatively new to the illicit market and used in a manner different from its traditional applications, preparations of kratom are touted by many as a safe and legal psychoactive product that improves mood, relieves pain, and may provide benefits in opiate addiction. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „illicit market“.]",
-      "zdroj": "pubmed:26511390",
+      "signal": "[B] PMID 41275505: „Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar…“",
+      "detail": "Pharmacological studies consistently identify 7-OH as a partial μ-opioid receptor agonist with nanomolar affinity, greater efficacy than mitragynine, and often exceeding the potency of morphine. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „μ-opioid“.]",
+      "zdroj": "pubmed:41275505",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3540,18 +3602,44 @@
       "typy_evidence": [
         "neurceno"
       ],
-      "cil": "K2",
-      "klicove_slovo": "illicit market",
+      "cil": "1",
+      "klicove_slovo": "μ-opioid",
       "dalsi_kandidati": [
-        "4",
-        "popis"
+        "K4"
       ],
       "pasmo": null,
       "extrakce": {
-        "pmid": "26511390",
+        "pmid": "41275505",
         "tier": "B",
-        "rok": "2016",
-        "journal": "International journal of legal medicine",
+        "rok": "2025",
+        "journal": "Pharmaceutical biology",
+        "cisla": [],
+        "hledano_pod": "K4"
+      }
+    },
+    {
+      "signal": "[A] PMID 32858563: „This study includes a systematic review assessing treatment of kratom-dependent patients with…“",
+      "detail": "This study includes a systematic review assessing treatment of kratom-dependent patients with buprenorphine-naloxone; a case series of our kratom-dependent patients; calculation of the correlation between the kratom dose and the buprenorphine-naloxone dose required to treat kratom-associated OUD; and our proposed starting doses for using buprenorphine-naloxone to treat kratom OUD.",
+      "zdroj": "pubmed:32858563",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "epidemiologicke",
+        "kazuistiky"
+      ],
+      "typy_evidence": [
+        "lide",
+        "lide"
+      ],
+      "cil": "K4",
+      "klicove_slovo": "hledáno pod parametry tohoto místa",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "32858563",
+        "tier": "A",
+        "rok": "2021",
+        "journal": "Journal of addiction medicine",
         "cisla": [],
         "hledano_pod": "K4"
       }
@@ -3582,9 +3670,34 @@
       }
     },
     {
-      "signal": "[F] PMID 38105430: „Posts predominantly identified benefits but also negative outcomes of kratom use.“",
-      "detail": "Posts predominantly identified benefits but also negative outcomes of kratom use. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
-      "zdroj": "pubmed:38105430",
+      "signal": "[B] PMID 42520100: „Common motivations for kratom use included pain relief, self-treatment of mental health conditions,…“",
+      "detail": "Common motivations for kratom use included pain relief, self-treatment of mental health conditions, mitigation of substance withdrawal, and enhancement of energy or mood. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „withdrawal“.]",
+      "zdroj": "pubmed:42520100",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "withdrawal",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "42520100",
+        "tier": "B",
+        "rok": "2027",
+        "journal": "Substance use & misuse",
+        "cisla": [],
+        "hledano_pod": "K4"
+      }
+    },
+    {
+      "signal": "[F] PMID 35389321: „PWUKs report a dose-dependent benefit for alleviating pain and relieving negative moods.“",
+      "detail": "PWUKs report a dose-dependent benefit for alleviating pain and relieving negative moods. [Hledáno pod kontext K4 — Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum, ale podle pravidla S4 patří věta sem, podle slova „benefit“.]",
+      "zdroj": "pubmed:35389321",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -3598,10 +3711,10 @@
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "38105430",
+        "pmid": "35389321",
         "tier": "F",
-        "rok": "2024",
-        "journal": "Journal of addictive diseases",
+        "rok": "2022",
+        "journal": "The American journal of drug and alcohol abuse",
         "cisla": [],
         "hledano_pod": "K4"
       }
@@ -3639,6 +3752,12 @@
       "druh": "kriterium",
       "klic": "8",
       "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "9",
+      "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
       "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
     }
   ]

@@ -630,9 +630,9 @@
             "opora_typ": null,
             "polozky": [
               {
-                "signal": "[F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“",
-                "detail": "As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1 cannabinoid receptor with a β-arrestin2 recruitment bioassay (picomolar-micromolar concentrations).",
-                "zdroj": "pubmed:38735004",
+                "signal": "[F] PMID 25768128: „In the methane reactions at low energies, ThCH2(+) (ThCD2(+)) is the only product; however, the energy…“",
+                "detail": "In the methane reactions at low energies, ThCH2(+) (ThCD2(+)) is the only product; however, the energy dependence of the cross-section is inconsistent with a barrierless exothermic reaction as previously assumed on the basis of ion cyclotron resonance mass spectrometry results.",
+                "zdroj": "pubmed:25768128",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -642,14 +642,14 @@
                   "neurceno"
                 ],
                 "cil": "4",
-                "klicove_slovo": "hledáno pod parametry tohoto místa",
+                "klicove_slovo": "dependence",
                 "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "38735004",
+                  "pmid": "25768128",
                   "tier": "F",
-                  "rok": "2024",
-                  "journal": "Archives of toxicology",
+                  "rok": "2015",
+                  "journal": "Inorganic chemistry",
                   "cisla": [],
                   "hledano_pod": "4"
                 },
@@ -663,7 +663,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 25768128: „In the methane reactions at low energies, ThCH2(+) (ThCD2(+)) is the only product; however, the energy…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "5",
@@ -1225,9 +1225,9 @@
   },
   "extrahovana_evidence": [
     {
-      "signal": "[F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“",
-      "detail": "As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1 cannabinoid receptor with a β-arrestin2 recruitment bioassay (picomolar-micromolar concentrations).",
-      "zdroj": "pubmed:38735004",
+      "signal": "[F] PMID 25768128: „In the methane reactions at low energies, ThCH2(+) (ThCD2(+)) is the only product; however, the energy…“",
+      "detail": "In the methane reactions at low energies, ThCH2(+) (ThCD2(+)) is the only product; however, the energy dependence of the cross-section is inconsistent with a barrierless exothermic reaction as previously assumed on the basis of ion cyclotron resonance mass spectrometry results.",
+      "zdroj": "pubmed:25768128",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -1237,14 +1237,14 @@
         "neurceno"
       ],
       "cil": "4",
-      "klicove_slovo": "hledáno pod parametry tohoto místa",
+      "klicove_slovo": "dependence",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "38735004",
+        "pmid": "25768128",
         "tier": "F",
-        "rok": "2024",
-        "journal": "Archives of toxicology",
+        "rok": "2015",
+        "journal": "Inorganic chemistry",
         "cisla": [],
         "hledano_pod": "4"
       }

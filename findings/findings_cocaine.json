@@ -968,6 +968,11 @@
                 "klicove_slovo": "nabídka"
               },
               {
+                "signal": "[A] PMID 23054925: „Few studies assessed higher level social factors, but those examined were often, but inconsistently,…“",
+                "cil": "7",
+                "klicove_slovo": "unemploy"
+              },
+              {
                 "signal": "Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322).",
                 "cil": "a",
                 "klicove_slovo": "cocaethylene"
@@ -991,7 +996,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3; „Co-use with alcohol (cocaethylene)“ → kritérium a; „Czech national data“ → kritérium K2; „Co-use with alcohol (cocaethylene) raises sudden-death risk…“ → kritérium a; „Smoked crack and injection: conclusive evidence for HIV and…“ → kritérium b; „Illicit-market and trafficking harms are substantial: EU…“ → kritérium K2; „Record EU seizures of 419 t in 2023 (up from 323 t in…“ → kritérium K2. Zjištění: Unpredictable fatal toxicity - no safe dose threshold (závažnost 4) — experimentální a klinické studie, rutinní statistiky a registry; ProTox-3 in silico signals (secondary only) (závažnost 2) — predikce in silico, studie na zvířatech; Real human data replace the ProTox prediction. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths… (závažnost 4) — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; The absence of a threshold is itself the risk finding here - the opposite situation to… (závažnost 4) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke… — epidemiologické studie, rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3; „Co-use with alcohol (cocaethylene)“ → kritérium a; „Czech national data“ → kritérium K2; „[A] PMID 23054925: „Few studies assessed higher level…“ → kritérium 7; „Co-use with alcohol (cocaethylene) raises sudden-death risk…“ → kritérium a; „Smoked crack and injection: conclusive evidence for HIV and…“ → kritérium b; „Illicit-market and trafficking harms are substantial: EU…“ → kritérium K2; „Record EU seizures of 419 t in 2023 (up from 323 t in…“ → kritérium K2. Zjištění: Unpredictable fatal toxicity - no safe dose threshold (závažnost 4) — experimentální a klinické studie, rutinní statistiky a registry; ProTox-3 in silico signals (secondary only) (závažnost 2) — predikce in silico, studie na zvířatech; Real human data replace the ProTox prediction. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths… (závažnost 4) — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; The absence of a threshold is itself the risk finding here - the opposite situation to… (závažnost 4) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke… — epidemiologické studie, rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
           },
           {
             "c": "2",
@@ -1287,9 +1292,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“",
-                "detail": "Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors despite negative physiological, medical, or social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
-                "zdroj": "pubmed:24112928",
+                "signal": "[B] PMID 20201853: „Maternal cocaine addiction is a significant public health issue particularly affecting children, with high…“",
+                "detail": "Maternal cocaine addiction is a significant public health issue particularly affecting children, with high rates of reported abuse, neglect, and foster care placement. [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
+                "zdroj": "pubmed:20201853",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1300,15 +1305,47 @@
                 ],
                 "cil": "4",
                 "klicove_slovo": "addiction",
-                "dalsi_kandidati": [],
+                "dalsi_kandidati": [
+                  "8"
+                ],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "24112928",
+                  "pmid": "20201853",
                   "tier": "B",
-                  "rok": "2013",
-                  "journal": "Handbook of clinical neurology",
+                  "rok": "2010",
+                  "journal": "Annals of the New York Academy of Sciences",
                   "cisla": [],
-                  "hledano_pod": "7"
+                  "hledano_pod": "8"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 9926541: „Parental psychoactive substance use disorder puts adolescents at significant risk of becoming embedded in a…“",
+                "detail": "Parental psychoactive substance use disorder puts adolescents at significant risk of becoming embedded in a cycle of drug use, associations with drug using peers, and poor family relations. [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
+                "zdroj": "pubmed:9926541",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "use disorder",
+                "dalsi_kandidati": [
+                  "popis"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "9926541",
+                  "tier": "F",
+                  "rok": "1998",
+                  "journal": "Addiction (Abingdon, England)",
+                  "cisla": [],
+                  "hledano_pod": "8"
                 },
                 "zdroj_evidence": "neurceno",
                 "slozka": null,
@@ -1432,7 +1469,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "návrh",
-            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3. Zjištění: Dependence - fast transition (závažnost 4) — epidemiologické studie; Dependence is frequently time-limited: lifetime remission probability 99.2%, hal — typ evidence k určení [uklidňující zjištění]; [B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative… (závažnost 4) — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Remission also common and fast (PMID 21077975) - relevant for the panel's weighting. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]; Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3. Zjištění: Dependence - fast transition (závažnost 4) — epidemiologické studie; Dependence is frequently time-limited: lifetime remission probability 99.2%, hal — typ evidence k určení [uklidňující zjištění]; [B] PMID 20201853: „Maternal cocaine addiction is a significant public health issue particularly affecting children, with high…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 9926541: „Parental psychoactive substance use disorder puts adolescents at significant risk of becoming embedded in a…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative… (závažnost 4) — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Remission also common and fast (PMID 21077975) - relevant for the panel's weighting. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]; Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
           },
           {
             "c": "5",
@@ -1474,9 +1511,9 @@
                 "ucel": ""
               },
               {
-                "signal": "[B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“",
-                "detail": "Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though distinct regional variations suggest partially divergent mechanisms.",
-                "zdroj": "pubmed:42060030",
+                "signal": "[B] PMID 27637620: „In monosymptomatic hypochondriacal psychosis (MHP), such as delusional infestation (DI), the patient has a…“",
+                "detail": "In monosymptomatic hypochondriacal psychosis (MHP), such as delusional infestation (DI), the patient has a fixed, false, encapsulated belief associated with tactile hallucinations (TH), most commonly formication, which is defined as cutaneous sensations of crawling, stinging, biting, etc., without evidence of infestation.",
+                "zdroj": "pubmed:27637620",
                 "stupen_signalu": null,
                 "povaha": "extrakce",
                 "podtypy_evidence": [
@@ -1486,14 +1523,14 @@
                   "neurceno"
                 ],
                 "cil": "5",
-                "klicove_slovo": "substance-induced psychos",
+                "klicove_slovo": "hallucinat",
                 "dalsi_kandidati": [],
                 "pasmo": null,
                 "extrakce": {
-                  "pmid": "42060030",
+                  "pmid": "27637620",
                   "tier": "B",
-                  "rok": "2026",
-                  "journal": "Current psychiatry reports",
+                  "rok": "2016",
+                  "journal": "American journal of clinical dermatology",
                   "cisla": [],
                   "hledano_pod": "5"
                 },
@@ -1505,6 +1542,11 @@
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
               {
+                "signal": "[F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53…“",
+                "cil": "b",
+                "klicove_slovo": "hepatitis c"
+              },
+              {
                 "signal": "Associations exist but are mixed: crack-cocaine systematic review found mixed…",
                 "cil": "6",
                 "klicove_slovo": "depress"
@@ -1513,7 +1555,7 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 36400700: „INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 36400700: „INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 27637620: „In monosymptomatic hypochondriacal psychosis (MHP), such as delusional infestation (DI), the patient has a…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
           },
           {
             "c": "6",
@@ -1626,9 +1668,78 @@
             "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[A] PMID 23054925: „Few studies assessed higher level social factors, but those examined were often, but inconsistently,…“",
+                "detail": "Few studies assessed higher level social factors, but those examined were often, but inconsistently, significantly associated with readmissions after CAP, including lower education, low income, and unemployment, and with mortality after CAP, including low income.",
+                "zdroj": "pubmed:23054925",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [
+                  "1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "23054925",
+                  "tier": "A",
+                  "rok": "2013",
+                  "journal": "Journal of general internal medicine",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "A",
+                "slozka": "7a",
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 16616166: „Individuals achieving stable recovery reported less psychiatric symptoms, criminal involvement, and…“",
+                "detail": "Individuals achieving stable recovery reported less psychiatric symptoms, criminal involvement, and unemployment during the year prior to the interview.",
+                "zdroj": "pubmed:16616166",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "7",
+                "klicove_slovo": "unemploy",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "16616166",
+                  "tier": "F",
+                  "rok": "2006",
+                  "journal": "Journal of substance abuse treatment",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": "7a",
+                "ucel": ""
+              }
+            ],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [
+              {
+                "signal": "[F] PMID 17172774: „A history of injecting drug use, unemployment at the time of the index admission and administrative discharge…“",
+                "cil": "b",
+                "klicove_slovo": "injecting"
+              },
+              {
+                "signal": "[F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53…“",
+                "cil": "b",
+                "klicove_slovo": "hepatitis c"
+              },
               {
                 "signal": "Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income…",
                 "cil": "4",
@@ -1638,14 +1749,26 @@
             "oznaceni_S2": "",
             "nedostatek_dat": null,
             "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z4 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „Global Burden of Disease 2023 tracks cocaine use disorder…“ → 4.Zjištění: .",
+            "zduvodneni": "Závažnost Z4 odvozená z třídy látky (zdroj C) odvozena ze zdroje A/C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a).  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[F] PMID 17172774: „A history of injecting drug use,…“ → b; „[F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]),…“ → b; „Global Burden of Disease 2023 tracks cocaine use disorder…“ → 4.Zjištění: [A] PMID 23054925: „Few studies assessed higher level social factors, but those examined were often, but inconsistently,…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 16616166: „Individuals achieving stable recovery reported less psychiatric symptoms, criminal involvement, and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 4,
             "pravdepodobnost": null,
             "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
             "zdroje_evidence": [
+              "A",
               "C"
             ],
-            "slozky_detail": [],
+            "slozky_detail": [
+              {
+                "kod": "7a",
+                "nazev": "práce, příjem a bydlení (vč. dluhů, exekucí, ztráty vzdělávání)",
+                "zavaznost": null,
+                "pravdepodobnost": null,
+                "stupen": null,
+                "zdroje": [
+                  "A"
+                ]
+              }
+            ],
             "dvoukrok": true
           },
           {
@@ -1653,21 +1776,112 @@
             "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
             "kratky": "Blízcí a děti",
             "model": "intranazalni",
-            "stupen": null,
+            "stupen": "4",
             "znacka": "?",
             "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
-            "polozky": [],
+            "polozky": [
+              {
+                "signal": "[F] PMID 9233978: „Placements outside the home were categorized according to whether the placement was in foster care or with a…“",
+                "detail": "Placements outside the home were categorized according to whether the placement was in foster care or with a relative.",
+                "zdroj": "pubmed:9233978",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "8",
+                "klicove_slovo": "foster",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "9233978",
+                  "tier": "F",
+                  "rok": "1997",
+                  "journal": "Pediatrics",
+                  "cisla": [],
+                  "hledano_pod": "8"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 18349707: „While family preservation continues to be the goal of the child welfare system, expediting decision toward…“",
+                "detail": "While family preservation continues to be the goal of the child welfare system, expediting decision toward permanency remains paramount once children are placed in foster care.",
+                "zdroj": "pubmed:18349707",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "8",
+                "klicove_slovo": "foster",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "18349707",
+                  "tier": "F",
+                  "rok": "2008",
+                  "journal": "Journal of developmental and behavioral pediatrics : JDBP",
+                  "cisla": [],
+                  "hledano_pod": "8"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
+              },
+              {
+                "signal": "[F] PMID 23266175: „It was the first pregnancy for 35.2% of the mothers but the mean number of previous abortions was 1.14 and…“",
+                "detail": "It was the first pregnancy for 35.2% of the mothers but the mean number of previous abortions was 1.14 and 16.3% already had previous children in foster care.",
+                "zdroj": "pubmed:23266175",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "8",
+                "klicove_slovo": "foster",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "23266175",
+                  "tier": "F",
+                  "rok": "2013",
+                  "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+                  "cisla": [],
+                  "hledano_pod": "8"
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": "pravděpodobnost"
+              }
+            ],
             "polozky_jine_pasmo": [],
-            "prirazeno_jinam": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 20201853: „Maternal cocaine addiction is a significant public health issue particularly affecting children, with high…“",
+                "cil": "4",
+                "klicove_slovo": "addiction"
+              }
+            ],
             "oznaceni_S2": "",
             "nedostatek_dat": null,
-            "stav": "k posouzení",
-            "zduvodneni": "Závažnost Z4 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "stav": "návrh",
+            "zduvodneni": "Dvoukrok: závažnost Z4 × pravděpodobnost P-střední (35.2 %) → stupeň 4 podle křížové tabulky protokolu v2. Zdroje evidence: C — jen odvození (C), značka nízké jistoty „?“.  Některá evidence si na toto kritérium dělala nárok a podle S4 skončila jinde: „[B] PMID 20201853: „Maternal cocaine addiction is a…“ → 4.Zjištění: [F] PMID 9233978: „Placements outside the home were categorized according to whether the placement was in foster care or with a…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 18349707: „While family preservation continues to be the goal of the child welfare system, expediting decision toward…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 23266175: „It was the first pregnancy for 35.2% of the mothers but the mean number of previous abortions was 1.14 and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
             "zavaznost": 4,
-            "pravdepodobnost": null,
-            "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
+            "pravdepodobnost": "střední",
+            "pravdepodobnost_dukaz": "35.2 %",
             "zdroje_evidence": [
               "C"
             ],
@@ -1977,6 +2191,67 @@
             "ucel": ""
           },
           {
+            "signal": "[F] PMID 17172774: „A history of injecting drug use, unemployment at the time of the index admission and administrative discharge…“",
+            "detail": "A history of injecting drug use, unemployment at the time of the index admission and administrative discharge at the index admission were factors that contributed to the risk of dying over the next 5 years. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „injecting“.]",
+            "zdroj": "pubmed:17172774",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "injecting",
+            "dalsi_kandidati": [
+              "7"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "17172774",
+              "tier": "F",
+              "rok": "2007",
+              "journal": "European addiction research",
+              "cisla": [],
+              "hledano_pod": "7"
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
+          },
+          {
+            "signal": "[F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53…“",
+            "detail": "Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53 [0.36, 0.78]) and Hispanic race/ethnicity (AOR 0.66 [0.48, 0.92]) were associated with lower odds of ≥1year retention. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „hepatitis c“.]",
+            "zdroj": "pubmed:28132702",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "hepatitis c",
+            "dalsi_kandidati": [
+              "5",
+              "7"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "28132702",
+              "tier": "F",
+              "rok": "2017",
+              "journal": "Journal of substance abuse treatment",
+              "cisla": [],
+              "hledano_pod": "7"
+            },
+            "zdroj_evidence": "A",
+            "slozka": null,
+            "ucel": ""
+          },
+          {
             "signal": "[B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“",
             "detail": "Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many adverse effects that ensue from local anesthetic, vasoconstrictive, sympathomimetic, psychoactive, and prothrombotic mechanisms. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „insufflation“.]",
             "zdroj": "pubmed:22998988",
@@ -2170,7 +2445,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: Route-dependent harm (smoked crack, injection) (závažnost 4) — epidemiologické studie; Adulteration (levamisole) (závažnost 3) — typ evidence k určení; [B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Strongly route- and preparation-dependent. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Consistent case-series and review evidence: levamisole adulteration causes… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]; Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko pro okolí (nehody, násilí, sekundární infekce)“]; Cocaine one of the most available illicit drugs on the European market, increasingly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "popis": "Zjištění: Route-dependent harm (smoked crack, injection) (závažnost 4) — epidemiologické studie; Adulteration (levamisole) (závažnost 3) — typ evidence k určení; [F] PMID 17172774: „A history of injecting drug use, unemployment at the time of the index admission and administrative discharge…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53…“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Strongly route- and preparation-dependent. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Consistent case-series and review evidence: levamisole adulteration causes… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]; Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko pro okolí (nehody, násilí, sekundární infekce)“]; Cocaine one of the most available illicit drugs on the European market, increasingly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
         "chybi_povinna_data": false
       }
     },
@@ -2295,6 +2570,36 @@
             "ucel": ""
           },
           {
+            "signal": "[B] PMID 31456515: „We summarized the available information about brain distribution, neuroprotective and cognitive functions of…“",
+            "detail": "We summarized the available information about brain distribution, neuroprotective and cognitive functions of some neuropeptides involved in AD. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „distribution“.]",
+            "zdroj": "pubmed:31456515",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "distribution",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "31456515",
+              "tier": "B",
+              "rok": "2019",
+              "journal": "Current Alzheimer research",
+              "cisla": [],
+              "hledano_pod": "popis"
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
+          },
+          {
             "signal": "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in…",
             "detail": "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in 2023, seventh consecutive record year (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter).",
             "zdroj": "panel_matrix (ručně ověřeno)",
@@ -2353,7 +2658,7 @@
             "ucel": ""
           }
         ],
-        "popis": "Zjištění: Czech national data — typ evidence k určení [datová mezera]; Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“]; Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "popis": "Zjištění: Czech national data — typ evidence k určení [datová mezera]; [B] PMID 31456515: „We summarized the available information about brain distribution, neuroprotective and cognitive functions of…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“]; Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
         "chybi_povinna_data": false
       },
       "K3": {
@@ -2431,9 +2736,9 @@
       "druh": "popis látky",
       "polozky": [
         {
-          "signal": "[B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“",
-          "detail": "The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the qualitative properties of the antibodies.",
-          "zdroj": "pubmed:18991962",
+          "signal": "[B] PMID 30260248: „Additional metabolic or oxidative stress factors may play a part, together with interference with iron…“",
+          "detail": "Additional metabolic or oxidative stress factors may play a part, together with interference with iron metabolism.",
+          "zdroj": "pubmed:30260248",
           "stupen_signalu": null,
           "povaha": "extrakce",
           "podtypy_evidence": [
@@ -2443,14 +2748,14 @@
             "neurceno"
           ],
           "cil": "popis",
-          "klicove_slovo": "benefit",
+          "klicove_slovo": "metabolism",
           "dalsi_kandidati": [],
           "pasmo": null,
           "extrakce": {
-            "pmid": "18991962",
+            "pmid": "30260248",
             "tier": "B",
-            "rok": "2008",
-            "journal": "Annals of the New York Academy of Sciences",
+            "rok": "2019",
+            "journal": "Clinical toxicology (Philadelphia, Pa.)",
             "cisla": [],
             "hledano_pod": "popis"
           },
@@ -2459,7 +2764,7 @@
           "ucel": ""
         }
       ],
-      "popis": "Zjištění: [B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+      "popis": "Zjištění: [B] PMID 30260248: „Additional metabolic or oxidative stress factors may play a part, together with interference with iron…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
       "chybi_povinna_data": false
     },
     "odvozene_produkty": {
@@ -2544,9 +2849,9 @@
       }
     },
     {
-      "signal": "[B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“",
-      "detail": "Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though distinct regional variations suggest partially divergent mechanisms.",
-      "zdroj": "pubmed:42060030",
+      "signal": "[B] PMID 27637620: „In monosymptomatic hypochondriacal psychosis (MHP), such as delusional infestation (DI), the patient has a…“",
+      "detail": "In monosymptomatic hypochondriacal psychosis (MHP), such as delusional infestation (DI), the patient has a fixed, false, encapsulated belief associated with tactile hallucinations (TH), most commonly formication, which is defined as cutaneous sensations of crawling, stinging, biting, etc., without evidence of infestation.",
+      "zdroj": "pubmed:27637620",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -2556,14 +2861,14 @@
         "neurceno"
       ],
       "cil": "5",
-      "klicove_slovo": "substance-induced psychos",
+      "klicove_slovo": "hallucinat",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "42060030",
+        "pmid": "27637620",
         "tier": "B",
-        "rok": "2026",
-        "journal": "Current psychiatry reports",
+        "rok": "2016",
+        "journal": "American journal of clinical dermatology",
         "cisla": [],
         "hledano_pod": "5"
       }
@@ -2594,9 +2899,116 @@
       }
     },
     {
-      "signal": "[B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“",
-      "detail": "Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors despite negative physiological, medical, or social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
-      "zdroj": "pubmed:24112928",
+      "signal": "[A] PMID 23054925: „Few studies assessed higher level social factors, but those examined were often, but inconsistently,…“",
+      "detail": "Few studies assessed higher level social factors, but those examined were often, but inconsistently, significantly associated with readmissions after CAP, including lower education, low income, and unemployment, and with mortality after CAP, including low income.",
+      "zdroj": "pubmed:23054925",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "epidemiologicke"
+      ],
+      "typy_evidence": [
+        "lide"
+      ],
+      "cil": "7",
+      "klicove_slovo": "unemploy",
+      "dalsi_kandidati": [
+        "1"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "23054925",
+        "tier": "A",
+        "rok": "2013",
+        "journal": "Journal of general internal medicine",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[F] PMID 17172774: „A history of injecting drug use, unemployment at the time of the index admission and administrative discharge…“",
+      "detail": "A history of injecting drug use, unemployment at the time of the index admission and administrative discharge at the index admission were factors that contributed to the risk of dying over the next 5 years. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „injecting“.]",
+      "zdroj": "pubmed:17172774",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "b",
+      "klicove_slovo": "injecting",
+      "dalsi_kandidati": [
+        "7"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "17172774",
+        "tier": "F",
+        "rok": "2007",
+        "journal": "European addiction research",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[F] PMID 28132702: „Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53…“",
+      "detail": "Unemployment (AOR 0.72 [0.56, 0.92]), Hepatitis C (AOR 0.59 [0.45, 0.76]), black race/ethnicity (AOR 0.53 [0.36, 0.78]) and Hispanic race/ethnicity (AOR 0.66 [0.48, 0.92]) were associated with lower odds of ≥1year retention. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „hepatitis c“.]",
+      "zdroj": "pubmed:28132702",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "epidemiologicke"
+      ],
+      "typy_evidence": [
+        "lide"
+      ],
+      "cil": "b",
+      "klicove_slovo": "hepatitis c",
+      "dalsi_kandidati": [
+        "5",
+        "7"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "28132702",
+        "tier": "F",
+        "rok": "2017",
+        "journal": "Journal of substance abuse treatment",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[F] PMID 16616166: „Individuals achieving stable recovery reported less psychiatric symptoms, criminal involvement, and…“",
+      "detail": "Individuals achieving stable recovery reported less psychiatric symptoms, criminal involvement, and unemployment during the year prior to the interview.",
+      "zdroj": "pubmed:16616166",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "7",
+      "klicove_slovo": "unemploy",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "16616166",
+        "tier": "F",
+        "rok": "2006",
+        "journal": "Journal of substance abuse treatment",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[B] PMID 20201853: „Maternal cocaine addiction is a significant public health issue particularly affecting children, with high…“",
+      "detail": "Maternal cocaine addiction is a significant public health issue particularly affecting children, with high rates of reported abuse, neglect, and foster care placement. [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
+      "zdroj": "pubmed:20201853",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -2607,15 +3019,119 @@
       ],
       "cil": "4",
       "klicove_slovo": "addiction",
+      "dalsi_kandidati": [
+        "8"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "20201853",
+        "tier": "B",
+        "rok": "2010",
+        "journal": "Annals of the New York Academy of Sciences",
+        "cisla": [],
+        "hledano_pod": "8"
+      }
+    },
+    {
+      "signal": "[F] PMID 9926541: „Parental psychoactive substance use disorder puts adolescents at significant risk of becoming embedded in a…“",
+      "detail": "Parental psychoactive substance use disorder puts adolescents at significant risk of becoming embedded in a cycle of drug use, associations with drug using peers, and poor family relations. [Hledáno pod kritérium 8 — Dopady na blízké a děti: rodina a zanedbání péče, ale podle pravidla S4 patří věta sem, podle slova „use disorder“.]",
+      "zdroj": "pubmed:9926541",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "use disorder",
+      "dalsi_kandidati": [
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "9926541",
+        "tier": "F",
+        "rok": "1998",
+        "journal": "Addiction (Abingdon, England)",
+        "cisla": [],
+        "hledano_pod": "8"
+      }
+    },
+    {
+      "signal": "[F] PMID 9233978: „Placements outside the home were categorized according to whether the placement was in foster care or with a…“",
+      "detail": "Placements outside the home were categorized according to whether the placement was in foster care or with a relative.",
+      "zdroj": "pubmed:9233978",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "8",
+      "klicove_slovo": "foster",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "24112928",
-        "tier": "B",
-        "rok": "2013",
-        "journal": "Handbook of clinical neurology",
+        "pmid": "9233978",
+        "tier": "F",
+        "rok": "1997",
+        "journal": "Pediatrics",
         "cisla": [],
-        "hledano_pod": "7"
+        "hledano_pod": "8"
+      }
+    },
+    {
+      "signal": "[F] PMID 18349707: „While family preservation continues to be the goal of the child welfare system, expediting decision toward…“",
+      "detail": "While family preservation continues to be the goal of the child welfare system, expediting decision toward permanency remains paramount once children are placed in foster care.",
+      "zdroj": "pubmed:18349707",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "8",
+      "klicove_slovo": "foster",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "18349707",
+        "tier": "F",
+        "rok": "2008",
+        "journal": "Journal of developmental and behavioral pediatrics : JDBP",
+        "cisla": [],
+        "hledano_pod": "8"
+      }
+    },
+    {
+      "signal": "[F] PMID 23266175: „It was the first pregnancy for 35.2% of the mothers but the mean number of previous abortions was 1.14 and…“",
+      "detail": "It was the first pregnancy for 35.2% of the mothers but the mean number of previous abortions was 1.14 and 16.3% already had previous children in foster care.",
+      "zdroj": "pubmed:23266175",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "8",
+      "klicove_slovo": "foster",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "23266175",
+        "tier": "F",
+        "rok": "2013",
+        "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+        "cisla": [],
+        "hledano_pod": "8"
       }
     },
     {
@@ -2646,9 +3162,9 @@
       }
     },
     {
-      "signal": "[B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“",
-      "detail": "The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the qualitative properties of the antibodies.",
-      "zdroj": "pubmed:18991962",
+      "signal": "[B] PMID 30260248: „Additional metabolic or oxidative stress factors may play a part, together with interference with iron…“",
+      "detail": "Additional metabolic or oxidative stress factors may play a part, together with interference with iron metabolism.",
+      "zdroj": "pubmed:30260248",
       "stupen_signalu": null,
       "povaha": "extrakce",
       "podtypy_evidence": [
@@ -2658,14 +3174,41 @@
         "neurceno"
       ],
       "cil": "popis",
-      "klicove_slovo": "benefit",
+      "klicove_slovo": "metabolism",
       "dalsi_kandidati": [],
       "pasmo": null,
       "extrakce": {
-        "pmid": "18991962",
+        "pmid": "30260248",
         "tier": "B",
-        "rok": "2008",
-        "journal": "Annals of the New York Academy of Sciences",
+        "rok": "2019",
+        "journal": "Clinical toxicology (Philadelphia, Pa.)",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 31456515: „We summarized the available information about brain distribution, neuroprotective and cognitive functions of…“",
+      "detail": "We summarized the available information about brain distribution, neuroprotective and cognitive functions of some neuropeptides involved in AD. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „distribution“.]",
+      "zdroj": "pubmed:31456515",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "K2",
+      "klicove_slovo": "distribution",
+      "dalsi_kandidati": [
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "31456515",
+        "tier": "B",
+        "rok": "2019",
+        "journal": "Current Alzheimer research",
         "cisla": [],
         "hledano_pod": "popis"
       }
@@ -2700,12 +3243,6 @@
     }
   ],
   "extrakce_bez_vysledku": [
-    {
-      "druh": "kriterium",
-      "klic": "8",
-      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
-      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
-    },
     {
       "druh": "kontext",
       "klic": "K3",
