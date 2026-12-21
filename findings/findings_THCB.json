@@ -385,7 +385,10 @@
                 "dalsi_kandidati": [
                   "6"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Narrow predicted safety margin (Maximum Tolerated Dose)",
@@ -402,7 +405,10 @@
                 "cil": "1",
                 "klicove_slovo": "safety margin",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "LD50 (acute, oral)",
@@ -421,7 +427,10 @@
                 "cil": "1",
                 "klicove_slovo": "ld50",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "hERG blockade: Safe (Deep-PK, p=0.031, High Confidence) — unlike cannabihexol's ",
@@ -438,7 +447,10 @@
                 "cil": "1",
                 "klicove_slovo": "herg",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Deep-PK's MTD/Rat-toxicity endpoints are QSAR predictions, not measured points of…",
@@ -461,7 +473,10 @@
                   "stary_stupen": "n.a.",
                   "prenesen": false,
                   "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
-                }
+                },
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "(The auto-builder's first pass mis-flagged this row CONFLICTING by keyword-matching two…",
@@ -484,7 +499,10 @@
                   "stary_stupen": "n.a.",
                   "prenesen": false,
                   "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "DILI-II Toxic Low Confidence — not treated as a positive finding given the conflict).…",
@@ -507,7 +525,10 @@
                   "stary_stupen": "3",
                   "prenesen": false,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -543,7 +564,10 @@
                 "cil": "2",
                 "klicove_slovo": "mutagen",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Carcinogenesis: Safe (Deep-PK, p=0.207, Medium Confidence).",
@@ -560,7 +584,10 @@
                 "cil": "2",
                 "klicove_slovo": "carcinogen",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Upgraded from a pure data gap: no ProTox-3 sidecar endpoint data parsed for this…",
@@ -583,7 +610,10 @@
                   "stary_stupen": "2",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Single-tier, uncorroborated by a second QSAR tool — same evidentiary weight as…",
@@ -606,7 +636,10 @@
                   "stary_stupen": "2",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -648,7 +681,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Tier F, single-tool, no case reports or animal organ-toxicity data of any kind.…",
@@ -671,7 +707,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -716,7 +755,10 @@
                   "3",
                   "popis"
                 ],
-                "pasmo": "vysoke"
+                "pasmo": "vysoke",
+                "zdroj_evidence": "A",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "[PIPELINE NOTE: PubMed's own esearch count for this parameter is real, but…",
@@ -739,7 +781,10 @@
                   "stary_stupen": "?",
                   "prenesen": false,
                   "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Data gap, not flagged for synthesis (distinct from the dependence/toxicity rows above,…",
@@ -762,7 +807,10 @@
                   "stary_stupen": "n.a.",
                   "prenesen": false,
                   "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -824,7 +872,10 @@
                 "dalsi_kandidati": [
                   "5"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "S9 (dedicated psychiatric-comorbidity/dual-diagnosis query) returned 0 results.…",
@@ -847,7 +898,10 @@
                   "stary_stupen": "n.a.",
                   "prenesen": false,
                   "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -868,42 +922,52 @@
             "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
             "kratky": "Sociální škody uživateli",
             "model": "nestanoven",
-            "stupen": "nedostatek dat",
-            "znacka": "",
-            "jistota": null,
+            "stupen": null,
+            "znacka": "?",
+            "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
-            "nedostatek_dat": {
-              "duvod": "nebyla dohledána",
-              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
-            },
-            "stav": "nedostatek dat",
-            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Závažnost Z3 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost n.a. (modelový uživatel nestanoven — pravděpodobnost nelze odhadnout ani ze zdroje C (frekvence/délka užívání chybí)). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: . Bez modelového uživatele (pravidlo S1) nelze pravděpodobnost odhadnout ani ze zdroje C; chybějící data nejsou nulové riziko (S3).",
+            "zavaznost": 3,
+            "pravdepodobnost": "n.a.",
+            "pravdepodobnost_dukaz": "modelový uživatel nestanoven — pravděpodobnost nelze odhadnout ani ze zdroje C (frekvence/délka užívání chybí)",
+            "zdroje_evidence": [
+              "C"
+            ],
+            "slozky_detail": [],
+            "dvoukrok": true
           },
           {
             "c": "8",
             "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
             "kratky": "Blízcí a děti",
             "model": "nestanoven",
-            "stupen": "nedostatek dat",
-            "znacka": "",
-            "jistota": null,
+            "stupen": null,
+            "znacka": "?",
+            "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
-            "nedostatek_dat": {
-              "duvod": "nebyla dohledána",
-              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
-            },
-            "stav": "nedostatek dat",
-            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Závažnost Z3 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost n.a. (modelový uživatel nestanoven — pravděpodobnost nelze odhadnout ani ze zdroje C (frekvence/délka užívání chybí)). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: . Bez modelového uživatele (pravidlo S1) nelze pravděpodobnost odhadnout ani ze zdroje C; chybějící data nejsou nulové riziko (S3).",
+            "zavaznost": 3,
+            "pravdepodobnost": "n.a.",
+            "pravdepodobnost_dukaz": "modelový uživatel nestanoven — pravděpodobnost nelze odhadnout ani ze zdroje C (frekvence/délka užívání chybí)",
+            "zdroje_evidence": [
+              "C"
+            ],
+            "slozky_detail": [],
+            "dvoukrok": true
           },
           {
             "c": "9",
@@ -970,7 +1034,10 @@
             "cil": "a",
             "klicove_slovo": "cyp inhibit",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "C",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium…",
@@ -993,7 +1060,10 @@
               "stary_stupen": "3",
               "prenesen": false,
               "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: CYP inhibition (broad) (závažnost 3) — predikce in silico; Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“].",
@@ -1018,7 +1088,10 @@
             "cil": "b",
             "klicove_slovo": "adulterat",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Route of administration — e-cigarette / vaping products",
@@ -1035,7 +1108,10 @@
             "cil": "b",
             "klicove_slovo": "route of admin",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Human data",
@@ -1054,7 +1130,10 @@
             "dalsi_kandidati": [
               "popis"
             ],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary).",
@@ -1077,7 +1156,10 @@
               "stary_stupen": "3",
               "prenesen": false,
               "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Tier B: Adulterated / derivatized market products (source: pubmed_primary).",
@@ -1100,7 +1182,10 @@
               "stary_stupen": "3",
               "prenesen": false,
               "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Tier B: Adulterated / derivatized market products (source: pubmed_primary) —…",
@@ -1123,7 +1208,10 @@
               "stary_stupen": "3",
               "prenesen": false,
               "pozn": "Ve v4 kontext, popisuje se, neskóruje."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Adulterated / derivatized market products (závažnost 3) — typ evidence k určení; Route of administration — e-cigarette / vaping products (závažnost 3) — typ evidence k určení; Human data — typ evidence k určení [datová mezera]; Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary). — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Tier B: Adulterated / derivatized market products (source: pubmed_primary). — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]; Tier B: Adulterated / derivatized market products (source: pubmed_primary) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
@@ -1157,7 +1245,10 @@
             "cil": "K2",
             "klicove_slovo": "scheduling",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "However the same underlying article was independently fetched under a different parameter…",
@@ -1182,7 +1273,10 @@
               "stary_stupen": "?",
               "prenesen": false,
               "pozn": "Ve v4 kontext, popisuje se, neskóruje."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Corroborated by [B] PMID 42286420: \"Increasing availability of…",
@@ -1205,7 +1299,10 @@
               "stary_stupen": "3",
               "prenesen": false,
               "pozn": "Ve v4 kontext, popisuje se, neskóruje."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Not under UN international scheduling convention; not reviewed by WHO-ECDD. — typ evidence k určení [uklidňující zjištění]; However the same underlying article was independently fetched under a different parameter… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]; Corroborated by [B] PMID 42286420: \"Increasing availability of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
@@ -1245,7 +1342,10 @@
               "journal": "Scientific reports",
               "cisla": [],
               "hledano_pod": "K4"
-            }
+            },
+            "zdroj_evidence": "C",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: [F] PMID 33328530: „Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena].",
@@ -1276,7 +1376,10 @@
               "stary_stupen": "n.a.",
               "prenesen": false,
               "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Czech/EU-specific criminogenic statistics (arrests, ER visits, police contact linked to… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“].",
@@ -1304,7 +1407,10 @@
           "cil": "popis",
           "klicove_slovo": "receptor affinity",
           "dalsi_kandidati": [],
-          "pasmo": null
+          "pasmo": null,
+          "zdroj_evidence": "C",
+          "slozka": null,
+          "ucel": ""
         },
         {
           "signal": "Very high lipophilicity",
@@ -1321,7 +1427,10 @@
           "cil": "popis",
           "klicove_slovo": "accumulation",
           "dalsi_kandidati": [],
-          "pasmo": null
+          "pasmo": null,
+          "zdroj_evidence": "C",
+          "slozka": null,
+          "ucel": ""
         },
         {
           "signal": "User experience",
@@ -1338,7 +1447,10 @@
           "cil": "popis",
           "klicove_slovo": "ki ",
           "dalsi_kandidati": [],
-          "pasmo": null
+          "pasmo": null,
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
         },
         {
           "signal": "No toxicological point of departure exists — the only dose-response data (Citti et al.…",
@@ -1361,7 +1473,10 @@
             "stary_stupen": "n.a.",
             "prenesen": false,
             "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
-          }
+          },
+          "zdroj_evidence": "C",
+          "slozka": null,
+          "ucel": ""
         },
         {
           "signal": "No benefit evidence identified — checked 2 candidate abstracts under this criterion's…",
@@ -1384,7 +1499,10 @@
             "stary_stupen": "?",
             "prenesen": false,
             "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
-          }
+          },
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
         }
       ],
       "popis": "Zjištění: CB1/CB2 receptor affinity (measured) — fold-difference vs. Δ9-THC reference (závažnost 2) — studie na zvířatech, odvození z podobných látek nebo chemické třídy (read-across); Very high lipophilicity (závažnost 4) — predikce in silico; User experience — typ evidence k určení [datová mezera]; No toxicological point of departure exists — the only dose-response data (Citti et al.… — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; No benefit evidence identified — checked 2 candidate abstracts under this criterion's… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
@@ -1411,7 +1529,10 @@
         "cil": null,
         "klicove_slovo": "",
         "dalsi_kandidati": [],
-        "pasmo": null
+        "pasmo": null,
+        "zdroj_evidence": "neurceno",
+        "slozka": null,
+        "ucel": ""
       }
     ],
     "vynechane_vety_o_stavu_pipeline": 5,

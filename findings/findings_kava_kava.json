@@ -648,7 +648,10 @@
                 "cil": "1",
                 "klicove_slovo": "ld50",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Low acute oral toxicity: GHS Class 4 (LD50 1130 mg/kg ProTox-3); consistent with",
@@ -667,7 +670,10 @@
                 "dalsi_kandidati": [
                   "K1"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not…",
@@ -692,7 +698,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
-                }
+                },
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -736,7 +745,10 @@
                 "dalsi_kandidati": [
                   "3"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Mutagenicity",
@@ -753,7 +765,10 @@
                 "cil": "2",
                 "klicove_slovo": "mutagen",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM).",
@@ -772,7 +787,10 @@
                 "dalsi_kandidati": [
                   "1"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Tier F only: ProTox-3 carcinogenicity p=0.52 and mutagenicity p=0.51 - both essentially…",
@@ -795,7 +813,10 @@
                   "stary_stupen": "2",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or…",
@@ -822,7 +843,10 @@
                   "stary_stupen": "?",
                   "prenesen": false,
                   "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
-                }
+                },
+                "zdroj_evidence": "A",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -858,7 +882,10 @@
                 "cil": "3",
                 "klicove_slovo": "ahr",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Immunotoxicity",
@@ -875,7 +902,10 @@
                 "cil": "3",
                 "klicove_slovo": "immun",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Cardiotoxicity",
@@ -892,7 +922,10 @@
                 "cil": "3",
                 "klicove_slovo": "cardiotox",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "C",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Hepatotoxicity mechanism",
@@ -909,7 +942,10 @@
                 "cil": "3",
                 "klicove_slovo": "hepatotox",
                 "dalsi_kandidati": [],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Tier F: Cardiotoxicity (source: protox).",
@@ -932,7 +968,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "(Recomputed after moving the concentrate-specific hepatotoxicity finding into…",
@@ -955,7 +994,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Previous score of 3 partly double-counted a signal that's now correctly scoped to the…",
@@ -978,7 +1020,10 @@
                   "stary_stupen": "3",
                   "prenesen": true,
                   "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "No developmental/paediatric data identified. Data gap.",
@@ -1001,7 +1046,10 @@
                   "stary_stupen": "n.a.",
                   "prenesen": false,
                   "pozn": "Zrušeno jako kritérium; vývojová neurotoxicita do 3 a 6, apel a marketing do K1."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "Documented cases specifically implicate substandard raw material (peeled stems rather…",
@@ -1024,7 +1072,10 @@
                   "stary_stupen": "3",
                   "prenesen": false,
                   "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -1083,7 +1134,10 @@
                 "dalsi_kandidati": [
                   "K1"
                 ],
-                "pasmo": null
+                "pasmo": null,
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
@@ -1110,7 +1164,10 @@
                   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
                   "cisla": [],
                   "hledano_pod": "10"
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "[B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly…",
@@ -1133,7 +1190,10 @@
                   "stary_stupen": "?",
                   "prenesen": false,
                   "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -1209,7 +1269,10 @@
                   "journal": "Therapeutische Umschau. Revue therapeutique",
                   "cisla": [],
                   "hledano_pod": "K1"
-                }
+                },
+                "zdroj_evidence": "A",
+                "slozka": null,
+                "ucel": ""
               },
               {
                 "signal": "[B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of…",
@@ -1234,7 +1297,10 @@
                   "stary_stupen": "?",
                   "prenesen": false,
                   "pozn": "Ve v4 kontext, popisuje se, neskóruje."
-                }
+                },
+                "zdroj_evidence": "A",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -1260,42 +1326,52 @@
             "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
             "kratky": "Sociální škody uživateli",
             "model": "tradicni",
-            "stupen": "nedostatek dat",
-            "znacka": "",
-            "jistota": null,
+            "stupen": null,
+            "znacka": "?",
+            "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
-            "nedostatek_dat": {
-              "duvod": "nebyla dohledána",
-              "detail": "Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
-            },
-            "stav": "nedostatek dat",
-            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Závažnost Z2 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zavaznost": 2,
+            "pravdepodobnost": null,
+            "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
+            "zdroje_evidence": [
+              "C"
+            ],
+            "slozky_detail": [],
+            "dvoukrok": true
           },
           {
             "c": "8",
             "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
             "kratky": "Blízcí a děti",
             "model": "tradicni",
-            "stupen": "nedostatek dat",
-            "znacka": "",
-            "jistota": null,
+            "stupen": null,
+            "znacka": "?",
+            "jistota": 2,
             "rozliseni_modelu": "",
             "opora_typ": null,
             "polozky": [],
             "polozky_jine_pasmo": [],
             "prirazeno_jinam": [],
             "oznaceni_S2": "",
-            "nedostatek_dat": {
-              "duvod": "nebyla dohledána",
-              "detail": "Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
-            },
-            "stav": "nedostatek dat",
-            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Závažnost Z2 odvozená z třídy látky (zdroj C) odvozena ze zdroje C (profil látky / modelový uživatel, Nekola v2 kap. 2.3); pravděpodobnost nelze odhadnout (žádná evidence s číselným údajem o podílu uživatelů). Stupeň podle křížové tabulky proto není — zapíše se až s pravděpodobností. Značka nízké jistoty „?“ (rozhodnutí 9.6a). Zjištění: .",
+            "zavaznost": 2,
+            "pravdepodobnost": null,
+            "pravdepodobnost_dukaz": "žádná evidence s číselným údajem o podílu uživatelů",
+            "zdroje_evidence": [
+              "C"
+            ],
+            "slozky_detail": [],
+            "dvoukrok": true
           },
           {
             "c": "9",
@@ -1331,7 +1407,10 @@
                   "stary_stupen": "?",
                   "prenesen": false,
                   "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
-                }
+                },
+                "zdroj_evidence": "neurceno",
+                "slozka": null,
+                "ucel": ""
               }
             ],
             "polozky_jine_pasmo": [],
@@ -1390,7 +1469,10 @@
             "cil": "a",
             "klicove_slovo": "cyp inhibit",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "A",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "CYP inhibition clinical",
@@ -1407,7 +1489,10 @@
             "cil": "a",
             "klicove_slovo": "cyp inhibit",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "[B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“",
@@ -1436,7 +1521,10 @@
               "journal": "Frontiers in psychiatry",
               "cisla": [],
               "hledano_pod": "K1"
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Multiple CYP inhibition (závažnost 4) — predikce in silico, experimentální a klinické studie; CYP inhibition clinical — typ evidence k určení [datová mezera]; [B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
@@ -1461,7 +1549,10 @@
             "cil": "b",
             "klicove_slovo": "standardi",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "C",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Extract standardization — predikce in silico [datová mezera].",
@@ -1496,7 +1587,10 @@
               "journal": "Nutrients",
               "cisla": [],
               "hledano_pod": "K1"
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: [B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
@@ -1521,7 +1615,10 @@
             "cil": "K2",
             "klicove_slovo": "republic status",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Czech Republic status — typ evidence k určení [datová mezera].",
@@ -1553,7 +1650,10 @@
             "cil": "K4",
             "klicove_slovo": "anxiolytic",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "A",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "(2013) systematic review of RCTs supports anxiolytic efficacy - the strongest…",
@@ -1578,7 +1678,10 @@
               "stary_stupen": "?",
               "prenesen": false,
               "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
-            }
+            },
+            "zdroj_evidence": "A",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Multiple positive RCTs for anxiolytic efficacy (Sarris et al., 2013 systematic r — epidemiologické studie [uklidňující zjištění]; (2013) systematic review of RCTs supports anxiolytic efficacy - the strongest… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
@@ -1603,7 +1706,10 @@
             "cil": "K5",
             "klicove_slovo": "who 20",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "EMA Community Herbal Monograph — kava is the only herbal with a formal EU monogr",
@@ -1622,7 +1728,10 @@
             "dalsi_kandidati": [
               "K4"
             ],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Not scheduled under any UN drug convention.",
@@ -1639,7 +1748,10 @@
             "cil": "K5",
             "klicove_slovo": "scheduled under",
             "dalsi_kandidati": [],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "EFSA food supplement",
@@ -1658,7 +1770,10 @@
             "dalsi_kandidati": [
               "3"
             ],
-            "pasmo": null
+            "pasmo": null,
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           },
           {
             "signal": "Tier G: traditional aqueous beverage preparation is extremely well and consistently…",
@@ -1681,7 +1796,10 @@
               "stary_stupen": "2",
               "prenesen": false,
               "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
-            }
+            },
+            "zdroj_evidence": "neurceno",
+            "slozka": null,
+            "ucel": ""
           }
         ],
         "popis": "Zjištění: Aqueous (water) extracts: WHO 2007 and EMA 2016 conclude traditional aqueous kav — typ evidence k určení [uklidňující zjištění]; EMA Community Herbal Monograph — kava is the only herbal with a formal EU monogr — typ evidence k určení [uklidňující zjištění]; Not scheduled under any UN drug convention. — typ evidence k určení [uklidňující zjištění]; EFSA food supplement — typ evidence k určení [datová mezera]; Tier G: traditional aqueous beverage preparation is extremely well and consistently… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“].",
@@ -1709,7 +1827,10 @@
           "dalsi_kandidati": [
             "K4"
           ],
-          "pasmo": null
+          "pasmo": null,
+          "zdroj_evidence": "C",
+          "slozka": null,
+          "ucel": ""
         },
         {
           "signal": "[F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“",
@@ -1734,7 +1855,10 @@
             "journal": "Proceedings of the National Academy of Sciences of the United States of America",
             "cisla": [],
             "hledano_pod": "7"
-          }
+          },
+          "zdroj_evidence": "neurceno",
+          "slozka": null,
+          "ucel": ""
         }
       ],
       "popis": "Zjištění: BBB penetration (závažnost 3) — predikce in silico; [F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
