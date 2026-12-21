@@ -1,0 +1,1918 @@
+{
+  "substance_name": "Kava Kava (Piper methysticum G.Forst.)",
+  "iupac": "Methysticin (index kavalactone) — (R,S)-5,6-dihydro-4-methoxy-6-[(E)-2-(3,4-methylenedioxyphenyl)vinyl]-2H-pyran-2-one. Plant: Piper methysticum G.Forst. (Piperaceae).",
+  "synonyms": "Kava, kava kava, yaqona, 'awa, sakau; active compounds: kavain, methysticin, DHK, DHM, yangonin",
+  "cas": "495-85-2 (methysticin, index compound); plant CAS 9000-38-8",
+  "formula": "C₁₅H₁₄O₅ (methysticin, MW 274.3 g/mol); kavalactones as a class: C₁₄–C₁₅",
+  "mw": "274.3 g/mol (methysticin); typical extract contains 6 major kavalactones",
+  "chem_class": "Kavalactone (kavapyrone); α-pyrone δ-lactone derived from Piper methysticum. Six major kavalactones total.",
+  "pharmacology_label": "Primární mechanismus / Primary MOA",
+  "pharmacology_value": "GABA-A modulation (positive allosteric); dopaminergic and serotonergic activity; voltage-gated Na⁺ and Ca²⁺ channel blockade. No significant CB1/CB2 binding. AhR activation (ProTox-3 p = 0.99). Multiple CYP inhibition (2C9, 2C19, 2D6, 3A4).",
+  "description": "Piper methysticum (kava kava) is a shrub native to Pacific Islands (Fiji, Tonga, Vanuatu, Hawaii). Root preparations have been used for centuries as ceremonial and social beverages. The psychoactive constituents are kavalactones, with kavain and methysticin as principal anxiolytic agents. EMA traditional herbal medicinal product registration for anxiety. Hepatotoxicity — particularly with lipid extracts — has led to regulatory restrictions in Germany (2002 ban, partially lifted 2015) and France (2002). WHO risk assessment 2007 concluded benefit-risk favourable for traditional aqueous use. Now increasingly appearing in concentrated extracts and kava bars outside traditional context.",
+  "pubmed_interp": "Kava has extensive published literature: 189 reviews on pharmacology, 80 on psychoactivity, 53 on chronic toxicity. The most clinically significant finding is idiosyncratic hepatotoxicity, reported mainly with concentrated lipid extracts. Key reviews: Teschke R. (2010) Liver Int.; Sarris J. et al. (2013) J Clin Psychopharmacol. Acute toxicity MoE data gap: no formal NOAEL/LD50 human data.",
+  "reg_rows": [
+    [
+      "Czech Republic",
+      "NV 463/2013 check automated — see Section 2 for result.",
+      "amber"
+    ],
+    [
+      "EU (EUDA/EWS)",
+      "MANUAL CHECK — EUDA blocks automated access. Kava is NOT a novel substance.",
+      "amber"
+    ],
+    [
+      "WHO-ECDD",
+      "NOT FOUND — not under international scheduling review.",
+      "ok"
+    ],
+    [
+      "DEA (USA)",
+      "NOT FOUND — kava is NOT scheduled in the USA. Sold as dietary supplement.",
+      "ok"
+    ],
+    [
+      "FDA (USA)",
+      "FOUND — 10 FDA drug labels mention kava; consumer advisory 2002 (hepatotoxicity).",
+      "found"
+    ],
+    [
+      "EMA",
+      "FOUND — EMA Community Herbal Monograph (2016) traditional use in mild anxiety.",
+      "found"
+    ],
+    [
+      "EFSA",
+      "MANUAL CHECK — EFSA 2018 opinion on kava food supplements (lipid extract risk).",
+      "amber"
+    ]
+  ],
+  "risk_rows": [
+    [
+      "4",
+      "AhR activation",
+      "ProTox-3: Active (p = 0.99) — highest confidence. AhR → immunosuppression, CYP1A induction.",
+      "protox"
+    ],
+    [
+      "4",
+      "Immunotoxicity",
+      "ProTox-3: Active (p = 0.98). Consistent with AhR finding.",
+      "protox"
+    ],
+    [
+      "4",
+      "Multiple CYP inhibition",
+      "CYP2C9, 2C19, 2D6, 3A4 — major drug-drug interaction risk.",
+      "protox/clinical"
+    ],
+    [
+      "3",
+      "Carcinogenicity",
+      "ProTox-3: Active (p = 0.52) — borderline. AhR-linked mechanism possible.",
+      "protox"
+    ],
+    [
+      "3",
+      "Mutagenicity",
+      "ProTox-3: Active (p = 0.51) — borderline.",
+      "protox"
+    ],
+    [
+      "3",
+      "BBB penetration",
+      "SwissADME/pkCSM: Yes. Explains anxiolytic and sedative CNS effects.",
+      "admet"
+    ],
+    [
+      "3",
+      "Cardiotoxicity",
+      "ProTox-3: Active (p = 0.51) — borderline. Some QT prolongation case reports.",
+      "protox"
+    ],
+    [
+      "2",
+      "LD50 (acute oral)",
+      "ProTox-3: 1130 mg/kg — GHS Class 4. Low acute toxicity.",
+      "protox"
+    ]
+  ],
+  "reassuring": [
+    "Low acute oral toxicity: GHS Class 4 (LD50 1130 mg/kg ProTox-3); consistent with centuries of traditional use.",
+    "Aqueous (water) extracts: WHO 2007 and EMA 2016 conclude traditional aqueous kava is generally well-tolerated.",
+    "EMA Community Herbal Monograph — kava is the only herbal with a formal EU monograph for anxiolytic use.",
+    "Multiple positive RCTs for anxiolytic efficacy (Sarris et al., 2013 systematic review).",
+    "Not scheduled under any UN drug convention.",
+    "hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM)."
+  ],
+  "gap_rows": [
+    [
+      "Hepatotoxicity mechanism",
+      "Mechanism of idiosyncratic hepatotoxicity remains debated. Both pkCSM and ProTox-3 failed to predict — critical QSAR limitation."
+    ],
+    [
+      "Dependence potential",
+      "Limited published data on kava dependence. Emerging kava bar recreational context differs from traditional use."
+    ],
+    [
+      "Czech Republic status",
+      "NV 463/2013 automated check — verify result in Section 2."
+    ],
+    [
+      "Extract standardization",
+      "In silico on single kavalactone (methysticin). Real-world extracts are complex mixtures. Lipid vs aqueous extraction critically affects safety."
+    ],
+    [
+      "CYP inhibition clinical",
+      "pkCSM and ProTox-3 discordant CYP predictions. Clinical DDI review required."
+    ],
+    [
+      "EFSA food supplement",
+      "EFSA 2018 opinion identifies hepatotoxicity risk with lipid extracts. Manual review of EFSA Journal 2018;16(11):5424 required."
+    ]
+  ],
+  "rec_text": "Kava kava presents a complex risk profile. Anxiolytic efficacy is well-characterised (multiple RCTs). Primary concern: hepatotoxicity with concentrated lipid extracts in emerging recreational kava bar context. Recommendation: advance to P1 — (a) characterise emerging recreational use patterns; (b) review 93 Erowid reports; (c) drug interaction risk assessment for CYP1A2/CYP2C19 inhibition; (d) obtain EFSA 2018 opinion; (e) verify Czech Republic scheduling status via NV 463/2013 result in Section 2.",
+  "admet_rows": [
+    [
+      "Index compound (T0)",
+      "Methysticin (PubChem CID 5899068); kavalactone from Piper methysticum",
+      ""
+    ],
+    [
+      "Molecular formula / weight",
+      "C₁₅H₁₄O₅  |  274.27 g/mol",
+      ""
+    ],
+    [
+      "LogP",
+      "2.27 (RDKit Crippen)  |  2.18 consensus (SwissADME)",
+      "moderate lipophilicity"
+    ],
+    [
+      "TPSA / solubility",
+      "54.0 Å²  |  −4.99 log S ESOL",
+      "poorly soluble"
+    ],
+    [
+      "GI absorption / Caco2",
+      "High (SwissADME)  |  97.5% (pkCSM)  |  log Papp 1.35",
+      ""
+    ],
+    [
+      "BBB penetration",
+      "Yes (SwissADME)  |  log BB −0.435 (pkCSM)",
+      "moderate; explains CNS activity"
+    ],
+    [
+      "Hepatotoxicity",
+      "No (pkCSM) + Inactive (ProTox-3) ← CRITICAL BLIND SPOT",
+      "both QSAR tools miss idiosyncratic mechanism"
+    ],
+    [
+      "AhR activation",
+      "Active, p = 0.99 (ProTox-3)",
+      "immunosuppression, CYP1A induction"
+    ],
+    [
+      "LD50 (oral, rat)",
+      "1130 mg/kg — GHS Class 4 (ProTox-3)",
+      "low acute toxicity"
+    ]
+  ],
+  "admet_note": "Critical note: Both pkCSM and ProTox-3 failed to predict kava hepatotoxicity — known QSAR limitation for idiosyncratic mechanisms. CYP inhibition is discordant between pkCSM and ProTox-3; clinical literature confirms inhibition of CYP1A2, 2C9, 2C19, 2D6, 3A4.",
+  "admet_consolidated": [
+    [
+      "Physicochemical Properties",
+      [
+        [
+          "Molecular weight",
+          "274.27 g/mol",
+          "RDKit / ProTox-3",
+          ""
+        ],
+        [
+          "LogP",
+          "2.27 (Crippen)  |  2.18 consensus",
+          "RDKit / SwissADME",
+          "moderate lipophilicity"
+        ],
+        [
+          "TPSA",
+          "54.0 Å²",
+          "RDKit / ProTox-3",
+          ""
+        ],
+        [
+          "H-bond donors / acceptors",
+          "0 / 5",
+          "RDKit",
+          ""
+        ],
+        [
+          "Rotatable bonds",
+          "3",
+          "RDKit",
+          ""
+        ],
+        [
+          "Solubility (ESOL)",
+          "−4.99 log S",
+          "RDKit",
+          "poorly soluble"
+        ],
+        [
+          "Structural alerts",
+          "0 PAINS, 0 Brenk  |  1 Michael acceptor",
+          "RDKit / SwissADME",
+          "α,β-unsaturated carbonyl"
+        ],
+        [
+          "Drug-likeness",
+          "Lipinski ✓, Ghose ✓, Veber ✓, Egan ✓",
+          "SwissADME",
+          "oral bioavailability score 0.85"
+        ]
+      ]
+    ],
+    [
+      "Absorption & Distribution",
+      [
+        [
+          "GI absorption",
+          "High  |  97.5% intestinal absorption",
+          "SwissADME / pkCSM",
+          ""
+        ],
+        [
+          "Caco2 permeability",
+          "1.35 log Papp",
+          "pkCSM",
+          "good permeability"
+        ],
+        [
+          "BBB penetration",
+          "Yes  |  log BB −0.435",
+          "SwissADME / pkCSM",
+          "moderate"
+        ],
+        [
+          "P-gp substrate",
+          "No",
+          "SwissADME / pkCSM",
+          ""
+        ],
+        [
+          "P-gp I inhibitor",
+          "Yes",
+          "pkCSM",
+          "potential drug interactions at efflux level"
+        ],
+        [
+          "Fraction unbound (Fu)",
+          "0.217",
+          "pkCSM",
+          "~78% protein-bound"
+        ],
+        [
+          "Volume of distribution",
+          "0.86 L/kg (log: −0.064)",
+          "pkCSM",
+          "moderate"
+        ]
+      ]
+    ],
+    [
+      "Metabolism & Excretion",
+      [
+        [
+          "CYP3A4 substrate",
+          "Yes",
+          "pkCSM",
+          ""
+        ],
+        [
+          "CYP1A2 inhibitor",
+          "Yes (pkCSM)  |  N/A (SwissADME unavail.)",
+          "pkCSM",
+          "confirmed DDI risk"
+        ],
+        [
+          "CYP2C19 inhibitor",
+          "Yes (pkCSM)  |  Active (ProTox-3)",
+          "pkCSM / ProTox-3",
+          "confirmed — concordant"
+        ],
+        [
+          "CYP2C9 inhibitor",
+          "No (pkCSM)  |  Active (ProTox-3)",
+          "pkCSM / ProTox-3",
+          "discordant"
+        ],
+        [
+          "CYP2D6 inhibitor",
+          "No (pkCSM)  |  Active (ProTox-3)",
+          "pkCSM / ProTox-3",
+          "discordant"
+        ],
+        [
+          "CYP3A4 inhibitor",
+          "No (pkCSM)  |  Active (ProTox-3)",
+          "pkCSM / ProTox-3",
+          "discordant"
+        ],
+        [
+          "Total clearance",
+          "2.60 mL/min/kg",
+          "pkCSM",
+          ""
+        ],
+        [
+          "Derived half-life",
+          "3.8 h",
+          "pkCSM",
+          "consistent with clinical kavain t½ ~1.8–4 h"
+        ]
+      ]
+    ],
+    [
+      "Toxicity Endpoints",
+      [
+        [
+          "LD50 (oral, rat)",
+          "1130 mg/kg — GHS Class 4",
+          "ProTox-3",
+          "low acute toxicity"
+        ],
+        [
+          "Hepatotoxicity",
+          "No (pkCSM)  +  Inactive (ProTox-3) ← CRITICAL BLIND SPOT",
+          "pkCSM / ProTox-3",
+          "both tools fail — clinical evidence definitive"
+        ],
+        [
+          "hERG I+II inhibitor",
+          "No / No",
+          "pkCSM",
+          ""
+        ],
+        [
+          "AMES mutagenicity",
+          "Negative",
+          "pkCSM",
+          ""
+        ],
+        [
+          "Mutagenicity (QSAR)",
+          "Active (p = 0.51)",
+          "ProTox-3",
+          "borderline"
+        ],
+        [
+          "Carcinogenicity",
+          "Active (p = 0.52)",
+          "ProTox-3",
+          "borderline — AhR-linked"
+        ],
+        [
+          "Cardiotoxicity",
+          "Active (p = 0.51)",
+          "ProTox-3",
+          "borderline"
+        ],
+        [
+          "Immunotoxicity",
+          "Active (p = 0.98)",
+          "ProTox-3",
+          "high confidence; AhR-mediated"
+        ],
+        [
+          "AhR activation",
+          "Active (p = 0.99)",
+          "ProTox-3",
+          "highest confidence — CYP1A induction"
+        ],
+        [
+          "GABA-R / VGSC",
+          "Inactive (ProTox-3) ← known blind spot",
+          "ProTox-3",
+          "kavalactones are GABA-A modulators — QSAR misses allosteric mechanism"
+        ]
+      ]
+    ]
+  ],
+  "moe": {
+    "title": "Margin of Exposure — organ toxicity (not the hepatotoxicity signal — see caveat)",
+    "compound_label": "Kavalactones",
+    "reference_point": "125 mg/kg/day whole-kava-extract NOAEL - liver-weight increase and hepatocyte hypertrophy (rat, oral gavage, 3-month + 2-year studies). A general-toxicity/organ-weight endpoint, not the idiosyncratic hepatotoxicity signal below.",
+    "reference_source": "NTP Technical Report 571 (PMC3190036; PubMed 22441424).",
+    "reference_caveat": "Kava's clinical hepatotoxicity is documented as idiosyncratic - unpredictable, tied to individual metabolic variation, raw-material quality, and co-medication rather than dose alone (Teschke, PubMed 20720265). This MOE does not and cannot cover that signal - idiosyncratic reactions have no dose-response curve to build a margin from.",
+    "content_basis": "4-8% kavalactone content by dry root weight (general literature range; a 2025 cultivar analysis of Fiji-grown kava found root content 7.2-14.1%). Exposure rows use regulatory daily-intake limits, not user self-report. 70 kg reference adult body weight.",
+    "rows": [
+      [
+        "Commission E limit (low)",
+        "60 mg kavalactones/day",
+        "60 mg",
+        "0.86 mg/kg",
+        146,
+        "medium"
+      ],
+      [
+        "Commission E limit (high)",
+        "120 mg kavalactones/day",
+        "120 mg",
+        "1.71 mg/kg",
+        73,
+        "high"
+      ],
+      [
+        "TGA current limit (Australia)",
+        "250 mg kavalactones/day",
+        "250 mg",
+        "3.57 mg/kg",
+        35,
+        "high"
+      ],
+      [
+        "Traditional heavy use (low-confidence)",
+        "500-2,500 mg kavalactones/day",
+        "500-2,500 mg",
+        "7.1-35.7 mg/kg",
+        4,
+        "high"
+      ]
+    ],
+    "caveat": "This covers organ-weight/hepatocyte-hypertrophy from a whole-extract animal study - not the idiosyncratic clinical hepatotoxicity signal, which no MOE calculation can capture. Traditional heavy-use figures are vendor-sourced, not verified against the WHO 2007 primary report - treat as low-confidence."
+  },
+  "characterization": {
+    "identified_pct": 17,
+    "unidentified_pct": 83,
+    "label_covered": "Individually modelled (methysticin only)",
+    "label_uncovered": "Known, but not individually modelled",
+    "note": "Six major kavalactones are chemically identified and well-characterized (kavain, methysticin, dihydrokavain, dihydromethysticin, yangonin, desmethoxyyangonin) - this is a compound-count proxy (1 of 6), not a mass-fraction estimate. Unlike kratom's 40+ genuinely unidentified alkaloids, kava's gap is that known compounds simply haven't been individually modelled - and an in vitro comparison suggests the one that has (methysticin) is moderately cytotoxic, while kavain, often cited as more abundant in traditional preparations, showed minimal cytotoxicity in the same assay (PubMed 20734326). Single-compound modelling here may overstate risk relative to kavain-dominant traditional use - the opposite direction from kratom's mitragynine/7-OH situation."
+  },
+  "presumption": {
+    "criteria": [
+      [
+        "pass",
+        "Documented traditional use",
+        "Centuries of ceremonial and social use across Pacific Islands (Fiji, Tonga, Vanuatu, Hawaii); WHO (2007) and EMA (2016) both explicitly assessed traditional aqueous preparation as generally well-tolerated."
+      ],
+      [
+        "unknown",
+        "Current use within historical exposure levels",
+        "Regulatory daily limits exist (Commission E 60-120 mg/day, TGA 250 mg/day) but no Czech/EU kava-bar consumption data confirms whether modern recreational use matches these or historical Pacific patterns."
+      ],
+      [
+        "fail",
+        "Extraction does not concentrate the active constituent",
+        "Fails for concentrated ethanolic/acetonic (\"lipid\") extracts - the category specifically implicated in Germany's 2002 ban and France's 2002 suspension, versus WHO/EMA's traditional-aqueous-only conclusion."
+      ]
+    ],
+    "verdict": "Presumption of safety conditionally extends to traditional aqueous root preparation - pending Czech/EU consumption data. It does not extend to concentrated lipid/ethanolic extracts, which fail criterion 3 outright."
+  },
+  "derived_risks": [
+    [
+      "4",
+      "Hepatotoxicity (concentrated lipid extracts)",
+      "Well-documented idiosyncratic hepatotoxicity specifically associated with concentrated ethanolic/acetonic kava extracts, not traditional aqueous preparations. Germany banned (2002), France suspended (2002). pkCSM and ProTox-3 in silico on methysticin alone both miss it — critical QSAR blind spot.",
+      "clinical/regulatory"
+    ]
+  ],
+  "prep_note": "Kava kava is not one compound, and this profile is not a complete one. The root contains six major kavalactones (kavain, methysticin, dihydrokavain, dihydromethysticin, yangonin, desmethoxyyangonin); the signals below are modelled on methysticin alone — the index compound available for in silico screening, not necessarily the most representative one. Kavain, often cited as the more abundant psychoactive kavalactone in traditional preparations, has not been separately modelled here. Separately, kava's clinical hepatotoxicity signal is specifically tied to concentrated ethanolic/acetonic (\"lipid\") extracts, not to the traditional aqueous root preparation WHO (2007) and EMA (2016) assessed as well-tolerated — see \"Kava-derived concentrated & lipid extract products\" below.",
+  "derived_eyebrow": "Derived product — not traditional aqueous kava",
+  "derived_heading": "Kava-derived concentrated & lipid extract products",
+  "derived_note": "Kava root has centuries of traditional use as an aqueous (water-based) beverage, and WHO (2007) and EMA (2016) both conclude that traditional preparation is generally well-tolerated. The hepatotoxicity signal below is specifically associated with concentrated ethanolic/acetonic (\"lipid\") extracts — a distinct manufacturing category, in some documented cases made from substandard plant material (stem peelings rather than root) — implicated in Germany's 2002 ban and France's 2002 suspension. It should inform product-specific regulation (aqueous vs. lipid extract), not the risk rating of traditional kava preparation above.",
+  "panel_matrix_sop14_archiv": {
+    "intro": null,
+    "rows": [
+      [
+        "Riziko předávkování (MoE / rozpětí expozice)",
+        "3",
+        "3",
+        "2",
+        "Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not the idiosyncratic hepatotoxicity signal (row 4), which cannot be captured by MOE at all. MOE at regulatory daily limits ~73-146; at traditional heavy use (low-confidence) ~4. See MOE section.",
+        ""
+      ],
+      [
+        "Riziko závislosti a kompulzivního užívání",
+        "?",
+        "3",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 1 of 5 candidate abstracts had an on-topic sentence. Tiers represented: B. [B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly habit forming and have tendencies of withdrawal symptoms.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+        "2",
+        "1",
+        "2",
+        "Tier F only: ProTox-3 carcinogenicity p=0.52 and mutagenicity p=0.51 - both essentially coin-flip, already flagged elsewhere in this profile as borderline/inconclusive.",
+        ""
+      ],
+      [
+        "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+        "3",
+        "1",
+        "2",
+        "Tier F: Cardiotoxicity (source: protox). (Recomputed after moving the concentrate-specific hepatotoxicity finding into derived_risks — see that section. Previous score of 3 partly double-counted a signal that's now correctly scoped to the derived-product profile.)",
+        ""
+      ],
+      [
+        "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+        "?",
+        "3",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 5 of 7 candidate abstracts had an on-topic sentence. Tiers represented: A, B, F. [B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or early adulthood and persists throughout the lifespan.\" [A] PMID 29575228: \"This paper provides a 10-year update of the 2007 systematic review of herbal medicines studied in a broad range of psychiatric disorders, including depression, anxiety, obsessive-compulsive, seasonal affective, bipolar, psychotic, phobic, somatoform, and attention-deficit hyperactivity disorders.\" [B] PMID 41930811: \"Findings from various experimental models suggest that kavain exhibits significant biological and pharmacological activities across various pathological conditions, including inflammation, anxiety, neurological disorders, cardiovascular diseases, and cancer.\" [A] PMID 21601431: \"A review of the literature was conducted to ascertain mechanisms of action of these botanicals, in addition to a systematic review of controlled clinical trials for treatment of mood, anxiety and sleep disorders, which are common comorbid psychiatric disorders.\" [F] PMID 11434262: \"Cardiovascular disorders, Parkinson's disease and stroke are especially often associated with depression as also anxiety and sleep disturbances.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Riziko pro mladé / vývojová neurotoxicita",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No developmental/paediatric data identified. Data gap.",
+        "gap"
+      ],
+      [
+        "Riziko způsobu podání (injekce, kouření...)",
+        "2",
+        "3",
+        "3",
+        "Tier G: traditional aqueous beverage preparation is extremely well and consistently documented (WHO 2007, EMA 2016, centuries of ceremonial practice) - oral only.",
+        ""
+      ],
+      [
+        "Riziko adulterace / nestabilní složení",
+        "3",
+        "3",
+        "3",
+        "Documented cases specifically implicate substandard raw material (peeled stems rather than root) in the hepatotoxicity cases underlying the German/French bans - a real, investigated quality-control failure mode.",
+        ""
+      ],
+      [
+        "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+        "?",
+        "3",
+        "2",
+        "NEEDS SYNTHESIS — checked 5 candidate abstract(s) under this criterion's mapped PubMed parameter(s); none contained a sentence specifically on-topic for this criterion (extraction is keyword-based, not full reading comprehension — a human reviewing the same abstracts may still find relevant content extraction missed). Literature exists, just not isolated here — see pubmed_kava_kava.docx for the full abstract text. Not marked n.a.",
+        "needs_synthesis"
+      ],
+      [
+        "Kriminogenní a sociální dopady",
+        "?",
+        "1",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 3 of 5 candidate abstracts had an on-topic sentence. Tiers represented: F. [F] PMID 31227086: \"Further, the FDA defines products lacking proven safety and efficacy as health fraud, a crime aggressively pursued by both the FDA and the Federal Trade Commission.\" [F] PMID 14965893: \"The health consequences of kava abuse in Arnhem Land Aboriginal populations in the Northern Territory (NT) and the persistence of an illegal kava trade with its associated social harms have been a cause for concern for 20 years.\" [F] PMID 31572865: \"The United Nations Office on Drugs and Crime has designated several \"legal highs\" as \"plants of concern\" because of the dangers associated with their increasing recreational abuse.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Poptávka po látce",
+        "?",
+        "3",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 2 of 5 candidate abstracts had an on-topic sentence. Tiers represented: B. [B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.\" [B] PMID 33027883: \"Kava is also marketed as a dietary supplement in the U.S. and is gaining popularity as a recreational drink in Western countries.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Nabídka látky",
+        "?",
+        "3",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 2 of 5 candidate abstracts had an on-topic sentence. Tiers represented: A, B. [A] PMID 19450347: \"We searched: Medline, Embase, The Cochrane Library and other important databases up to February 2006 (Clinical Evidence reviews are updated periodically, please check our website for the most up-to-date version of this review).\" [B] PMID 18322868: \"Kava has been introduced into the mainstream U.S. market principally as an anti-anxiety preparation.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Nejistota evidence (inverzní skóre jistoty dat)",
+        "3",
+        "—",
+        "—",
+        "Comparatively richer toxicology evidence than kratom (a real government animal study, a real clinical hepatotoxicity literature base) - but the same structural gaps in dependence, social, demand and supply remain, and the flagship hepatotoxicity signal specifically resists quantification by any means used here.",
+        "meta"
+      ],
+      [
+        "Potenciální přínosy / substituční efekt",
+        "?",
+        "5",
+        "3",
+        "Tier A: Sarris et al. (2013) systematic review of RCTs supports anxiolytic efficacy - the strongest benefit-side evidence of any substance in this register. Trial context doesn't map perfectly onto recreational kava-bar use. SOP scoring valence still unspecified.",
+        ""
+      ]
+    ]
+  },
+  "hodnoceni_v4": {
+    "verze": "VODPAL kritéria v4 (schůzka 25. 11. 2026, listy Kritéria v4 a Pravidla v4; číslování kritérií 2 a 3 podle podkladu pro externí experty, 30. 11. 2026)",
+    "verze_datum": "2026-11-25",
+    "auto_generated": true,
+    "model_uzivatele": [
+      {
+        "model": {
+          "id": "tradicni",
+          "nazev": "tradiční vodný nápoj z oddenku",
+          "forma": "přírodní komplex (vodný výluh oddenku *Piper methysticum*)",
+          "cesta": "perorálně",
+          "davka": "k doplnění",
+          "frekvence": "k doplnění",
+          "delka": "k doplnění",
+          "zdroj": "model nestanoven; vychází z formy, pro kterou máme evidenci",
+          "pozn": "Koncentrované lipidové extrakty se hodnotí zvlášť jako jiná forma (S6), ne jako tento model."
+        },
+        "nedoplnena_pole": [
+          "davka",
+          "frekvence",
+          "delka"
+        ],
+        "kriteria": [
+          {
+            "c": "1",
+            "nazev": "Akutní toxicita: selhání základních životních funkcí a závažné otravy",
+            "kratky": "Akutní toxicita a otravy",
+            "model": "tradicni",
+            "stupen": "3",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "LD50 (acute oral)",
+                "detail": "ProTox-3: 1130 mg/kg — GHS Class 4. Low acute toxicity.",
+                "zdroj": "protox",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Low acute oral toxicity: GHS Class 4 (LD50 1130 mg/kg ProTox-3); consistent with",
+                "detail": "Low acute oral toxicity: GHS Class 4 (LD50 1130 mg/kg ProTox-3); consistent with centuries of traditional use.",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [
+                  "K1"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not…",
+                "detail": "Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not the idiosyncratic hepatotoxicity signal (row 4), which cannot be captured by MOE at all. MOE at regulatory daily limits ~73-146; at traditional heavy use (low-confidence) ~4. See MOE section.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "zvirata"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "moe",
+                "dalsi_kandidati": [
+                  "3"
+                ],
+                "pasmo": "vysoke",
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM).",
+                "cil": "2",
+                "klicove_slovo": "mutagen"
+              }
+            ],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (2 položky), proto je označený „?“; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „hERG II inhibition: No (pkCSM). AMES mutagenicity: No…“ → kritérium 2. Zjištění: LD50 (acute oral) (závažnost 2) — predikce in silico; Low acute oral toxicity: GHS Class 4 (LD50 1130 mg/kg ProTox-3); consistent with — typ evidence k určení [uklidňující zjištění]; Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not… (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+          },
+          {
+            "c": "2",
+            "nazev": "Genotoxicita, karcinogenita a reprodukční toxicita",
+            "kratky": "Genotoxicita a karcinogenita",
+            "model": "tradicni",
+            "stupen": "3",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "Carcinogenicity",
+                "detail": "ProTox-3: Active (p = 0.52) — borderline. AhR-linked mechanism possible.",
+                "zdroj": "protox",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "2",
+                "klicove_slovo": "carcinogen",
+                "dalsi_kandidati": [
+                  "3"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Mutagenicity",
+                "detail": "ProTox-3: Active (p = 0.51) — borderline.",
+                "zdroj": "protox",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM).",
+                "detail": "hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [
+                  "1"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Tier F only: ProTox-3 carcinogenicity p=0.52 and mutagenicity p=0.51 - both essentially…",
+                "detail": "Tier F only: ProTox-3 carcinogenicity p=0.52 and mutagenicity p=0.51 - both essentially coin-flip, already flagged elsewhere in this profile as borderline/inconclusive.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              },
+              {
+                "signal": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or…",
+                "detail": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or early adulthood and persists throughout the lifespan.\" [A] PMID 29575228: \"This paper provides a 10-year update of the 2007 systematic review of herbal medicines studied in a broad range of psychiatric disorders, including depression, anxiety, obsessive-compulsive, seasonal affective, bipolar, psychotic, phobic, somatoform, and attention-deficit hyperactivity disorders.\" [B] PMID 41930811: \"Findings from various experimental models suggest that kavain exhibits significant biological and pharmacological activities across various pathological conditions, including inflammation, anxiety, neurological disorders, cardiovascular diseases, and cancer.\" [A] PMID 21601431: \"A review of the literature was conducted to ascertain mechanisms of action of these botanicals, in addition to a systematic review of controlled clinical trials for treatment of mood, anxiety and sleep disorders, which are common comorbid psychiatric disorders.\" [F] PMID 11434262: \"Cardiovascular disorders, Parkinson's disease and stroke are especially often associated with depression as also anxiety and sleep disturbances.\"",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "2",
+                "klicove_slovo": "cancer",
+                "dalsi_kandidati": [
+                  "4",
+                  "6",
+                  "3"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (3 položky), proto je označený „?“. Zjištění: Carcinogenicity (závažnost 3) — predikce in silico; Mutagenicity (závažnost 3) — predikce in silico; hERG II inhibition: No (pkCSM). AMES mutagenicity: No (pkCSM). — typ evidence k určení [uklidňující zjištění]; Tier F only: ProTox-3 carcinogenicity p=0.52 and mutagenicity p=0.51 - both essentially… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; [B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+          },
+          {
+            "c": "3",
+            "nazev": "Jiná orgánová toxicita a biologická aktivita",
+            "kratky": "Jiná orgánová toxicita",
+            "model": "tradicni",
+            "stupen": "4",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "AhR activation",
+                "detail": "ProTox-3: Active (p = 0.99) — highest confidence. AhR → immunosuppression, CYP1A induction.",
+                "zdroj": "protox",
+                "stupen_signalu": "4",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "3",
+                "klicove_slovo": "ahr",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Immunotoxicity",
+                "detail": "ProTox-3: Active (p = 0.98). Consistent with AhR finding.",
+                "zdroj": "protox",
+                "stupen_signalu": "4",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "3",
+                "klicove_slovo": "immun",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Cardiotoxicity",
+                "detail": "ProTox-3: Active (p = 0.51) — borderline. Some QT prolongation case reports.",
+                "zdroj": "protox",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "3",
+                "klicove_slovo": "cardiotox",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Hepatotoxicity mechanism",
+                "detail": "Mechanism of idiosyncratic hepatotoxicity remains debated. Both pkCSM and ProTox-3 failed to predict — critical QSAR limitation.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "hepatotox",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Tier F: Cardiotoxicity (source: protox).",
+                "detail": "Tier F: Cardiotoxicity (source: protox).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "cardiotox",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              },
+              {
+                "signal": "(Recomputed after moving the concentrate-specific hepatotoxicity finding into…",
+                "detail": "(Recomputed after moving the concentrate-specific hepatotoxicity finding into derived_risks — see that section.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "hepatotox",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              },
+              {
+                "signal": "Previous score of 3 partly double-counted a signal that's now correctly scoped to the…",
+                "detail": "Previous score of 3 partly double-counted a signal that's now correctly scoped to the derived-product profile.)",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              },
+              {
+                "signal": "No developmental/paediatric data identified. Data gap.",
+                "detail": "No developmental/paediatric data identified. Data gap.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko pro mladé / vývojová neurotoxicita",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "Zrušeno jako kritérium; vývojová neurotoxicita do 3 a 6, apel a marketing do K1."
+                }
+              },
+              {
+                "signal": "Documented cases specifically implicate substandard raw material (peeled stems rather…",
+                "detail": "Documented cases specifically implicate substandard raw material (peeled stems rather than root) in the hepatotoxicity cases underlying the German/French bans - a real, investigated quality-control failure mode.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "hepatotox",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko adulterace / nestabilní složení",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Carcinogenicity",
+                "cil": "2",
+                "klicove_slovo": "carcinogen"
+              },
+              {
+                "signal": "EFSA food supplement",
+                "cil": "K5",
+                "klicove_slovo": "efsa"
+              },
+              {
+                "signal": "Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day - but for organ hypertrophy, not…",
+                "cil": "1",
+                "klicove_slovo": "moe"
+              },
+              {
+                "signal": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or…",
+                "cil": "2",
+                "klicove_slovo": "cancer"
+              }
+            ],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (6 položek), proto je označený „?“; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Carcinogenicity“ → kritérium 2; „EFSA food supplement“ → kritérium K5; „Tier B: NTP whole-extract rat study, NOAEL 125 mg/kg/day -…“ → kritérium 1; „[B] PMID 30056792: \"Generalized anxiety disorder (GAD)…“ → kritérium 2. Zjištění: AhR activation (závažnost 4) — predikce in silico; Immunotoxicity (závažnost 4) — predikce in silico; Cardiotoxicity (závažnost 3) — predikce in silico; Hepatotoxicity mechanism — typ evidence k určení [datová mezera]; Tier F: Cardiotoxicity (source: protox). (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; (Recomputed after moving the concentrate-specific hepatotoxicity finding into… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Previous score of 3 partly double-counted a signal that's now correctly scoped to the… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; No developmental/paediatric data identified. Data gap. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]; Documented cases specifically implicate substandard raw material (peeled stems rather… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+          },
+          {
+            "c": "4",
+            "nazev": "Závislostní potenciál a odvykací syndrom",
+            "kratky": "Závislost a odvykání",
+            "model": "tradicni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Dependence potential",
+                "detail": "Limited published data on kava dependence. Emerging kava bar recreational context differs from traditional use.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [
+                  "K1"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
+                "detail": "Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption was unlikely to have been a major driver of sociopolitical complexity, underscoring the importance of controlling for nonindependence in cross-cultural studies. [Hledáno pod kritérium 10 — Nehody: doprava, práce, obsluha zařízení, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
+                "zdroj": "pubmed:41730102",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [
+                  "10"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "41730102",
+                  "tier": "F",
+                  "rok": "2026",
+                  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+                  "cisla": [],
+                  "hledano_pod": "10"
+                }
+              },
+              {
+                "signal": "[B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly…",
+                "detail": "[B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly habit forming and have tendencies of withdrawal symptoms.\"",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "withdrawal",
+                "dalsi_kandidati": [],
+                "pasmo": "vysoke",
+                "prevod": {
+                  "stary_radek": "Riziko závislosti a kompulzivního užívání",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or…",
+                "cil": "2",
+                "klicove_slovo": "cancer"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Dependence potential — typ evidence k určení [datová mezera]; [F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 33475068: \"The medications used for the treatment of sleep disorders are mainly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]."
+          },
+          {
+            "c": "5",
+            "nazev": "Akutní psychiatrická toxicita",
+            "kratky": "Akutní psychiatrická toxicita",
+            "model": "tradicni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“",
+                "cil": "a",
+                "klicove_slovo": "benzodiazepin"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 1 položka evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „[B] PMID 33424664: „This review's first aim is to summarize current…“ → modifikátor a — Interakce a kombinované užívání (podle slova „benzodiazepin“). Hranici je potřeba rozhodnout ručně."
+          },
+          {
+            "c": "6",
+            "nazev": "Chronické poruchy duševního zdraví a kognice",
+            "kratky": "Chronické duševní zdraví a kognice",
+            "model": "tradicni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "[B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“",
+                "detail": "The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs. [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
+                "zdroj": "pubmed:9432751",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "6",
+                "klicove_slovo": "anxiety",
+                "dalsi_kandidati": [
+                  "K1"
+                ],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "9432751",
+                  "tier": "B",
+                  "rok": "1997",
+                  "journal": "Therapeutische Umschau. Revue therapeutique",
+                  "cisla": [],
+                  "hledano_pod": "K1"
+                }
+              },
+              {
+                "signal": "[B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of…",
+                "detail": "[B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.\" [B] PMID 33027883: \"Kava is also marketed as a dietary supplement in the U.S. and is gaining popularity as a recreational drink in Western countries.\"",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "6",
+                "klicove_slovo": "anxiety",
+                "dalsi_kandidati": [
+                  "K1"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Poptávka po látce",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“",
+                "cil": "a",
+                "klicove_slovo": "benzodiazepin"
+              },
+              {
+                "signal": "[B] PMID 30056792: \"Generalized anxiety disorder (GAD) often begins during adolescence or…",
+                "cil": "2",
+                "klicove_slovo": "cancer"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“ — epidemiologické studie [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 9432751: \"The high prevalence of anxiety disorders implies the necessity of… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
+          },
+          {
+            "c": "7",
+            "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+            "kratky": "Sociální škody uživateli",
+            "model": "tradicni",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "8",
+            "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+            "kratky": "Blízcí a děti",
+            "model": "tradicni",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "9",
+            "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+            "kratky": "Násilí a kriminalita pod vlivem",
+            "model": "tradicni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "[F] PMID 31227086: \"Further, the FDA defines products lacking proven safety and efficacy…",
+                "detail": "[F] PMID 31227086: \"Further, the FDA defines products lacking proven safety and efficacy as health fraud, a crime aggressively pursued by both the FDA and the Federal Trade Commission.\" [F] PMID 14965893: \"The health consequences of kava abuse in Arnhem Land Aboriginal populations in the Northern Territory (NT) and the persistence of an illegal kava trade with its associated social harms have been a cause for concern for 20 years.\" [F] PMID 31572865: \"The United Nations Office on Drugs and Crime has designated several \"legal highs\" as \"plants of concern\" because of the dangers associated with their increasing recreational abuse.\"",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "9",
+                "klicove_slovo": "aggress",
+                "dalsi_kandidati": [
+                  "K4"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Kriminogenní a sociální dopady",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: [F] PMID 31227086: \"Further, the FDA defines products lacking proven safety and efficacy… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“]."
+          },
+          {
+            "c": "10",
+            "nazev": "Nehody: doprava, práce, obsluha zařízení",
+            "kratky": "Nehody",
+            "model": "tradicni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
+                "cil": "4",
+                "klicove_slovo": "dependence"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 1 položka evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „[F] PMID 41730102: „Despite the cultural significance of kava in many…“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „dependence“). Hranici je potřeba rozhodnout ručně."
+          }
+        ]
+      }
+    ],
+    "modifikatory": {
+      "a": {
+        "nazev": "Interakce a kombinované užívání",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Multiple CYP inhibition",
+            "detail": "CYP2C9, 2C19, 2D6, 3A4 — major drug-drug interaction risk.",
+            "zdroj": "protox/clinical",
+            "stupen_signalu": "4",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "in_silico",
+              "klinicke"
+            ],
+            "typy_evidence": [
+              "neklinicka",
+              "lide"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp inhibit",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "CYP inhibition clinical",
+            "detail": "pkCSM and ProTox-3 discordant CYP predictions. Clinical DDI review required.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp inhibit",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "[B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“",
+            "detail": "This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for panic disorder (PD), generalized anxiety disorder (GAD), social anxiety disorder (SAD), and specific phobias (SP), including selective serotonin reuptake inhibitors (SSRIs), serotonin norepinephrine reuptake inhibitors (SNRIs), azapirones (e.g., buspirone), mixed antidepressants (e.g., mirtazapine), antipsychotics, antihistamines (e.g., hydroxyzine), alpha- and beta-adrenergic medications (e.g., propranolol, clonidine), and GABAergic medications (benzodiazepines, pregabalin, and gabapentin). [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „benzodiazepin“.]",
+            "zdroj": "pubmed:33424664",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "a",
+            "klicove_slovo": "benzodiazepin",
+            "dalsi_kandidati": [
+              "6",
+              "5",
+              "K4"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "33424664",
+              "tier": "B",
+              "rok": "2020",
+              "journal": "Frontiers in psychiatry",
+              "cisla": [],
+              "hledano_pod": "K1"
+            }
+          }
+        ],
+        "popis": "Zjištění: Multiple CYP inhibition (závažnost 4) — predikce in silico, experimentální a klinické studie; CYP inhibition clinical — typ evidence k určení [datová mezera]; [B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+        "chybi_povinna_data": false
+      },
+      "b": {
+        "nazev": "Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Extract standardization",
+            "detail": "In silico on single kavalactone (methysticin). Real-world extracts are complex mixtures. Lipid vs aqueous extraction critically affects safety.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "in_silico"
+            ],
+            "typy_evidence": [
+              "neklinicka"
+            ],
+            "cil": "b",
+            "klicove_slovo": "standardi",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          }
+        ],
+        "popis": "Zjištění: Extract standardization — predikce in silico [datová mezera].",
+        "chybi_povinna_data": false
+      }
+    },
+    "kontext": {
+      "K1": {
+        "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "[B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“",
+            "detail": "They have been consumed among Pacific Islanders for centuries.",
+            "zdroj": "pubmed:33027883",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K1",
+            "klicove_slovo": "for centuries",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "33027883",
+              "tier": "B",
+              "rok": "2020",
+              "journal": "Nutrients",
+              "cisla": [],
+              "hledano_pod": "K1"
+            }
+          }
+        ],
+        "popis": "Zjištění: [B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+        "chybi_povinna_data": false
+      },
+      "K2": {
+        "nazev": "Nabídka a trh: dostupnost, legální režim, výroba, organizovaný zločin a kriminalita spojená s trhem",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Czech Republic status",
+            "detail": "NV 463/2013 automated check — verify result in Section 2.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "republic status",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          }
+        ],
+        "popis": "Zjištění: Czech Republic status — typ evidence k určení [datová mezera].",
+        "chybi_povinna_data": false
+      },
+      "K3": {
+        "nazev": "Substituční a tržní potenciál",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 10 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K4": {
+        "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Multiple positive RCTs for anxiolytic efficacy (Sarris et al., 2013 systematic r",
+            "detail": "Multiple positive RCTs for anxiolytic efficacy (Sarris et al., 2013 systematic review).",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "K4",
+            "klicove_slovo": "anxiolytic",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "(2013) systematic review of RCTs supports anxiolytic efficacy - the strongest…",
+            "detail": "(2013) systematic review of RCTs supports anxiolytic efficacy - the strongest benefit-side evidence of any substance in this register.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "K4",
+            "klicove_slovo": "anxiolytic",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Potenciální přínosy / substituční efekt",
+              "stary_stupen": "?",
+              "prenesen": false,
+              "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
+            }
+          }
+        ],
+        "popis": "Zjištění: Multiple positive RCTs for anxiolytic efficacy (Sarris et al., 2013 systematic r — epidemiologické studie [uklidňující zjištění]; (2013) systematic review of RCTs supports anxiolytic efficacy - the strongest… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
+        "chybi_povinna_data": false
+      },
+      "K5": {
+        "nazev": "Mezinárodní rámec: zahraniční právní status a hodnocení WHO a EUDA",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Aqueous (water) extracts: WHO 2007 and EMA 2016 conclude traditional aqueous kav",
+            "detail": "Aqueous (water) extracts: WHO 2007 and EMA 2016 conclude traditional aqueous kava is generally well-tolerated.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "who 20",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "EMA Community Herbal Monograph — kava is the only herbal with a formal EU monogr",
+            "detail": "EMA Community Herbal Monograph — kava is the only herbal with a formal EU monograph for anxiolytic use.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "monograph",
+            "dalsi_kandidati": [
+              "K4"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Not scheduled under any UN drug convention.",
+            "detail": "Not scheduled under any UN drug convention.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "scheduled under",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "EFSA food supplement",
+            "detail": "EFSA 2018 opinion identifies hepatotoxicity risk with lipid extracts. Manual review of EFSA Journal 2018;16(11):5424 required.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "efsa",
+            "dalsi_kandidati": [
+              "3"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Tier G: traditional aqueous beverage preparation is extremely well and consistently…",
+            "detail": "Tier G: traditional aqueous beverage preparation is extremely well and consistently documented (WHO 2007, EMA 2016, centuries of ceremonial practice) - oral only.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "who 20",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "2",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          }
+        ],
+        "popis": "Zjištění: Aqueous (water) extracts: WHO 2007 and EMA 2016 conclude traditional aqueous kav — typ evidence k určení [uklidňující zjištění]; EMA Community Herbal Monograph — kava is the only herbal with a formal EU monogr — typ evidence k určení [uklidňující zjištění]; Not scheduled under any UN drug convention. — typ evidence k určení [uklidňující zjištění]; EFSA food supplement — typ evidence k určení [datová mezera]; Tier G: traditional aqueous beverage preparation is extremely well and consistently… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“].",
+        "chybi_povinna_data": false
+      }
+    },
+    "popis_latky": {
+      "nazev": "Popis látky (volitelný)",
+      "druh": "popis látky",
+      "polozky": [
+        {
+          "signal": "BBB penetration",
+          "detail": "SwissADME/pkCSM: Yes. Explains anxiolytic and sedative CNS effects.",
+          "zdroj": "admet",
+          "stupen_signalu": "3",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "in_silico"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "bbb",
+          "dalsi_kandidati": [
+            "K4"
+          ],
+          "pasmo": null
+        },
+        {
+          "signal": "[F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“",
+          "detail": "Humans have been using psychoactive substances for millennia, despite their potential negative health and social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „psychoactiv“.]",
+          "zdroj": "pubmed:41730102",
+          "stupen_signalu": null,
+          "povaha": "extrakce",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "psychoactiv",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "extrakce": {
+            "pmid": "41730102",
+            "tier": "F",
+            "rok": "2026",
+            "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+            "cisla": [],
+            "hledano_pod": "7"
+          }
+        }
+      ],
+      "popis": "Zjištění: BBB penetration (závažnost 3) — predikce in silico; [F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+      "chybi_povinna_data": false
+    },
+    "odvozene_produkty": {
+      "pocet": 1,
+      "pozn": "Kava kava is not one compound, and this profile is not a complete one. The root contains six major kavalactones (kavain, methysticin, dihydrokavain, dihydromethysticin, yangonin, desmethoxyyangonin); the signals below are modelled on methysticin alone — the index compound available for in silico screening, not necessarily the most representative one. Kavain, often cited as the more abundant psychoactive kavalactone in traditional preparations, has not been separately modelled here. Separately, kava's clinical hepatotoxicity signal is specifically tied to concentrated ethanolic/acetonic (\"lipid\") extracts, not to the traditional aqueous root preparation WHO (2007) and EMA (2016) assessed as well-tolerated — see \"Kava-derived concentrated & lipid extract products\" below.",
+      "zjisteni": [
+        "Hepatotoxicity (concentrated lipid extracts)"
+      ]
+    },
+    "nezarazeno": [],
+    "vynechane_vety_o_stavu_pipeline": 9,
+    "stav_potvrzeni": {
+      "S1": "k potvrzení VM a JM",
+      "S2": "k potvrzení VM a JM",
+      "S5": "k potvrzení VM a JM",
+      "4": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "5": "k potvrzení VM (panické a disociativní stavy, akutní suicidalita)",
+      "6": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "10": "otázka pro externí experty: oddělovat 9 a 10 podle úmyslu, nebo sloučit"
+    },
+    "auto_note": "Strojový návrh podle kritérií VODPAL v4 (schůzka 25. 11. 2026), sestavený z dat, která pipeline už má (risk_rows, uklidňující zjištění, datové mezery, výsledky rešerše PubMed). Stupně jsou NÁVRH ke kontrole, ne hodnocení. Modifikátory a, b a kontext K1–K5 se podle v4 neskórují; přínosy nemají stupeň. U kritérií, kde v4 čeká expertní odhad, stupeň nedoplňujeme. Pravidla S1, S2 a S5 a kritérium 5 jsou v pracovní tabulce zatím označené k potvrzení."
+  },
+  "extrahovana_evidence": [
+    {
+      "signal": "[F] PMID 41730102: „Humans have been using psychoactive substances for millennia, despite their potential negative health and…“",
+      "detail": "Humans have been using psychoactive substances for millennia, despite their potential negative health and social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „psychoactiv“.]",
+      "zdroj": "pubmed:41730102",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "popis",
+      "klicove_slovo": "psychoactiv",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "41730102",
+        "tier": "F",
+        "rok": "2026",
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[F] PMID 41730102: „Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption…“",
+      "detail": "Despite the cultural significance of kava in many Pacific societies, our results suggest that its consumption was unlikely to have been a major driver of sociopolitical complexity, underscoring the importance of controlling for nonindependence in cross-cultural studies. [Hledáno pod kritérium 10 — Nehody: doprava, práce, obsluha zařízení, ale podle pravidla S4 patří věta sem, podle slova „dependence“.]",
+      "zdroj": "pubmed:41730102",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "dependence",
+      "dalsi_kandidati": [
+        "10"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "41730102",
+        "tier": "F",
+        "rok": "2026",
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "cisla": [],
+        "hledano_pod": "10"
+      }
+    },
+    {
+      "signal": "[B] PMID 33424664: „This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for…“",
+      "detail": "This review's first aim is to summarize current pharmacological treatments (both approved and off-label) for panic disorder (PD), generalized anxiety disorder (GAD), social anxiety disorder (SAD), and specific phobias (SP), including selective serotonin reuptake inhibitors (SSRIs), serotonin norepinephrine reuptake inhibitors (SNRIs), azapirones (e.g., buspirone), mixed antidepressants (e.g., mirtazapine), antipsychotics, antihistamines (e.g., hydroxyzine), alpha- and beta-adrenergic medications (e.g., propranolol, clonidine), and GABAergic medications (benzodiazepines, pregabalin, and gabapentin). [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „benzodiazepin“.]",
+      "zdroj": "pubmed:33424664",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "a",
+      "klicove_slovo": "benzodiazepin",
+      "dalsi_kandidati": [
+        "6",
+        "5",
+        "K4"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "33424664",
+        "tier": "B",
+        "rok": "2020",
+        "journal": "Frontiers in psychiatry",
+        "cisla": [],
+        "hledano_pod": "K1"
+      }
+    },
+    {
+      "signal": "[B] PMID 9432751: „The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs.“",
+      "detail": "The high prevalence of anxiety disorders implies the necessity of adequate treatment by GPs. [Hledáno pod kontext K1 — Poptávka: prevalence, rozsah a vzorce užívání, ale podle pravidla S4 patří věta sem, podle slova „anxiety“.]",
+      "zdroj": "pubmed:9432751",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "epidemiologicke"
+      ],
+      "typy_evidence": [
+        "lide"
+      ],
+      "cil": "6",
+      "klicove_slovo": "anxiety",
+      "dalsi_kandidati": [
+        "K1"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "9432751",
+        "tier": "B",
+        "rok": "1997",
+        "journal": "Therapeutische Umschau. Revue therapeutique",
+        "cisla": [],
+        "hledano_pod": "K1"
+      }
+    },
+    {
+      "signal": "[B] PMID 33027883: „They have been consumed among Pacific Islanders for centuries.“",
+      "detail": "They have been consumed among Pacific Islanders for centuries.",
+      "zdroj": "pubmed:33027883",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "K1",
+      "klicove_slovo": "for centuries",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "33027883",
+        "tier": "B",
+        "rok": "2020",
+        "journal": "Nutrients",
+        "cisla": [],
+        "hledano_pod": "K1"
+      }
+    }
+  ],
+  "extrakce_bez_vysledku": [
+    {
+      "druh": "kriterium",
+      "klic": "5",
+      "nazev": "Akutní psychiatrická toxicita",
+      "duvod": "prohledáno 2 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "8",
+      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K3",
+      "nazev": "Substituční a tržní potenciál",
+      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    }
+  ]
+}

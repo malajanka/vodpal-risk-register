@@ -1,0 +1,1500 @@
+{
+  "substance_name": "Δ9-Tetrahydrocannabutol (THC-B, THCB, THC-C4)",
+  "iupac": "(6aR,10aR)-3-butyl-6,6,9-trimethyl-6a,7,8,10a-tetrahydrobenzo[c]chromen-1-ol",
+  "synonyms": "THCB, THC-B, Δ9-THCB, tetrahydrocannabutol, tetrahydrocannabinol-C4, THC-C4, butyl-THC",
+  "cas": "60008-00-6",
+  "formula": "C20H28O2",
+  "mw": "300.44 g/mol",
+  "chem_class": "Phytocannabinoid / synthetic cannabinoid; homologue of delta-9-THC with 4-carbon (butyl) alkyl side chain (vs. 5-carbon pentyl in THC)",
+  "pharmacology_label": "CB1/CB2 binding",
+  "pharmacology_value": "CB1 receptor agonist, Ki = 15 nM (measured, radioligand binding); CB2 Ki = 51 nM. Citti et al. (2019) describe this as 'comparable to' Δ9-THC's own affinity; against the register's working Δ9-THC CB1 reference (Ki ≈ 40 nM, Compton et al., J Pharmacol Exp Ther, 1993), THCB computes to ~2.7× higher affinity — a moderate increase, not an outlier (see class_reference). Confirmed partial CB1 agonism in vivo via mouse tetrad test (hypomotility, analgesia, catalepsy, hypothermia at 2.5–10 mg/kg IP). BBB-penetrant (Deep-PK: Penetrable, p=0.998, High Confidence; SwissADME: Yes) — expected and necessary for any CB1-mediated CNS activity, not itself a distinguishing risk signal; not scored separately in Key Risk Signals for that reason. LogP 5.2–6.5 across SwissADME/ProTox-3/Deep-PK.",
+  "description": "Δ9-Tetrahydrocannabutol (THCB) is the butyl (4-carbon) alkyl side-chain homologue of Δ9-THC. It was first isolated as a genuine minor phytocannabinoid from a medicinal Cannabis sativa variety (FM2) in 2019, alongside its CBD analogue cannabidibutol (CBDB) (Citti et al., PMID 31891265). Since approximately 2021, THCB and derivatives such as THCB-O-butanoate have also appeared in unregulated 'THC analog' vape and herbal products manufactured from hemp-derived CBD, alongside THCH and THCP, and have been forensically identified in seized market samples (Japan, 2024–2025). Controlled in the Czech Republic — individually named (not just class-covered) in NV 11/2025 — and covered in the US under DEA Schedule I's Tetrahydrocannabinols class provision. No approved medical use; no published human clinical data.",
+  "pubmed_interp": "THCB has a real, if narrow, primary literature base — stronger on receptor pharmacology than cannabihexol or THC-P had at the equivalent stage of this register: a 2019 isolation-and-receptor-binding study (Citti et al.) reporting a directly measured CB1/CB2 Ki and in vivo tetrad-test activity, plus two 2025 forensic identification studies confirming THCB (and its esterified derivative) in real unregulated market products. No chronic toxicity, dependence, psychiatric-comorbidity, or human clinical data of any kind was identified — several PubMed parameters return non-zero result counts, but those hits are predominantly the same handful of chain-length/metabolism/forensic-ID papers recurring across multiple parameters, not independent on-topic literature (see panel matrix notes per criterion).",
+  "class_reference": {
+    "class": "Cannabinoid receptor (CB1/CB2) agonists",
+    "reference_substance": "Δ9-THC (Δ9-tetrahydrocannabinol)",
+    "reference_value": "Ki ≈ 40 nM (CB1, rat brain membrane; Compton et al., J Pharmacol Exp Ther, 1993)",
+    "this_substance_value": "Ki = 15 nM (CB1, measured; Citti et al., 2019, PMID 31891265)",
+    "fold_difference": "~2.7× higher CB1 affinity than the Δ9-THC reference",
+    "severity_band": "2 — Low (2–5× band) — for comparison, THC-P's ~33× fold-difference over the same reference places it in the 4 — High (15–50×) band",
+    "method_note": "Fold-difference-from-class-reference scoring, adopted 2026-08-01 for THCB at the user's request, generalizing this register's earlier informal Δ9-THC comparator convention (previously only used in prose, e.g. THC-P's row) into an explicit severity rule. Revised same day to a full 5-band scale after the register-wide scale-collapse issue was found (only 2/3/4 ever appearing despite the nominal 1-5 range): ~0.5-2x -> 1 (negligible), ~2-5x -> 2 (low), ~5-15x -> 3 (medium), ~15-50x -> 4 (high), ~50x+ -> 5 (very high). Not yet applied retroactively to kratom, kava kava, THC-P, cannabihexol, or ethanol's own risk_rows — deliberately scoped as a follow-up pass, not done in this edit. Reference substances for other pharmacological classes represented in this register (opioid agonists, sedative-hypnotics) have not yet been identified/established."
+  },
+  "reg_rows": [
+    [
+      "Czech Republic (NV 11/2025)",
+      "FOUND — THCB individually matched (not just class-covered) as a controlled substance (zařazená psychoaktivní látka) in NV 11/2025 Sb.",
+      "found",
+      ""
+    ],
+    [
+      "EU (EUDA/EWS)",
+      "MANUAL CHECK — EUDA blocks automated access.",
+      "amber",
+      ""
+    ],
+    [
+      "WHO-ECDD",
+      "NOT FOUND — not reviewed by WHO Expert Committee on Drug Dependence.",
+      "ok",
+      ""
+    ],
+    [
+      "DEA (USA)",
+      "FOUND — covered by DEA Schedule I Tetrahydrocannabinols class provision.",
+      "found",
+      ""
+    ],
+    [
+      "FDA (USA)",
+      "NOT FOUND — no approved drug labels. FAERS: 4 reports, but all 4 are vape-hardware malfunction reports (device defect/leakage/loosening), not pharmacological adverse events — a data-source artifact, not a toxicity signal.",
+      "ok",
+      ""
+    ],
+    [
+      "EMA",
+      "NOT FOUND — not in EPAR or herbal medicines database.",
+      "ok",
+      ""
+    ],
+    [
+      "INCB",
+      "NOT FOUND — not in Green List or Yellow List.",
+      "ok",
+      ""
+    ]
+  ],
+  "risk_rows": [
+    [
+      "2",
+      "CB1/CB2 receptor affinity (measured) — fold-difference vs. Δ9-THC reference",
+      "Ki = 15 nM (CB1), 51 nM (CB2) — directly measured via radioligand binding, not SAR-predicted or read-across (Citti et al. 2019, PMID 31891265). Citti et al. describe this as 'comparable to' Δ9-THC's own affinity; against the register's working Δ9-THC CB1 reference (Ki ≈ 40 nM, Compton et al. 1993), this computes to ~2.7× higher affinity — for comparison, THC-P's CB1 Ki (~1.2 nM) is ~33× the same reference. Scored by a 5-band fold-difference-from-class-reference scale (see class_reference below): ~0.5–2× -> 1 (negligible), ~2–5× -> 2 (low), ~5–15× -> 3 (medium), ~15–50× -> 4 (high), ~50×+ -> 5 (very high). THCB's ~2.7× lands in the 2 (low) band; THC-P's ~33× lands in the 4 (high) band. (Refined from an earlier 3-bucket version of this rule that only ever produced 2/3/4 regardless of how close to the reference a substance's affinity actually was — the same scale-collapse problem found register-wide on 2026-08-01.) Confirmed partial CB1 agonism in vivo via mouse tetrad test.",
+      "pubmed_primary"
+    ],
+    [
+      "2",
+      "Respiratory toxicity (predicted) — single-tool signal, direction-uncertain",
+      "Deep-PK: Toxic (p=0.998, High Confidence). Direct control test run on this endpoint (2026-08-01): the same model flags caffeine as Toxic (p=0.858, High Confidence) — a demonstrated false positive, since caffeine has no real-world respiratory-disease association and was historically used as a bronchodilator for neonatal apnea — while a simple non-CNS-active reference (aspirin) scored Safe (p=0.064). This is not grounds for a blanket 'ignore QSAR respiratory signals' rule, though: this register's own ethanol/alcohol case file already documents the opposite failure mode in the same evidence category — ProTox-3 calls ethanol's own acute respiratory/CNS depression NOT toxic (p=0.97 inactive), a false negative, directly contradicted by well-documented clinical literature on fatal alcohol-induced respiratory depression. Neither a QSAR 'Toxic' nor a QSAR 'Safe' call is trustworthy on its own for this endpoint in either direction; severity should rest on independent literature where it exists, not on the QSAR call. THCB currently has no independent case-report, mechanistic, or clinical literature either supporting or contradicting a respiratory-toxicity claim, unlike ethanol's well-documented case. Scored 2 (low), not 3 (medium): a demonstrated-unreliable, direction-uncertain single-tool signal shouldn't sit at the scale's true middle, which implies real if imperfect evidentiary weight — this isn't dismissed as false, just weighted for what it actually is.",
+      "admet"
+    ],
+    [
+      "3",
+      "CYP inhibition (broad)",
+      "Deep-PK: CYP1A2 Inhibitor (p=0.999, High Confidence), CYP2C9 Inhibitor (p=0.994, High Confidence), CYP2C19 Inhibitor (p=0.97, High Confidence), CYP3A4 Inhibitor (p=0.734, Medium Confidence). Drug interaction risk across nearly the full major CYP panel — broader than cannabihexol's equivalent (pkCSM) signal. Kept at 3 (medium), unlike the two rows above: this is a real, multi-endpoint, mostly-high-confidence signal within a single tool, not a demonstrated-unreliable one.",
+      "admet"
+    ],
+    [
+      "4",
+      "Very high lipophilicity",
+      "LogP 5.24 (SwissADME consensus), 5.35 (ProTox-3), 6.53 (Deep-PK) — convergent across three independent tools. Adipose accumulation and prolonged/unpredictable duration of action expected. Scored 4 (high) for consistency with cannabihexol's (LogP ~5.9) and THC-P's (LogP 6.1–9.0) equivalent rows, both also 4 — THCB's own value sits squarely in the same range on stronger (3-tool-convergent) evidence than cannabihexol's single-estimate equivalent.",
+      "admet"
+    ],
+    [
+      "2",
+      "Narrow predicted safety margin (Maximum Tolerated Dose)",
+      "Deep-PK Maximum Tolerated Dose model: Low (predicted −0.95 vs. 0.477 threshold). Single Tier-F QSAR signal, not corroborated by any measured dose-toxicity study or a second tool — scored 2 (low), the same weight given to other single-tool, uncorroborated signals in this profile.",
+      "admet"
+    ],
+    [
+      "3",
+      "Adulterated / derivatized market products",
+      "THCB-O-butanoate (an esterified, non-naturally-occurring derivative) and related chlorinated/acetylated THC-analog byproducts forensically identified via GC-MS/LC-MS/NMR in unregulated vape-cartridge oils and herbal products sold online (Japan, 2024–2025; PMID 40075559, 40880172). Confirms real adulteration and unauthorized-synthesis risk in the unregulated market, not merely theoretical.",
+      "pubmed_primary"
+    ],
+    [
+      "3",
+      "Route of administration — e-cigarette / vaping products",
+      "Δ9-THCB and its O-butanoate ester identified in e-cigarette liquid cartridge products sold online (Japan, 2024–2025). Vaping route carries its own risk class independent of the substance itself (EVALI precedent, as also noted for cannabihexol/THC-H).",
+      "pubmed_primary"
+    ],
+    [
+      "2",
+      "LD50 (acute, oral)",
+      "ProTox-3: LD50 482 mg/kg, GHS Class IV — harmful if swallowed. Directly modelled on THCB's own structure (not read-across), unlike cannabihexol's equivalent row.",
+      "protox"
+    ]
+  ],
+  "reassuring": [
+    "AMES mutagenicity: Safe (Deep-PK, p=0.036, High Confidence).",
+    "hERG blockade: Safe (Deep-PK, p=0.031, High Confidence) — unlike cannabihexol's and kratom's own hERG signals, THCB's own modelled structure was not flagged here.",
+    "Carcinogenesis: Safe (Deep-PK, p=0.207, Medium Confidence).",
+    "PAINS structural alerts: 0 (SwissADME). 1 Brenk alert (isolated_alkene) — minor.",
+    "Not under UN international scheduling convention; not reviewed by WHO-ECDD."
+  ],
+  "gap_rows": [
+    [
+      "Chronic toxicity / dependence potential",
+      "No published chronic-exposure, repeat-dose, or dependence/withdrawal studies identified for THCB specifically. Non-zero PubMed result counts for these parameters reflect the same handful of chain-length/metabolism/forensic-ID papers recurring across multiple parameters, not independent on-topic literature — see the panel matrix notes for the per-criterion breakdown."
+    ],
+    [
+      "Human data",
+      "No published human pharmacokinetic, pharmacodynamic, or clinical studies. FDA FAERS' 4 'THCB' adverse-event reports are vape-hardware malfunction reports, not pharmacological adverse events."
+    ],
+    [
+      "User experience",
+      "PsychonautWiki entry is a stub; no Erowid reports found; no Bluelight threads found. P1 required before any quantitative risk estimate — the same total absence THC-P and cannabihexol had at this stage."
+    ],
+    [
+      "Psychiatric comorbidity",
+      "S9 supplementary query (dual diagnosis / substance-induced psychosis) returned 0 results."
+    ]
+  ],
+  "rec_text": "THCB is controlled in the Czech Republic — individually named in NV 11/2025, not merely class-covered — and covered by DEA Schedule I in the US. It has the strongest measured (not predicted) receptor-binding evidence of any novel cannabinoid homologue assessed in this register so far (Ki = 15 nM at CB1), but zero human data and zero chronic-toxicity data. Advance to Tier 1: (a) structured user survey (P1); (b) chronic/repeat-dose toxicology; (c) EUDA EWS manual review, given the substance's individual Czech control status.",
+  "admet_rows": [
+    [
+      "Molecular formula / weight",
+      "C20H28O2  |  300.44 g/mol",
+      ""
+    ],
+    [
+      "LogP",
+      "5.24 (SwissADME) / 5.35 (ProTox-3) / 6.53 (Deep-PK)",
+      "high — see Key Risk Signals"
+    ],
+    [
+      "GI absorption",
+      "High (SwissADME); Absorbed, p=0.996 High Confidence (Deep-PK)",
+      ""
+    ],
+    [
+      "BBB penetration",
+      "Yes — SwissADME & Deep-PK (Penetrable, p=0.998, High Confidence)",
+      "expected for CB1-mediated activity, not separately flagged in Key Risk Signals — see Pharmacology above"
+    ],
+    [
+      "Half-life (derived)",
+      "Deep-PK: Half-Life < 3h (p=0.137, High Confidence in the <3h class)",
+      "short predicted half-life"
+    ],
+    [
+      "CYP inhibitors",
+      "CYP1A2, 2C9, 2C19 (High Confidence), 3A4 (Medium Confidence) — Deep-PK",
+      "drug interaction risk — see Key Risk Signals"
+    ],
+    [
+      "hERG blockade",
+      "Safe (Deep-PK, p=0.031, High Confidence)",
+      "reassuring"
+    ],
+    [
+      "AMES mutagenicity",
+      "Safe (Deep-PK, p=0.036, High Confidence)",
+      "reassuring"
+    ],
+    [
+      "Carcinogenicity",
+      "Safe (Deep-PK, p=0.207, Medium Confidence)",
+      "reassuring"
+    ],
+    [
+      "Acute oral toxicity (LD50)",
+      "482 mg/kg, GHS Class IV (ProTox-3)",
+      "see Key Risk Signals"
+    ],
+    [
+      "Maximum tolerated dose",
+      "Low (Deep-PK, predicted −0.95 vs. 0.477 threshold)",
+      "narrow margin — see Key Risk Signals"
+    ],
+    [
+      "Respiratory toxicity",
+      "Toxic (Deep-PK, p=0.998, High Confidence)",
+      "see Key Risk Signals"
+    ],
+    [
+      "Liver injury",
+      "DILI-I: Safe (p=0.226, Medium Confidence); DILI-II: Toxic (p=0.528, Low Confidence)",
+      "conflicting, low-confidence — inconclusive"
+    ],
+    [
+      "Structural alerts",
+      "0 PAINS; 1 Brenk (isolated_alkene) (SwissADME)",
+      "mostly clean scaffold"
+    ]
+  ],
+  "admet_deeppk_consolidated": true,
+  "moe_na": {
+    "reasoning": "The only dose-response data available — Citti et al. (2019)'s mouse tetrad study (IP, 2.5–10 mg/kg) — measured psychoactive potency (hypomotility, analgesia, catalepsy, hypothermia), not toxicity, exactly the same situation as THC-P's equivalent Citti et al. study. No higher dose was tried once the pharmacological point was made, and no adverse-effect or lethality endpoint was being looked for. Using 10 mg/kg as if it were a no-effect safety ceiling would be a real error — it is the top of the tested effective-dose range, not the bottom of a harmful one. No published human data, case reports, or market dosing figures exist to build the exposure side of a calculation either. Deep-PK's Maximum Tolerated Dose and Rat (Chronic Oral)/Rat (Acute) endpoints are QSAR predictions, not measured toxicological points of departure, and are not a substitute for a real MoE calculation."
+  },
+  "panel_matrix_sop14_archiv": {
+    "intro": null,
+    "rows": [
+      [
+        "Riziko předávkování (MoE / rozpětí expozice)",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No toxicological point of departure exists — the only dose-response data (Citti et al. 2019 mouse tetrad, IP 2.5–10 mg/kg) measured psychoactive potency, not toxicity, same situation as THC-P's equivalent row. Deep-PK's MTD/Rat-toxicity endpoints are QSAR predictions, not measured points of departure. See moe_na section. (The auto-builder's first pass mis-flagged this row CONFLICTING by keyword-matching two unrelated risk_rows — Respiratory toxicity and LD50 — against the MoE criterion's generic 'respiratory'/'ld50' keywords; corrected by hand.)",
+        "gap"
+      ],
+      [
+        "Riziko závislosti a kompulzivního užívání",
+        "?",
+        "3",
+        "2",
+        "NEEDS SYNTHESIS — PubMed reports 4 primary results for 'Závislostní potenciál'. [PIPELINE NOTE: PubMed's own esearch count for this parameter is real, but pubmed_search.py's article-fetch step returned 0 retrievable abstracts for it (a fetch/dedup miss, not a query failure) — no full-text abstract is actually in hand to synthesize from. Needs a manual PubMed check, not automated synthesis; flagged here as a genuine pipeline gap rather than silently trusted.]",
+        "needs_synthesis"
+      ],
+      [
+        "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+        "2",
+        "1",
+        "2",
+        "Upgraded from a pure data gap: no ProTox-3 sidecar endpoint data parsed for this substance (active/inactive endpoint lists came back empty), but Deep-PK provides directly-modelled Tier F data — AMES Mutagenesis Safe (p=0.036, High Confidence), Carcinogenesis Safe (p=0.207, Medium Confidence), Micronucleos Safe (Medium Confidence). Single-tier, uncorroborated by a second QSAR tool — same evidentiary weight as cannabihexol's equivalent row.",
+        ""
+      ],
+      [
+        "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+        "3",
+        "1",
+        "2",
+        "Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium Confidence) — broad drug-interaction signal. Liver injury is inconclusive across the two Deep-PK DILI models (DILI-I Safe Medium Confidence vs. DILI-II Toxic Low Confidence — not treated as a positive finding given the conflict). hERG blockade: Safe (High Confidence) — a genuine reassuring finding, unlike cannabihexol's/kratom's own hERG signal. Tier F, single-tool, no case reports or animal organ-toxicity data of any kind. 'Zdravotní škody' also shows a raw PubMed count of 5, but 0 abstracts were actually retrieved for that parameter — not used as a basis for this score.",
+        ""
+      ],
+      [
+        "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "S9 (dedicated psychiatric-comorbidity/dual-diagnosis query) returned 0 results. 'Zdravotní škody' shows a raw count of 5, but the pipeline's fetch step returned 0 retrievable abstracts for that parameter — no on-topic evidence actually in hand. Data gap, not flagged for synthesis (distinct from the dependence/toxicity rows above, where a dedicated query at least confirms real underlying literature exists).",
+        "gap"
+      ],
+      [
+        "Riziko pro mladé / vývojová neurotoxicita",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No tier present — this criterion has no mapped SOP-NMS-RA-001 Datový list parameter and no automated source in the current pipeline. Data gap.",
+        "gap"
+      ],
+      [
+        "Riziko způsobu podání (injekce, kouření...)",
+        "3",
+        "3",
+        "3",
+        "Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary).",
+        ""
+      ],
+      [
+        "Riziko adulterace / nestabilní složení",
+        "3",
+        "3",
+        "3",
+        "Tier B: Adulterated / derivatized market products (source: pubmed_primary).",
+        ""
+      ],
+      [
+        "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No tier present — pipeline's own PubMed search confirms a data gap for the mapped parameter(s) (Sociální škody). Confirmed absence, not an assumption.",
+        "gap"
+      ],
+      [
+        "Kriminogenní a sociální dopady",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No tier present — pipeline's own PubMed search confirms a data gap for the mapped parameter ('Sociální škody'). Czech/EU-specific criminogenic statistics (arrests, ER visits, police contact linked to this substance by name) generally live outside PubMed entirely — EMCDDA country reports / ÚZIS ČR data — and require manual lookup; this pipeline cannot close that gap automatically.",
+        "gap"
+      ],
+      [
+        "Poptávka po látce",
+        "?",
+        "3",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): PubMed's raw count for 'Prevalence / poptávka' is 3, but 0 abstracts were retrieved directly under that parameter (same fetch gap as the dependence row). However the same underlying article was independently fetched under a different parameter and is directly on-topic: [B] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB), Δ9-tetrahydrocannabihexol (Δ9-THCH), and Δ9-tetrahydrocannabiphorol (Δ9-THCP) in unregulated products has raised questions about the impact of alkyl sidechain length not only on potency, but on metabolism.\" Kvalita corrected from 1 to 3 (2026-08-01) — the cited source is Tier B (as the note itself already said), and kvalita=1 contradicted that.",
+        "evidence_extracted"
+      ],
+      [
+        "Nabídka látky",
+        "3",
+        "3",
+        "3",
+        "Tier B: Adulterated / derivatized market products (source: pubmed_primary) — THCB-O-butanoate and related derivatives forensically identified in real unregulated vape/herbal products (PMID 40075559, 40880172). Corroborated by [B] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB) ... in unregulated products.\"",
+        ""
+      ],
+      [
+        "Nejistota evidence (inverzní skóre jistoty dat)",
+        "3",
+        "—",
+        "—",
+        "5 of the other 13 rows are confirmed data gaps, 1 have real literature not yet synthesized, 0 show conflicting sources. Best evidence tier reached elsewhere in this matrix: B. Auto-generated meta-summary — review against the substance's actual profile.",
+        "meta"
+      ],
+      [
+        "Potenciální přínosy / substituční efekt",
+        "?",
+        "1",
+        "2",
+        "No benefit evidence identified — checked 2 candidate abstracts under this criterion's mapped PubMed/S8 parameters; none on-topic. Absence, not disproof.",
+        ""
+      ]
+    ],
+    "auto_generated": null,
+    "auto_note": "Draft auto-generated by panel_matrix_builder.py + t1_evidence_extraction.py, then hand-reviewed row by row against the raw pipeline outputs (pubmed_THCB.json, t0_deeppk_THCB.json, t0_protox_THCB.json, regulatory_THCB.json) before being finalized — one auto-generated false 'conflict' was corrected (MoE keyword collision), two rows were upgraded from a pure PubMed-count-based needs_synthesis to a genotox/toxicity score using real Deep-PK Tier F data, and a real pipeline gap was found and disclosed: for several SOP parameters, esearch's result count came back non-zero but 0 abstracts were actually fetched (a pubmed_search.py fetch/dedup miss, not a query failure) — flagged per-row rather than silently trusted. This is a starting point for the Poradní výbor per SOP-NMS-RA-001 §9.2, not a finding."
+  },
+  "hodnoceni_v4": {
+    "verze": "VODPAL kritéria v4 (schůzka 25. 11. 2026, listy Kritéria v4 a Pravidla v4; číslování kritérií 2 a 3 podle podkladu pro externí experty, 30. 11. 2026)",
+    "verze_datum": "2026-11-25",
+    "auto_generated": true,
+    "model_uzivatele": [
+      {
+        "model": {
+          "id": "nestanoven",
+          "nazev": "model nestanoven",
+          "forma": "čistá látka (kanabinoid)",
+          "cesta": "k doplnění",
+          "davka": "k doplnění",
+          "frekvence": "k doplnění",
+          "delka": "k doplnění",
+          "zdroj": "model nestanoven"
+        },
+        "nedoplnena_pole": [
+          "cesta",
+          "davka",
+          "frekvence",
+          "delka"
+        ],
+        "kriteria": [
+          {
+            "c": "1",
+            "nazev": "Akutní toxicita: selhání základních životních funkcí a závažné otravy",
+            "kratky": "Akutní toxicita a otravy",
+            "model": "nestanoven",
+            "stupen": "2",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "Respiratory toxicity (predicted) — single-tool signal, direction-uncertain",
+                "detail": "Deep-PK: Toxic (p=0.998, High Confidence). Direct control test run on this endpoint (2026-08-01): the same model flags caffeine as Toxic (p=0.858, High Confidence) — a demonstrated false positive, since caffeine has no real-world respiratory-disease association and was historically used as a bronchodilator for neonatal apnea — while a simple non-CNS-active reference (aspirin) scored Safe (p=0.064). This is not grounds for a blanket 'ignore QSAR respiratory signals' rule, though: this register's own ethanol/alcohol case file already documents the opposite failure mode in the same evidence category — ProTox-3 calls ethanol's own acute respiratory/CNS depression NOT toxic (p=0.97 inactive), a false negative, directly contradicted by well-documented clinical literature on fatal alcohol-induced respiratory depression. Neither a QSAR 'Toxic' nor a QSAR 'Safe' call is trustworthy on its own for this endpoint in either direction; severity should rest on independent literature where it exists, not on the QSAR call. THCB currently has no independent case-report, mechanistic, or clinical literature either supporting or contradicting a respiratory-toxicity claim, unlike ethanol's well-documented case. Scored 2 (low), not 3 (medium): a demonstrated-unreliable, direction-uncertain single-tool signal shouldn't sit at the scale's true middle, which implies real if imperfect evidentiary weight — this isn't dismissed as false, just weighted for what it actually is.",
+                "zdroj": "admet",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "respiratory tox",
+                "dalsi_kandidati": [
+                  "6"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Narrow predicted safety margin (Maximum Tolerated Dose)",
+                "detail": "Deep-PK Maximum Tolerated Dose model: Low (predicted −0.95 vs. 0.477 threshold). Single Tier-F QSAR signal, not corroborated by any measured dose-toxicity study or a second tool — scored 2 (low), the same weight given to other single-tool, uncorroborated signals in this profile.",
+                "zdroj": "admet",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "safety margin",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "LD50 (acute, oral)",
+                "detail": "ProTox-3: LD50 482 mg/kg, GHS Class IV — harmful if swallowed. Directly modelled on THCB's own structure (not read-across), unlike cannabihexol's equivalent row.",
+                "zdroj": "protox",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico",
+                  "read_across"
+                ],
+                "typy_evidence": [
+                  "neklinicka",
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "hERG blockade: Safe (Deep-PK, p=0.031, High Confidence) — unlike cannabihexol's ",
+                "detail": "hERG blockade: Safe (Deep-PK, p=0.031, High Confidence) — unlike cannabihexol's and kratom's own hERG signals, THCB's own modelled structure was not flagged here.",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "herg",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Deep-PK's MTD/Rat-toxicity endpoints are QSAR predictions, not measured points of…",
+                "detail": "Deep-PK's MTD/Rat-toxicity endpoints are QSAR predictions, not measured points of departure. See moe_na section.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "zvirata"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "moe",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              },
+              {
+                "signal": "(The auto-builder's first pass mis-flagged this row CONFLICTING by keyword-matching two…",
+                "detail": "(The auto-builder's first pass mis-flagged this row CONFLICTING by keyword-matching two unrelated risk_rows — Respiratory toxicity and LD50 — against the MoE criterion's generic 'respiratory'/'ld50' keywords; corrected by hand.)",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "moe",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              },
+              {
+                "signal": "DILI-II Toxic Low Confidence — not treated as a positive finding given the conflict).…",
+                "detail": "DILI-II Toxic Low Confidence — not treated as a positive finding given the conflict). hERG blockade: Safe (High Confidence) — a genuine reassuring finding, unlike cannabihexol's/kratom's own hERG signal.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "herg",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o odvození z chemické třídy nebo z podobných látek (read-across) a o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (3 položky), proto je označený „?“. Zjištění: Respiratory toxicity (predicted) — single-tool signal, direction-uncertain (závažnost 2) — predikce in silico; Narrow predicted safety margin (Maximum Tolerated Dose) (závažnost 2) — predikce in silico; LD50 (acute, oral) (závažnost 2) — predikce in silico, odvození z podobných látek nebo chemické třídy (read-across); hERG blockade: Safe (Deep-PK, p=0.031, High Confidence) — unlike cannabihexol's  — typ evidence k určení [uklidňující zjištění]; Deep-PK's MTD/Rat-toxicity endpoints are QSAR predictions, not measured points of… — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; (The auto-builder's first pass mis-flagged this row CONFLICTING by keyword-matching two… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; DILI-II Toxic Low Confidence — not treated as a positive finding given the conflict).… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o odvození z chemické třídy nebo z podobných látek (read-across) a o predikce in silico."
+          },
+          {
+            "c": "2",
+            "nazev": "Genotoxicita, karcinogenita a reprodukční toxicita",
+            "kratky": "Genotoxicita a karcinogenita",
+            "model": "nestanoven",
+            "stupen": "2",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "AMES mutagenicity: Safe (Deep-PK, p=0.036, High Confidence).",
+                "detail": "AMES mutagenicity: Safe (Deep-PK, p=0.036, High Confidence).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Carcinogenesis: Safe (Deep-PK, p=0.207, Medium Confidence).",
+                "detail": "Carcinogenesis: Safe (Deep-PK, p=0.207, Medium Confidence).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "carcinogen",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Upgraded from a pure data gap: no ProTox-3 sidecar endpoint data parsed for this…",
+                "detail": "Upgraded from a pure data gap: no ProTox-3 sidecar endpoint data parsed for this substance (active/inactive endpoint lists came back empty), but Deep-PK provides directly-modelled Tier F data — AMES Mutagenesis Safe (p=0.036, High Confidence), Carcinogenesis Safe (p=0.207, Medium Confidence), Micronucleos Safe (Medium Confidence).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              },
+              {
+                "signal": "Single-tier, uncorroborated by a second QSAR tool — same evidentiary weight as…",
+                "detail": "Single-tier, uncorroborated by a second QSAR tool — same evidentiary weight as cannabihexol's equivalent row.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (2 položky), proto je označený „?“. Zjištění: AMES mutagenicity: Safe (Deep-PK, p=0.036, High Confidence). — typ evidence k určení [uklidňující zjištění]; Carcinogenesis: Safe (Deep-PK, p=0.207, Medium Confidence). — typ evidence k určení [uklidňující zjištění]; Upgraded from a pure data gap: no ProTox-3 sidecar endpoint data parsed for this… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Single-tier, uncorroborated by a second QSAR tool — same evidentiary weight as… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]."
+          },
+          {
+            "c": "3",
+            "nazev": "Jiná orgánová toxicita a biologická aktivita",
+            "kratky": "Jiná orgánová toxicita",
+            "model": "nestanoven",
+            "stupen": "3",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Liver injury is inconclusive across the two Deep-PK DILI models (DILI-I Safe Medium…",
+                "detail": "Liver injury is inconclusive across the two Deep-PK DILI models (DILI-I Safe Medium Confidence vs.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "liver injury",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              },
+              {
+                "signal": "Tier F, single-tool, no case reports or animal organ-toxicity data of any kind.…",
+                "detail": "Tier F, single-tool, no case reports or animal organ-toxicity data of any kind. 'Zdravotní škody' also shows a raw PubMed count of 5, but 0 abstracts were actually retrieved for that parameter — not used as a basis for this score.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Chronic toxicity / dependence potential",
+                "cil": "4",
+                "klicove_slovo": "dependence"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (2 položky), proto je označený „?“; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Chronic toxicity / dependence potential“ → kritérium 4. Zjištění: Liver injury is inconclusive across the two Deep-PK DILI models (DILI-I Safe Medium… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]; Tier F, single-tool, no case reports or animal organ-toxicity data of any kind.… (závažnost 3) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+          },
+          {
+            "c": "4",
+            "nazev": "Závislostní potenciál a odvykací syndrom",
+            "kratky": "Závislost a odvykání",
+            "model": "nestanoven",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Chronic toxicity / dependence potential",
+                "detail": "No published chronic-exposure, repeat-dose, or dependence/withdrawal studies identified for THCB specifically. Non-zero PubMed result counts for these parameters reflect the same handful of chain-length/metabolism/forensic-ID papers recurring across multiple parameters, not independent on-topic literature — see the panel matrix notes for the per-criterion breakdown.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [
+                  "3",
+                  "popis"
+                ],
+                "pasmo": "vysoke"
+              },
+              {
+                "signal": "[PIPELINE NOTE: PubMed's own esearch count for this parameter is real, but…",
+                "detail": "[PIPELINE NOTE: PubMed's own esearch count for this parameter is real, but pubmed_search.py's article-fetch step returned 0 retrievable abstracts for it (a fetch/dedup miss, not a query failure) — no full-text abstract is actually in hand to synthesize from. Needs a manual PubMed check, not automated synthesis; flagged here as a genuine pipeline gap rather than silently trusted.]",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko závislosti a kompulzivního užívání",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
+                }
+              },
+              {
+                "signal": "Data gap, not flagged for synthesis (distinct from the dependence/toxicity rows above,…",
+                "detail": "Data gap, not flagged for synthesis (distinct from the dependence/toxicity rows above, where a dedicated query at least confirms real underlying literature exists).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Chronic toxicity / dependence potential — rutinní statistiky a registry [datová mezera]; [PIPELINE NOTE: PubMed's own esearch count for this parameter is real, but… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Data gap, not flagged for synthesis (distinct from the dependence/toxicity rows above,… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
+          },
+          {
+            "c": "5",
+            "nazev": "Akutní psychiatrická toxicita",
+            "kratky": "Akutní psychiatrická toxicita",
+            "model": "nestanoven",
+            "stupen": null,
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Psychiatric comorbidity",
+                "cil": "6",
+                "klicove_slovo": "psychiatric comorbid"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 1 položka evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „Psychiatric comorbidity“ → kritérium 6 — Chronické poruchy duševního zdraví a kognice (podle slova „psychiatric comorbid“). Hranici je potřeba rozhodnout ručně."
+          },
+          {
+            "c": "6",
+            "nazev": "Chronické poruchy duševního zdraví a kognice",
+            "kratky": "Chronické duševní zdraví a kognice",
+            "model": "nestanoven",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Psychiatric comorbidity",
+                "detail": "S9 supplementary query (dual diagnosis / substance-induced psychosis) returned 0 results.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "6",
+                "klicove_slovo": "psychiatric comorbid",
+                "dalsi_kandidati": [
+                  "5"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "S9 (dedicated psychiatric-comorbidity/dual-diagnosis query) returned 0 results.…",
+                "detail": "S9 (dedicated psychiatric-comorbidity/dual-diagnosis query) returned 0 results. 'Zdravotní škody' shows a raw count of 5, but the pipeline's fetch step returned 0 retrievable abstracts for that parameter — no on-topic evidence actually in hand.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "6",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Respiratory toxicity (predicted) — single-tool signal, direction-uncertain",
+                "cil": "1",
+                "klicove_slovo": "respiratory tox"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Psychiatric comorbidity — typ evidence k určení [datová mezera]; S9 (dedicated psychiatric-comorbidity/dual-diagnosis query) returned 0 results.… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]."
+          },
+          {
+            "c": "7",
+            "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+            "kratky": "Sociální škody uživateli",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "8",
+            "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+            "kratky": "Blízcí a děti",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "9",
+            "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+            "kratky": "Násilí a kriminalita pod vlivem",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "10",
+            "nazev": "Nehody: doprava, práce, obsluha zařízení",
+            "kratky": "Nehody",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 1 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          }
+        ]
+      }
+    ],
+    "modifikatory": {
+      "a": {
+        "nazev": "Interakce a kombinované užívání",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "CYP inhibition (broad)",
+            "detail": "Deep-PK: CYP1A2 Inhibitor (p=0.999, High Confidence), CYP2C9 Inhibitor (p=0.994, High Confidence), CYP2C19 Inhibitor (p=0.97, High Confidence), CYP3A4 Inhibitor (p=0.734, Medium Confidence). Drug interaction risk across nearly the full major CYP panel — broader than cannabihexol's equivalent (pkCSM) signal. Kept at 3 (medium), unlike the two rows above: this is a real, multi-endpoint, mostly-high-confidence signal within a single tool, not a demonstrated-unreliable one.",
+            "zdroj": "admet",
+            "stupen_signalu": "3",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "in_silico"
+            ],
+            "typy_evidence": [
+              "neklinicka"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp inhibit",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium…",
+            "detail": "Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium Confidence) — broad drug-interaction signal.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp1a2",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+            }
+          }
+        ],
+        "popis": "Zjištění: CYP inhibition (broad) (závažnost 3) — predikce in silico; Deep-PK: CYP1A2/2C9/2C19 inhibition (High Confidence), CYP3A4 inhibition (Medium… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“].",
+        "chybi_povinna_data": false
+      },
+      "b": {
+        "nazev": "Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Adulterated / derivatized market products",
+            "detail": "THCB-O-butanoate (an esterified, non-naturally-occurring derivative) and related chlorinated/acetylated THC-analog byproducts forensically identified via GC-MS/LC-MS/NMR in unregulated vape-cartridge oils and herbal products sold online (Japan, 2024–2025; PMID 40075559, 40880172). Confirms real adulteration and unauthorized-synthesis risk in the unregulated market, not merely theoretical.",
+            "zdroj": "pubmed_primary",
+            "stupen_signalu": "3",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "Route of administration — e-cigarette / vaping products",
+            "detail": "Δ9-THCB and its O-butanoate ester identified in e-cigarette liquid cartridge products sold online (Japan, 2024–2025). Vaping route carries its own risk class independent of the substance itself (EVALI precedent, as also noted for cannabihexol/THC-H).",
+            "zdroj": "pubmed_primary",
+            "stupen_signalu": "3",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "route of admin",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "Human data",
+            "detail": "No published human pharmacokinetic, pharmacodynamic, or clinical studies. FDA FAERS' 4 'THCB' adverse-event reports are vape-hardware malfunction reports, not pharmacological adverse events.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "vape",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary).",
+            "detail": "Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "route of admin",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          },
+          {
+            "signal": "Tier B: Adulterated / derivatized market products (source: pubmed_primary).",
+            "detail": "Tier B: Adulterated / derivatized market products (source: pubmed_primary).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko adulterace / nestabilní složení",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
+            }
+          },
+          {
+            "signal": "Tier B: Adulterated / derivatized market products (source: pubmed_primary) —…",
+            "detail": "Tier B: Adulterated / derivatized market products (source: pubmed_primary) — THCB-O-butanoate and related derivatives forensically identified in real unregulated vape/herbal products (PMID 40075559, 40880172).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Nabídka látky",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: Adulterated / derivatized market products (závažnost 3) — typ evidence k určení; Route of administration — e-cigarette / vaping products (závažnost 3) — typ evidence k určení; Human data — typ evidence k určení [datová mezera]; Tier B: Route of administration — e-cigarette / vaping products (source: pubmed_primary). — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Tier B: Adulterated / derivatized market products (source: pubmed_primary). — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]; Tier B: Adulterated / derivatized market products (source: pubmed_primary) —… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "chybi_povinna_data": false
+      }
+    },
+    "kontext": {
+      "K1": {
+        "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Prevalence / poptávka 3 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K2": {
+        "nazev": "Nabídka a trh: dostupnost, legální režim, výroba, organizovaný zločin a kriminalita spojená s trhem",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Not under UN international scheduling convention; not reviewed by WHO-ECDD.",
+            "detail": "Not under UN international scheduling convention; not reviewed by WHO-ECDD.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "scheduling",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "However the same underlying article was independently fetched under a different parameter…",
+            "detail": "However the same underlying article was independently fetched under a different parameter and is directly on-topic: [B] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB), Δ9-tetrahydrocannabihexol (Δ9-THCH), and Δ9-tetrahydrocannabiphorol (Δ9-THCP) in unregulated products has raised questions about the impact of alkyl sidechain length not only on potency, but on metabolism.\" Kvalita corrected from 1 to 3 (2026-08-01) — the cited source is Tier B (as the note itself already said), and kvalita=1 contradicted that.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "availability",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Poptávka po látce",
+              "stary_stupen": "?",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          },
+          {
+            "signal": "Corroborated by [B] PMID 42286420: \"Increasing availability of…",
+            "detail": "Corroborated by [B] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB) ... in unregulated products.\"",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "availability",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Nabídka látky",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: Not under UN international scheduling convention; not reviewed by WHO-ECDD. — typ evidence k určení [uklidňující zjištění]; However the same underlying article was independently fetched under a different parameter… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]; Corroborated by [B] PMID 42286420: \"Increasing availability of… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "chybi_povinna_data": false
+      },
+      "K3": {
+        "nazev": "Substituční a tržní potenciál",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 2 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K4": {
+        "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "[F] PMID 33328530: „Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in…“",
+            "detail": "Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in mice.",
+            "zdroj": "pubmed:33328530",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "zvirata"
+            ],
+            "typy_evidence": [
+              "neklinicka"
+            ],
+            "cil": "K4",
+            "klicove_slovo": "analgesic",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "33328530",
+              "tier": "F",
+              "rok": "2020",
+              "journal": "Scientific reports",
+              "cisla": [],
+              "hledano_pod": "K4"
+            }
+          }
+        ],
+        "popis": "Zjištění: [F] PMID 33328530: „Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in…“ — studie na zvířatech [věta vytažená z abstraktu, závažnost neurčena].",
+        "chybi_povinna_data": false
+      },
+      "K5": {
+        "nazev": "Mezinárodní rámec: zahraniční právní status a hodnocení WHO a EUDA",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Czech/EU-specific criminogenic statistics (arrests, ER visits, police contact linked to…",
+            "detail": "Czech/EU-specific criminogenic statistics (arrests, ER visits, police contact linked to this substance by name) generally live outside PubMed entirely — EMCDDA country reports / ÚZIS ČR data — and require manual lookup; this pipeline cannot close that gap automatically.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "emcdda",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Kriminogenní a sociální dopady",
+              "stary_stupen": "n.a.",
+              "prenesen": false,
+              "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
+            }
+          }
+        ],
+        "popis": "Zjištění: Czech/EU-specific criminogenic statistics (arrests, ER visits, police contact linked to… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“].",
+        "chybi_povinna_data": false
+      }
+    },
+    "popis_latky": {
+      "nazev": "Popis látky (volitelný)",
+      "druh": "popis látky",
+      "polozky": [
+        {
+          "signal": "CB1/CB2 receptor affinity (measured) — fold-difference vs. Δ9-THC reference",
+          "detail": "Ki = 15 nM (CB1), 51 nM (CB2) — directly measured via radioligand binding, not SAR-predicted or read-across (Citti et al. 2019, PMID 31891265). Citti et al. describe this as 'comparable to' Δ9-THC's own affinity; against the register's working Δ9-THC CB1 reference (Ki ≈ 40 nM, Compton et al. 1993), this computes to ~2.7× higher affinity — for comparison, THC-P's CB1 Ki (~1.2 nM) is ~33× the same reference. Scored by a 5-band fold-difference-from-class-reference scale (see class_reference below): ~0.5–2× -> 1 (negligible), ~2–5× -> 2 (low), ~5–15× -> 3 (medium), ~15–50× -> 4 (high), ~50×+ -> 5 (very high). THCB's ~2.7× lands in the 2 (low) band; THC-P's ~33× lands in the 4 (high) band. (Refined from an earlier 3-bucket version of this rule that only ever produced 2/3/4 regardless of how close to the reference a substance's affinity actually was — the same scale-collapse problem found register-wide on 2026-08-01.) Confirmed partial CB1 agonism in vivo via mouse tetrad test.",
+          "zdroj": "pubmed_primary",
+          "stupen_signalu": "2",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "zvirata",
+            "read_across"
+          ],
+          "typy_evidence": [
+            "neklinicka",
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "receptor affinity",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "Very high lipophilicity",
+          "detail": "LogP 5.24 (SwissADME consensus), 5.35 (ProTox-3), 6.53 (Deep-PK) — convergent across three independent tools. Adipose accumulation and prolonged/unpredictable duration of action expected. Scored 4 (high) for consistency with cannabihexol's (LogP ~5.9) and THC-P's (LogP 6.1–9.0) equivalent rows, both also 4 — THCB's own value sits squarely in the same range on stronger (3-tool-convergent) evidence than cannabihexol's single-estimate equivalent.",
+          "zdroj": "admet",
+          "stupen_signalu": "4",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "in_silico"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "accumulation",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "User experience",
+          "detail": "PsychonautWiki entry is a stub; no Erowid reports found; no Bluelight threads found. P1 required before any quantitative risk estimate — the same total absence THC-P and cannabihexol had at this stage.",
+          "zdroj": "",
+          "stupen_signalu": null,
+          "povaha": "mezera",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "ki ",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "No toxicological point of departure exists — the only dose-response data (Citti et al.…",
+          "detail": "No toxicological point of departure exists — the only dose-response data (Citti et al. 2019 mouse tetrad, IP 2.5–10 mg/kg) measured psychoactive potency, not toxicity, same situation as THC-P's equivalent row.",
+          "zdroj": "panel_matrix (ručně ověřeno)",
+          "stupen_signalu": null,
+          "povaha": "sop14",
+          "podtypy_evidence": [
+            "zvirata"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "psychoactiv",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "prevod": {
+            "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+            "stary_stupen": "n.a.",
+            "prenesen": false,
+            "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+          }
+        },
+        {
+          "signal": "No benefit evidence identified — checked 2 candidate abstracts under this criterion's…",
+          "detail": "No benefit evidence identified — checked 2 candidate abstracts under this criterion's mapped PubMed/S8 parameters; none on-topic. Absence, not disproof.",
+          "zdroj": "panel_matrix (ručně ověřeno)",
+          "stupen_signalu": null,
+          "povaha": "sop14",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "benefit",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "prevod": {
+            "stary_radek": "Potenciální přínosy / substituční efekt",
+            "stary_stupen": "?",
+            "prenesen": false,
+            "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
+          }
+        }
+      ],
+      "popis": "Zjištění: CB1/CB2 receptor affinity (measured) — fold-difference vs. Δ9-THC reference (závažnost 2) — studie na zvířatech, odvození z podobných látek nebo chemické třídy (read-across); Very high lipophilicity (závažnost 4) — predikce in silico; User experience — typ evidence k určení [datová mezera]; No toxicological point of departure exists — the only dose-response data (Citti et al.… — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; No benefit evidence identified — checked 2 candidate abstracts under this criterion's… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
+      "chybi_povinna_data": false
+    },
+    "odvozene_produkty": {
+      "pocet": 0,
+      "pozn": "",
+      "zjisteni": []
+    },
+    "nezarazeno": [
+      {
+        "signal": "PAINS structural alerts: 0 (SwissADME). 1 Brenk alert (isolated_alkene) — minor.",
+        "detail": "PAINS structural alerts: 0 (SwissADME). 1 Brenk alert (isolated_alkene) — minor.",
+        "zdroj": "pubmed_review",
+        "stupen_signalu": null,
+        "povaha": "uklidnujici",
+        "podtypy_evidence": [
+          "neurceno"
+        ],
+        "typy_evidence": [
+          "neurceno"
+        ],
+        "cil": null,
+        "klicove_slovo": "",
+        "dalsi_kandidati": [],
+        "pasmo": null
+      }
+    ],
+    "vynechane_vety_o_stavu_pipeline": 5,
+    "stav_potvrzeni": {
+      "S1": "k potvrzení VM a JM",
+      "S2": "k potvrzení VM a JM",
+      "S5": "k potvrzení VM a JM",
+      "4": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "5": "k potvrzení VM (panické a disociativní stavy, akutní suicidalita)",
+      "6": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "10": "otázka pro externí experty: oddělovat 9 a 10 podle úmyslu, nebo sloučit"
+    },
+    "auto_note": "Strojový návrh podle kritérií VODPAL v4 (schůzka 25. 11. 2026), sestavený z dat, která pipeline už má (risk_rows, uklidňující zjištění, datové mezery, výsledky rešerše PubMed). Stupně jsou NÁVRH ke kontrole, ne hodnocení. Modifikátory a, b a kontext K1–K5 se podle v4 neskórují; přínosy nemají stupeň. U kritérií, kde v4 čeká expertní odhad, stupeň nedoplňujeme. Pravidla S1, S2 a S5 a kritérium 5 jsou v pracovní tabulce zatím označené k potvrzení."
+  },
+  "extrahovana_evidence": [
+    {
+      "signal": "[F] PMID 33328530: „Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in…“",
+      "detail": "Lastly, CBDH was assessed for biological tests in vivo showing interesting analgesic activity at low doses in mice.",
+      "zdroj": "pubmed:33328530",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "zvirata"
+      ],
+      "typy_evidence": [
+        "neklinicka"
+      ],
+      "cil": "K4",
+      "klicove_slovo": "analgesic",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "33328530",
+        "tier": "F",
+        "rok": "2020",
+        "journal": "Scientific reports",
+        "cisla": [],
+        "hledano_pod": "K4"
+      }
+    }
+  ],
+  "extrakce_bez_vysledku": [
+    {
+      "druh": "kriterium",
+      "klic": "5",
+      "nazev": "Akutní psychiatrická toxicita",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "7",
+      "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "8",
+      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "9",
+      "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "10",
+      "nazev": "Nehody: doprava, práce, obsluha zařízení",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K1",
+      "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K3",
+      "nazev": "Substituční a tržní potenciál",
+      "duvod": "prohledáno 2 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    }
+  ]
+}

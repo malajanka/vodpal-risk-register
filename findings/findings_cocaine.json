@@ -1,0 +1,2547 @@
+{
+  "substance_name": "Cocaine",
+  "iupac": "methyl (1R,2R,3S,5S)-3-benzoyloxy-8-methyl-8-azabicyclo[3.2.1]octane-2-carboxylate",
+  "synonyms": "cocaine, Benzoylmethylecgonine, Neurocaine, L-Cocaine, Kokain, Cocain, (-)-Cocaine, Cocaina",
+  "cas": "50-36-2",
+  "formula": "C17H21NO4",
+  "mw": "303.35 g/mol",
+  "chem_class": "Small molecule — see ChEMBL",
+  "pharmacology_label": "Mechanism of action",
+  "pharmacology_value": "See Section 3 (PubMed) and Section 4 (P0 forum mining)",
+  "description": "Cocaine can cause developmental toxicity and female reproductive toxicity according to an independent committee of scientific and health experts. — see Section 1 for full details.",
+  "reg_rows": [
+    [
+      "EUDA",
+      "EUDA website requires browser access (HTTP 403 for bots). Manual search required for 'cocaine'.",
+      "amber",
+      "EUDA (euda.europa.eu) blocks automated requests. Use the search link below to check this source manually in a browser."
+    ],
+    [
+      "EUDA",
+      "EUDA website requires browser access (HTTP 403 for bots). Manual search required for 'cocaine'.",
+      "amber",
+      "EUDA (euda.europa.eu) blocks automated requests. Use the search link below to check this source manually in a browser."
+    ],
+    [
+      "EUDA EWS",
+      "EUDA website requires browser access (HTTP 403 for bots). Manual search required for 'cocaine'.",
+      "amber",
+      "EUDA (euda.europa.eu) blocks automated requests. Use the search link below to check this source manually in a browser."
+    ],
+    [
+      "WHO-ECDD",
+      "1 WHO publication(s) found for 'cocaine'.",
+      "found",
+      "World Health Organization. Management of Substance Dependence Team (2000). Systematic review of pharmacological treatment of cocaine dependence. WHO/MSD/MSB/00.1… MeSH: Cocaine, Cocaine-Related Disorders, Substance-Related Disorders. https://iris.who.int/handle/10665/66574"
+    ],
+    [
+      "WHO-IARC",
+      "'cocaine' not found in IARC classified agents list (Volumes 1–141).",
+      "ok",
+      "No IARC carcinogenicity classification for this specific compound. "
+    ],
+    [
+      "DEA / eCFR",
+      "'cocaine' not found in 21 CFR Part 1308 (DEA schedules).",
+      "ok",
+      "Not individually scheduled. May be controlled via the Federal Analogue Act (21 USC §813) if substantially similar to a Schedule I substance. Manual verification with DEA Diversion Control Division recommended."
+    ],
+    [
+      "FDA / OpenFDA",
+      "FDA drug labels mentioning 'cocaine': 5 found.",
+      "found",
+      "Found in FDA label database: buPropion Hydrochloride XL, Unknown. These may be reference mentions rather than approved indications — manual review needed."
+    ],
+    [
+      "FDA FAERS",
+      "21283 adverse event report(s) in FDA FAERS for 'cocaine' (search term: 'cocaine'); 20676 classified as serious (97%).",
+      "found",
+      "Database: US FDA Adverse Event Reporting System (FAERS). Query date: 2026-11-02.\nSearch term: 'cocaine'  |  Total reports: 21283  |  Serious: 20676 (97%).\nLimitation: FAERS captures spontaneous reports only — causality unestablished; estimated reporting rate for herbal/NPS products is <5% of actual events.\nTop reported adverse reactions (MedDRA terms): DRUG ABUSE (7368); TOXICITY TO VARIOUS AGENTS (4102); DEATH (1672); COMPLETED SUICIDE (1658); DRUG DEPENDENCE (1508); OVERDOSE (1474); SUBSTANCE USE DISORDER (1345); CARDIAC ARREST (1275).\nNote: European intoxication databases (EUDA Euro-DEN Plus) block automated access. For EU epidemiological data, manual review of EUDA annual reports is required."
+    ],
+    [
+      "EMA",
+      "'cocaine' not found in EMA EPAR or herbal medicines database.",
+      "ok",
+      "No EMA-authorised product or herbal assessment found for this substance. EMA EPAR covers EU-centrally authorised medicines only; national authorisations are not included."
+    ],
+    [
+      "EFSA",
+      "'cocaine' not found in EFSA open portal (no questions/opinions).",
+      "ok",
+      "Checked open.efsa.europa.eu via substance lookup and suggestions. No EFSA questions or opinions are associated with any search term. For substances absent from EFSA's controlled vocabulary (novel NPS, cannabinoids) this is the expected result. Manual cross-check via EFSA journal may still be warranted."
+    ],
+    [
+      "UK MDA / MDR",
+      "'cocaine' listed in UK MDA 1971 Schedule 2 — Class A. Also in MDR 2001: MDR 2001 Sch.2.",
+      "found",
+      "MDA 1971 Schedule 2: 'cocaine' directly listed — Class A drug.\n  …ine.\nBezitramide.\nBrorphine.\nBufotenine.\nButonitazene.\n...\n...\nCarfentanil.\nClonitazene.\nCoca leaf.\nCocaine.\nDesomorphine.\nDextromoramide.\nDiamorphine.\nDiampromide.\nDiethylthiambutene.\nDifenoxin (1-(3-cyano-…\nMDR 2001 Sch.2: directly listed. …ide\n \nCannabis-based product for medicinal use in humans\n \nCarfentanil\n...\nCocaine\nDesomorphine\nDextromoramide\nDiamorphine\nDiampromide\nDiethylthiambu"
+    ],
+    [
+      "Germany BtMG/NpSG",
+      "'cocaine' not found in BtMG Anlagen I–III or NpSG Anlage 1.",
+      "ok",
+      "Not detected in any BtMG list or NpSG Anlage 1. Germany may still regulate via BtMG §2 analogue provision for structurally similar controlled substances. Manual legal review recommended.\n\nBtMG Anlage I: not found\nBtMG Anlage II: not found\nBtMG Anlage III: not found\nNpSG Anlage 1: not found"
+    ],
+    [
+      "NV 463/2013",
+      "'cocaine' not found in any annex of NV 463/2013 Sb.",
+      "ok",
+      "Not detected in Přílohy 1–4 of NV 463/2013 Sb. This does not exclude control via subsequent amending regulations or Zákon č. 167/1998 Sb. (o návykových látkách). Manual verification recommended."
+    ],
+    [
+      "NV 11/2025",
+      "'cocaine' not found in NV 11/2025.",
+      "ok",
+      "None of the search terms matched in the current consolidated text."
+    ],
+    [
+      "NV 456/2025",
+      "'cocaine' not found in NV 456/2025.",
+      "ok",
+      "None of the search terms matched in the current consolidated text."
+    ],
+    [
+      "INCB Green List",
+      "'cocaine' not found in INCB Green List.",
+      "ok",
+      "None of the search terms matched in the current INCB INCB Green List PDF. Convention: Convention on Psychotropic Substances (1971). Novel psychoactive substances are typically not listed until after a WHO-ECDD critical review and a UN Commission vote."
+    ],
+    [
+      "INCB Yellow List",
+      "'cocaine' found in INCB Yellow List (Single Convention on Narcotic Substances (1961)).",
+      "found",
+      "Substance name matched in the INCB INCB Yellow List PDF. International control under the Single Convention on Narcotic Substances (1961). Verify the specific schedule / group in the context excerpts below."
+    ]
+  ],
+  "risk_rows": [
+    [
+      "4",
+      "Cardiovascular and cerebrovascular toxicity",
+      "Meta-analysis of 36 studies: cocaine use increased the odds of ischaemic stroke, intracerebral or subarachnoid haemorrhage (OR 5.05), with worse mortality (OR 1.77) (PMID 37629248). Systematic review: vasospasm, coronary thrombosis, MI, arrhythmia, sudden death; accelerated coronary atherosclerosis in young chronic users (PMID 28306693). Cohort of 1.3 million women: cocaine use disorder HR 1.55 for cardiovascular hospitalisation over up to 31 years, cardiac arrest HR 2.93 (PMID 35472377). QSAR blind spot: ProTox-3 predicted cardiotoxicity INACTIVE (p = 0.75) - contradicted by the human evidence, same acute-structural-model limitation documented for ethanol.",
+      "clinical (QSAR blind spot)"
+    ],
+    [
+      "4",
+      "Unpredictable fatal toxicity - no safe dose threshold",
+      "Cocaine deaths are largely not dose-related outside body-packer cases and blood concentrations cannot predict toxicity; most deaths follow prolonged use (PMID 16144174). Forensic series: 10 of 13 cocaine-only intoxication deaths had blood cocaine at or below 700 ng/mL, overlapping concentrations in non-cocaine deaths (PMID 10376333). This is why no meaningful margin of exposure can be computed (see Příloha C row 1).",
+      "clinical/forensic"
+    ],
+    [
+      "4",
+      "Co-use with alcohol (cocaethylene)",
+      "Cocaethylene, formed only when cocaine and alcohol are co-used, carries an 18- to 25-fold higher risk of sudden death than cocaine alone and is associated with myocardial injury and cardiac arrest (systematic review, PMID 38592322). Co-use is highly prevalent, so this is a real-world pattern, not an edge case.",
+      "clinical"
+    ],
+    [
+      "4",
+      "Dependence - fast transition",
+      "NESARC (US nationally representative): cumulative probability of transition from first use to dependence 20.9% for cocaine vs 22.7% alcohol, 8.9% cannabis, 67.5% nicotine; half of cocaine dependence cases appear within ~4 years of first use (PMID 21145178). Independent NCS data: 5-6% of users dependent within the first year (PMID 11927172). Remission is also common: lifetime remission probability 99.2%, half remit within ~5 years (PMID 21077975).",
+      "pubmed_review"
+    ],
+    [
+      "4",
+      "Route-dependent harm (smoked crack, injection)",
+      "Systematic review/meta-analyses (302 studies, GRADE): conclusive evidence linking crack-cocaine use with HIV and hepatitis C; moderate evidence for neonatal harm and violence; underlying studies mostly of limited quality (PMID 28982092). Cohort of 1,686 HIV-positive women: persistent crack users over 3x more likely to die of AIDS-related causes (PMID 18580615). Snorted powder carries a different, mostly local (nasal) and cardiovascular profile - risk depends strongly on preparation and route.",
+      "pubmed_review"
+    ],
+    [
+      "3",
+      "Adulteration (levamisole)",
+      "Levamisole is increasingly used as an adulterant worldwide; documented neutropenia/agranulocytosis, necrotising vasculitis and leukoencephalopathy in users of levamisole-adulterated cocaine (review and risk assessment, PMID 28314885). Street cocaine increasingly sold in impure forms (PMID 28619473).",
+      "pubmed_review"
+    ],
+    [
+      "3",
+      "Prenatal exposure",
+      "Meta-analysis (33 studies): after controlling for polydrug exposure only placental abruption and premature rupture of membranes remained statistically associated with cocaine itself (PMID 11489591). Systematic review (9 cohorts): small but significant less favourable adolescent behaviour and cognition after prenatal exposure (PMID 23713107).",
+      "pubmed_review"
+    ],
+    [
+      "2",
+      "ProTox-3 in silico signals (secondary only)",
+      "Predicted rat oral LD50 96 mg/kg (GHS class III), respiratory toxicity active (p = 0.92), neurotoxicity active (p = 0.67). Kept for completeness only: human clinical and epidemiological data exist for every endpoint here and take precedence; the scoring matrix does not rely on these predictions.",
+      "protox"
+    ]
+  ],
+  "reassuring": [
+    "Teratogenicity: after accounting for polydrug confounding, the meta-analysis found no cocaine-attributable increase in major malformations (PMID 11489591); a 2024 meta-analysis found no significant association with cleft lip/palate (PMID 38317147).",
+    "Dependence is frequently time-limited: lifetime remission probability 99.2%, half of cases remit within ~5 years of onset - faster than alcohol (~14 years) or nicotine (~26 years) (PMID 21077975).",
+    "Violence: a 2023 systematic review found only weak evidence that cocaine acutely induces violent behaviour, alone or with alcohol; contextual factors explain more of the association (PMID 37832170)."
+  ],
+  "gap_rows": [
+    [
+      "Czech national data",
+      "Czech prevalence, treatment-demand and drug-induced-death figures for cocaine (NMS, Zpráva o nelegálních drogách v ČR) were not retrieved in this pass - needed for rows Poptávka and Nabídka."
+    ],
+    [
+      "EUDA figures - secondary citation",
+      "EDR 2025 figures (record 419 t seized in 2023; ~4.6 million past-year adult users) come from press reporting of the EDR because euda.europa.eu blocks automated access. Verify against the report."
+    ],
+    [
+      "Driving / accidents",
+      "No cocaine-specific meta-analysis of crash or culpability risk was retrieved in this pass."
+    ],
+    [
+      "Genotoxicity / carcinogenicity in humans",
+      "No human mutagenicity or carcinogenicity evidence was retrieved and no IARC evaluation of cocaine was found in this pass; teratogenicity is covered by meta-analyses."
+    ],
+    [
+      "P0 community data",
+      "Erowid and Bluelight returned 0 hits for cocaine - almost certainly a search failure for such a widely discussed substance, not an absence of reports."
+    ]
+  ],
+  "rec_text": "Cocaine - Tier 0 screening complete and scored from real human evidence. Dominant harms: cardiovascular/cerebrovascular toxicity, unpredictable (non-dose-related) fatal toxicity, cocaethylene with alcohol, fast transition to dependence (comparable to alcohol), and route-dependent infectious harms from smoked/injected use; adulteration (levamisole) adds market-specific risk. Before the Poradni vybor: add Czech prevalence and market data (NMS) and verify EUDA EDR 2025 figures.",
+  "admet_rows": [
+    [
+      "GI absorption",
+      "High",
+      "SwissADME"
+    ],
+    [
+      "BBB permeant",
+      "Yes",
+      "SwissADME"
+    ],
+    [
+      "LD50 (oral, rat)",
+      "96 mg/kg — GHS Class 3",
+      "ProTox-3"
+    ]
+  ],
+  "admet_note": "All values in this section are in silico (T0) predictions. For cocaine, extensive human data exist and take precedence; see Key Risk Signals and Příloha C. Notably ProTox-3 calls cardiotoxicity inactive, contradicted by human evidence.",
+  "pubmed_interp": "0/12 PubMed parameters returned data gaps.",
+  "secondary_t0": [
+    {
+      "name": "deeppk cocaine",
+      "t0": {
+        "smiles": "CN1[C@H]2CC[C@@H]1[C@H]([C@H](C2)OC(=O)C3=CC=CC=C3)C(=O)OC",
+        "endpoints": {
+          "Absorption": {
+            "Caco-2 (logPaap)": {
+              "prediction": -4.94,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Human Oral Bioavailability 20%": {
+              "prediction": "Bioavailable",
+              "probability": 0.656,
+              "interpretation": "Bioavailable  (Low Confidence)"
+            },
+            "Human Intestinal Absorption": {
+              "prediction": "Absorbed",
+              "probability": 0.922,
+              "interpretation": "Absorbed  (High Confidence)"
+            },
+            "Madin-Darby Canine Kidney": {
+              "prediction": -4.65,
+              "probability": null,
+              "interpretation": "Proper Value:  > 2 x 10-6cm/s"
+            },
+            "Human Oral Bioavailability 50%": {
+              "prediction": "Non-Bioavailable",
+              "probability": 0.494,
+              "interpretation": "Non-Bioavailable  (Low Confidence)"
+            },
+            "P-Glycoprotein Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.002,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "P-Glycoprotein Substrate": {
+              "prediction": "Non-Substrate",
+              "probability": 0.241,
+              "interpretation": "Non-Substrate  (Medium Confidence)"
+            },
+            "Skin Permeability": {
+              "prediction": -2.68,
+              "probability": null,
+              "interpretation": "Low Skin Permeability: log KP > -2.5"
+            }
+          },
+          "Distribution": {
+            "Blood-Brain Barrier (Central Nervous System)": {
+              "prediction": -2.68,
+              "probability": null,
+              "interpretation": "- "
+            },
+            "Blood-Brain Barrier": {
+              "prediction": "Penetrable",
+              "probability": 1.0,
+              "interpretation": "Penetrable  (High Confidence)"
+            },
+            "Fraction Unbound (Human)": {
+              "prediction": 0.31,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Plasma Protein Binding": {
+              "prediction": 43.22,
+              "probability": null,
+              "interpretation": "Proper Value: therapeutic index < 90 perc; Poor Value value > 90 perc"
+            },
+            "Steady State Volume of Distribution": {
+              "prediction": 1.92,
+              "probability": null,
+              "interpretation": "Low Value: < 0.71 L/kg (log VDss < -0.15); High Value > 2.81 L/kg (log VDss > 0.45)."
+            }
+          },
+          "Metabolism": {
+            "Breast Cancer Resistance Protein": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.09,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 1A2 Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.084,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 1A2_substrate": {
+              "prediction": "Non-Substrate",
+              "probability": 0.463,
+              "interpretation": "Non-Substrate  (Low Confidence)"
+            },
+            "CYP 2C19 Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.019,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 2C19_substrate": {
+              "prediction": "Non-Substrate",
+              "probability": 0.363,
+              "interpretation": "Non-Substrate  (Low Confidence)"
+            },
+            "CYP 2C9 Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.003,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 2C9 Substrate": {
+              "prediction": "Non-Substrate",
+              "probability": 0.001,
+              "interpretation": "Non-Substrate  (High Confidence)"
+            },
+            "CYP 2D6 Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.032,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 2D6 Substrate": {
+              "prediction": "Non-Substrate",
+              "probability": 0.435,
+              "interpretation": "Non-Substrate  (Low Confidence)"
+            },
+            "CYP 3A4 Inhibitor": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.054,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "CYP 3A4 Substrate": {
+              "prediction": "Substrate",
+              "probability": 0.91,
+              "interpretation": "Substrate  (High Confidence)"
+            },
+            "OATP1B1": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.105,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            },
+            "OATP1B3": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.095,
+              "interpretation": "Non-Inhibitor  (High Confidence)"
+            }
+          },
+          "Excretion": {
+            "Clearance": {
+              "prediction": 6.31,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Organic Cation Transporter 2": {
+              "prediction": "Non-Inhibitor",
+              "probability": 0.479,
+              "interpretation": "Non-Inhibitor  (Low Confidence)"
+            },
+            "Half-Life of Drug": {
+              "prediction": "Half-Life < 3hs",
+              "probability": 0.357,
+              "interpretation": "Half-Life < 3hs  (Low Confidence)"
+            }
+          },
+          "Toxicity": {
+            "AMES Mutagenesis": {
+              "prediction": "Safe",
+              "probability": 0.415,
+              "interpretation": "Safe  (Low Confidence)"
+            },
+            "Avian": {
+              "prediction": "Safe",
+              "probability": 0.117,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "Bee": {
+              "prediction": "Toxic",
+              "probability": 0.786,
+              "interpretation": "Toxic  (Medium Confidence)"
+            },
+            "Bioconcentration Factor": {
+              "prediction": 0.28,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Biodegradation": {
+              "prediction": "Safe",
+              "probability": 0.441,
+              "interpretation": "Safe  (Low Confidence)"
+            },
+            "Carcinogenesis": {
+              "prediction": "Safe",
+              "probability": 0.216,
+              "interpretation": "Safe  (Medium Confidence)"
+            },
+            "Crustacean": {
+              "prediction": "Toxic",
+              "probability": 0.616,
+              "interpretation": "Toxic  (Low Confidence)"
+            },
+            "Liver Injury I (DILI)": {
+              "prediction": "Safe",
+              "probability": 0.308,
+              "interpretation": "Safe  (Medium Confidence)"
+            },
+            "Eye Corrosion": {
+              "prediction": "Safe",
+              "probability": 0.0,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "Eye irritation": {
+              "prediction": "Safe",
+              "probability": 0.008,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "Maximum Tolerated Dose": {
+              "prediction": -0.27,
+              "probability": null,
+              "interpretation": "MTRD <= 0.477: Low<br/>&nbsp;&nbsp;<br/>&nbsp;&nbsp;MTRD > 0.477: High"
+            },
+            "Liver Injury II": {
+              "prediction": "Toxic",
+              "probability": 0.587,
+              "interpretation": "Toxic  (Low Confidence)"
+            },
+            "hERG Blockers": {
+              "prediction": "Toxic",
+              "probability": 0.975,
+              "interpretation": "Toxic  (High Confidence)"
+            },
+            "Daphnia Maga": {
+              "prediction": 7.48,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Micronucleos": {
+              "prediction": "Toxic",
+              "probability": 0.859,
+              "interpretation": "Toxic  (High Confidence)"
+            },
+            "NR-AhR": {
+              "prediction": "Safe",
+              "probability": 0.015,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-AR": {
+              "prediction": "Safe",
+              "probability": 0.077,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-AR-LBD": {
+              "prediction": "Safe",
+              "probability": 0.015,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-Aromatase": {
+              "prediction": "Safe",
+              "probability": 0.0,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-ER": {
+              "prediction": "Safe",
+              "probability": 0.178,
+              "interpretation": "Safe  (Medium Confidence)"
+            },
+            "NR-ER-LBD": {
+              "prediction": "Safe",
+              "probability": 0.017,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-GR": {
+              "prediction": "Safe",
+              "probability": 0.066,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-PPAR-gamma": {
+              "prediction": "Safe",
+              "probability": 0.004,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "NR-TR": {
+              "prediction": "Safe",
+              "probability": 0.006,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "T. Pyriformis": {
+              "prediction": 0.51,
+              "probability": null,
+              "interpretation": "PIGC50% > -0.5 log ug/L: toxic"
+            },
+            "Rat (Acute)": {
+              "prediction": 2.45,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Rat (Chronic Oral)": {
+              "prediction": 1.73,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Fathead Minnow": {
+              "prediction": 4.07,
+              "probability": null,
+              "interpretation": "LC50% < 0.5mM <br/>&nbsp;&nbsp;<br/>&nbsp;&nbsp; (log LC50% < -0.3) = <br/>&nbsp;&nbsp;<br/>&nbsp;&nbsp; High Acute Toxicity"
+            },
+            "Respiratory Disease": {
+              "prediction": "Toxic",
+              "probability": 0.967,
+              "interpretation": "Toxic  (High Confidence)"
+            },
+            "Skin Sensitisation": {
+              "prediction": "Safe",
+              "probability": 0.303,
+              "interpretation": "Safe  (Medium Confidence)"
+            },
+            "SR-ARE": {
+              "prediction": "Safe",
+              "probability": 0.005,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "SR-ATAD5": {
+              "prediction": "Safe",
+              "probability": 0.01,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "SR-HSE": {
+              "prediction": "Safe",
+              "probability": 0.017,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "SR-MMP": {
+              "prediction": "Safe",
+              "probability": 0.0,
+              "interpretation": "Safe  (High Confidence)"
+            },
+            "SR-p53": {
+              "prediction": "Safe",
+              "probability": 0.0,
+              "interpretation": "Safe  (High Confidence)"
+            }
+          },
+          "General Properties": {
+            "Boiling Point": {
+              "prediction": 340.05,
+              "probability": null,
+              "interpretation": "BP<25: gas"
+            },
+            "Hydration Free Energy": {
+              "prediction": -7.94,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "Log(D) at pH=7.4": {
+              "prediction": 1.03,
+              "probability": null,
+              "interpretation": "Proper Value: 1 to 3 log mol/L"
+            },
+            "Log(P)": {
+              "prediction": 2.47,
+              "probability": null,
+              "interpretation": "Proper Value: 0 to 3 log mol/L"
+            },
+            "Log S": {
+              "prediction": -2.1,
+              "probability": null,
+              "interpretation": "Proper Value: -4 to 0.5 log mol/L"
+            },
+            "Log(Vapor Pressure)": {
+              "prediction": -6.24,
+              "probability": null,
+              "interpretation": "Vapor (Gas) Phase: log vp < 4; Vapor and Particulate Phase: 5 =< log vp < 8; Solid Phase: log vp > 8 "
+            },
+            "Melting Point": {
+              "prediction": 136.86,
+              "probability": null,
+              "interpretation": "MP<25: liquid; MP>25:solid"
+            },
+            "pKa Acid": {
+              "prediction": 9.58,
+              "probability": null,
+              "interpretation": "None"
+            },
+            "pKa Basic": {
+              "prediction": 8.17,
+              "probability": null,
+              "interpretation": "None"
+            }
+          }
+        },
+        "headline": {
+          "Rat (Chronic Oral)": {
+            "prediction": 1.73,
+            "probability": null,
+            "interpretation": "None"
+          },
+          "Rat (Acute)": {
+            "prediction": 2.45,
+            "probability": null,
+            "interpretation": "None"
+          },
+          "Maximum Tolerated Dose": {
+            "prediction": -0.27,
+            "probability": null,
+            "interpretation": "MTRD <= 0.477: Low<br/>&nbsp;&nbsp;<br/>&nbsp;&nbsp;MTRD > 0.477: High"
+          },
+          "AMES Mutagenesis": {
+            "prediction": "Safe",
+            "probability": 0.415,
+            "interpretation": "Safe  (Low Confidence)"
+          },
+          "hERG Blockers": {
+            "prediction": "Toxic",
+            "probability": 0.975,
+            "interpretation": "Toxic  (High Confidence)"
+          },
+          "Liver Injury I (DILI)": {
+            "prediction": "Safe",
+            "probability": 0.308,
+            "interpretation": "Safe  (Medium Confidence)"
+          },
+          "Liver Injury II": {
+            "prediction": "Toxic",
+            "probability": 0.587,
+            "interpretation": "Toxic  (Low Confidence)"
+          },
+          "Carcinogenesis": {
+            "prediction": "Safe",
+            "probability": 0.216,
+            "interpretation": "Safe  (Medium Confidence)"
+          },
+          "Respiratory Disease": {
+            "prediction": "Toxic",
+            "probability": 0.967,
+            "interpretation": "Toxic  (High Confidence)"
+          }
+        }
+      },
+      "t0_online": {},
+      "t0_protox": {}
+    }
+  ],
+  "panel_matrix_sop14_archiv": {
+    "intro": "SOP-NMS-RA-001 §9.2 asks NMS to propose a draft score for each of these 14 criteria as podklad pro diskusi - a basis for the Poradni vybor's own scoring, not a verdict. Cocaine is well studied in humans, so every score below rests on clinical, forensic or epidemiological evidence; in silico (QSAR) predictions are used only where no real data exist, and for cocaine that is nowhere.",
+    "rows": [
+      [
+        "Riziko předávkování (MoE / rozpětí expozice)",
+        "4",
+        "3",
+        "3",
+        "Real human data replace the ProTox prediction. No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths are largely not dose-related outside body-packing, and blood concentrations do not predict toxicity (PMID 16144174); fatal cocaine-only cases overlap concentrations in non-cocaine deaths (PMID 10376333). Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322). The absence of a threshold is itself the risk finding here - the opposite situation to ethanol's dose-scalable LD50. ProTox-3 rat LD50 96 mg/kg not used.",
+        ""
+      ],
+      [
+        "Riziko závislosti a kompulzivního užívání",
+        "4",
+        "5",
+        "4",
+        "Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative transition to dependence (alcohol 22.7%, cannabis 8.9%, nicotine 67.5%), with faster onset (half within ~4 years) (NESARC, PMID 21145178); 5-6% dependent within the first year (NCS, PMID 11927172). Comparable to alcohol's score (4). Remission also common and fast (PMID 21077975) - relevant for the panel's weighting.",
+        ""
+      ],
+      [
+        "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+        "2",
+        "4",
+        "3",
+        "Teratogenicity well studied: meta-analysis of 33 studies found malformation, birth-weight and prematurity effects largely nullified by polydrug confounding; only placental abruption and PROM attributable to cocaine (PMID 11489591); no significant association with cleft lip/palate (PMID 38317147). No human mutagenicity/carcinogenicity data retrieved and no IARC classification found in this pass - this part remains a gap, not a negative.",
+        ""
+      ],
+      [
+        "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+        "4",
+        "5",
+        "4",
+        "Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke OR 5.05 (meta-analysis, 36 studies, PMID 37629248); coronary disease, MI, arrhythmia, sudden death (systematic review, PMID 28306693); diastolic dysfunction with chronic use (meta-analysis, PMID 33188223); long-term CV hospitalisation HR 1.55, cardiac arrest HR 2.93 (cohort n = 1.3 M, PMID 35472377). ProTox-3's 'cardiotoxicity inactive' call is a QSAR blind spot and is not used.",
+        ""
+      ],
+      [
+        "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+        "3",
+        "3",
+        "2",
+        "Associations exist but are mixed: crack-cocaine systematic review found mixed associations for mental-health outcomes (PMID 28982092); cocaine common among patients with substance-induced psychosis that later converts to severe mental disorder (PMID 36400700); cocaine use associated with higher depressive symptoms in a longitudinal cohort (PMID 28550378). Causality and direction (self-medication, PMID 3904487) unresolved.",
+        ""
+      ],
+      [
+        "Riziko pro mladé / vývojová neurotoxicita",
+        "3",
+        "4",
+        "3",
+        "Previously n.a. (no automated source); real data exist. Prenatal exposure: small but significant less favourable adolescent behaviour and cognition (systematic review of 9 cohorts, PMID 23713107). Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis (PMID 11927172); review of adolescent/young-adult use (PMID 31679603).",
+        ""
+      ],
+      [
+        "Riziko způsobu podání (injekce, kouření...)",
+        "4",
+        "5",
+        "3",
+        "Strongly route- and preparation-dependent. Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic review/meta-analyses, GRADE, PMID 28982092); persistent crack use >3x AIDS mortality (cohort n = 1,686, PMID 18580615); pulmonary complications of smoking (systematic review, PMID 31883817). Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV profile above. Score reflects smoked/injected use; the panel may wish to score powder insufflation separately.",
+        ""
+      ],
+      [
+        "Riziko adulterace / nestabilní složení",
+        "4",
+        "3",
+        "4",
+        "Consistent case-series and review evidence: levamisole adulteration causes agranulocytosis, necrotising vasculitis and leukoencephalopathy (review and risk assessment, PMID 28314885; PMID 39274328); street cocaine increasingly sold in impure forms (PMID 28619473). Higher than ethanol (3) because the illicit market has no quality control.",
+        ""
+      ],
+      [
+        "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+        "3",
+        "3",
+        "2",
+        "Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID 28982092), and infectious-disease transmission via smoking/injection (row above); but a 2023 systematic review found only weak evidence that cocaine acutely induces violence (PMID 37832170). Nutt et al. 2010 (MCDA): crack cocaine third most harmful to others (part score 17; alcohol 46) (PMID 21036393). Driving risk not retrieved this pass.",
+        ""
+      ],
+      [
+        "Kriminogenní a sociální dopady",
+        "4",
+        "3",
+        "3",
+        "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in 2023, seventh consecutive record year (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter). Treatment of heroin/crack/cocaine users reduces reoffending (meta-analysis of 28 evaluations, PMID 17296096), indicating a real crime link among dependent users. Nutt 2010: crack ranked third overall (54) after alcohol (72) and heroin (55) (PMID 21036393). Czech-specific figures not verified this pass.",
+        ""
+      ],
+      [
+        "Poptávka po látce",
+        "4",
+        "3",
+        "3",
+        "Cocaine is Europe's most widely used stimulant, ~4.6 million adults (15-64) past-year use (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter). Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income countries (PMID 41545593). Czech prevalence (NMS) not retrieved - needed before the panel scores this row.",
+        ""
+      ],
+      [
+        "Nabídka látky",
+        "4",
+        "3",
+        "3",
+        "Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record year; main entry points Germany, France, Portugal (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter). Cocaine one of the most available illicit drugs on the European market, increasingly adulterated (PMID 28619473).",
+        ""
+      ],
+      [
+        "Potenciální přínosy / substituční efekt",
+        "?",
+        "3",
+        "2",
+        "Legitimate medical use exists: topical cocaine as a local anaesthetic/vasoconstrictor (FDA-labelled products found by the regulatory step) and as an ophthalmic diagnostic (PMID 30651655). Self-medication hypotheses (ADHD, depression) are described (PMID 42877221, 3904487) but not established as benefit. Score left '?' as for ethanol and kratom: SOP does not specify this row's scoring valence.",
+        ""
+      ],
+      [
+        "Nejistota evidence (inverzní skóre jistoty dat)",
+        "2",
+        "—",
+        "—",
+        "Low-uncertainty profile, closest to ethanol in this register: most rows reach Tier A/B human evidence (meta-analyses, national cohorts, forensic series). Remaining uncertainty is local, not structural: Czech prevalence/market data, verification of EUDA figures, driving risk, and human genotoxicity.",
+        "meta"
+      ]
+    ]
+  },
+  "hodnoceni_v4": {
+    "verze": "VODPAL kritéria v4 (schůzka 25. 11. 2026, listy Kritéria v4 a Pravidla v4; číslování kritérií 2 a 3 podle podkladu pro externí experty, 30. 11. 2026)",
+    "verze_datum": "2026-11-25",
+    "auto_generated": true,
+    "model_uzivatele": [
+      {
+        "model": {
+          "id": "intranazalni",
+          "nazev": "intranazální užívání kokainu hydrochloridu",
+          "forma": "čistá látka v nelegálním produktu s příměsemi (kokain hydrochlorid)",
+          "cesta": "intranazálně (šňupání)",
+          "davka": "k doplnění",
+          "frekvence": "rekreačně po příležitostech, u části uživatelů opakovaně týdně",
+          "delka": "měsíce až roky",
+          "zdroj": "dohoda pilotáže 5. 11. 2026",
+          "pozn": "Crack (kouřená báze) a injekční užívání se nehodnotí jako samostatný model, ale jako poznámka o cestě podání v modifikátoru b — podle rozhodnutí pilotáže z 5. 11. 2026."
+        },
+        "nedoplnena_pole": [
+          "davka"
+        ],
+        "kriteria": [
+          {
+            "c": "1",
+            "nazev": "Akutní toxicita: selhání základních životních funkcí a závažné otravy",
+            "kratky": "Akutní toxicita a otravy",
+            "model": "intranazalni",
+            "stupen": "4",
+            "znacka": "",
+            "jistota": 4,
+            "rozliseni_modelu": "",
+            "opora_typ": "lide",
+            "polozky": [
+              {
+                "signal": "Unpredictable fatal toxicity - no safe dose threshold",
+                "detail": "Cocaine deaths are largely not dose-related outside body-packer cases and blood concentrations cannot predict toxicity; most deaths follow prolonged use (PMID 16144174). Forensic series: 10 of 13 cocaine-only intoxication deaths had blood cocaine at or below 700 ng/mL, overlapping concentrations in non-cocaine deaths (PMID 10376333). This is why no meaningful margin of exposure can be computed (see Příloha C row 1).",
+                "zdroj": "clinical/forensic",
+                "stupen_signalu": "4",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "klinicke",
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide",
+                  "lide"
+                ],
+                "cil": "1",
+                "klicove_slovo": "fatal",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "ProTox-3 in silico signals (secondary only)",
+                "detail": "Predicted rat oral LD50 96 mg/kg (GHS class III), respiratory toxicity active (p = 0.92), neurotoxicity active (p = 0.67). Kept for completeness only: human clinical and epidemiological data exist for every endpoint here and take precedence; the scoring matrix does not rely on these predictions.",
+                "zdroj": "protox",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico",
+                  "zvirata"
+                ],
+                "typy_evidence": [
+                  "neklinicka",
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [
+                  "3"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Real human data replace the ProTox prediction.",
+                "detail": "Real human data replace the ProTox prediction.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              },
+              {
+                "signal": "No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths…",
+                "detail": "No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths are largely not dose-related outside body-packing, and blood concentrations do not predict toxicity (PMID 16144174); fatal cocaine-only cases overlap concentrations in non-cocaine deaths (PMID 10376333).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "1",
+                "klicove_slovo": "moe",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              },
+              {
+                "signal": "The absence of a threshold is itself the risk finding here - the opposite situation to…",
+                "detail": "The absence of a threshold is itself the risk finding here - the opposite situation to ethanol's dose-scalable LD50. ProTox-3 rat LD50 96 mg/kg not used.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "zvirata"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              },
+              {
+                "signal": "Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke…",
+                "detail": "Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke OR 5.05 (meta-analysis, 36 studies, PMID 37629248); coronary disease, MI, arrhythmia, sudden death (systematic review, PMID 28306693); diastolic dysfunction with chronic use (meta-analysis, PMID 33188223); long-term CV hospitalisation HR 1.55, cardiac arrest HR 2.93 (cohort n = 1.3 M, PMID 35472377).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke",
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "lide",
+                  "lide"
+                ],
+                "cil": "1",
+                "klicove_slovo": "death",
+                "dalsi_kandidati": [
+                  "3"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "4",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Cardiovascular and cerebrovascular toxicity",
+                "cil": "3",
+                "klicove_slovo": "cardiovascular"
+              },
+              {
+                "signal": "Co-use with alcohol (cocaethylene)",
+                "cil": "a",
+                "klicove_slovo": "cocaethylene"
+              },
+              {
+                "signal": "Czech national data",
+                "cil": "K2",
+                "klicove_slovo": "nabídka"
+              },
+              {
+                "signal": "Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322).",
+                "cil": "a",
+                "klicove_slovo": "cocaethylene"
+              },
+              {
+                "signal": "Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic…",
+                "cil": "b",
+                "klicove_slovo": "injection"
+              },
+              {
+                "signal": "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in…",
+                "cil": "K2",
+                "klicove_slovo": "trafficking"
+              },
+              {
+                "signal": "Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record…",
+                "cil": "K2",
+                "klicove_slovo": "seizures of"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; neklinická evidence (2 položky) stojí vedle ní jako podpora; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3; „Co-use with alcohol (cocaethylene)“ → kritérium a; „Czech national data“ → kritérium K2; „Co-use with alcohol (cocaethylene) raises sudden-death risk…“ → kritérium a; „Smoked crack and injection: conclusive evidence for HIV and…“ → kritérium b; „Illicit-market and trafficking harms are substantial: EU…“ → kritérium K2; „Record EU seizures of 419 t in 2023 (up from 323 t in…“ → kritérium K2. Zjištění: Unpredictable fatal toxicity - no safe dose threshold (závažnost 4) — experimentální a klinické studie, rutinní statistiky a registry; ProTox-3 in silico signals (secondary only) (závažnost 2) — predikce in silico, studie na zvířatech; Real human data replace the ProTox prediction. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; No meaningful MoE can be computed: forensic and clinical evidence shows cocaine deaths… (závažnost 4) — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; The absence of a threshold is itself the risk finding here - the opposite situation to… (závažnost 4) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke… — epidemiologické studie, rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+          },
+          {
+            "c": "2",
+            "nazev": "Genotoxicita, karcinogenita a reprodukční toxicita",
+            "kratky": "Genotoxicita a karcinogenita",
+            "model": "intranazalni",
+            "stupen": "3",
+            "znacka": "",
+            "jistota": 3,
+            "rozliseni_modelu": "",
+            "opora_typ": "lide",
+            "polozky": [
+              {
+                "signal": "Prenatal exposure",
+                "detail": "Meta-analysis (33 studies): after controlling for polydrug exposure only placental abruption and premature rupture of membranes remained statistically associated with cocaine itself (PMID 11489591). Systematic review (9 cohorts): small but significant less favourable adolescent behaviour and cognition after prenatal exposure (PMID 23713107).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "2",
+                "klicove_slovo": "prenatal",
+                "dalsi_kandidati": [
+                  "a"
+                ],
+                "pasmo": null
+              },
+              {
+                "signal": "Genotoxicity / carcinogenicity in humans",
+                "detail": "No human mutagenicity or carcinogenicity evidence was retrieved and no IARC evaluation of cocaine was found in this pass; teratogenicity is covered by meta-analyses.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "2",
+                "klicove_slovo": "genotox",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "No human mutagenicity/carcinogenicity data retrieved and no IARC classification found in…",
+                "detail": "No human mutagenicity/carcinogenicity data retrieved and no IARC classification found in this pass - this part remains a gap, not a negative.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              },
+              {
+                "signal": "Prenatal exposure: small but significant less favourable adolescent behaviour and…",
+                "detail": "Prenatal exposure: small but significant less favourable adolescent behaviour and cognition (systematic review of 9 cohorts, PMID 23713107).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "2",
+                "klicove_slovo": "prenatal",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko pro mladé / vývojová neurotoxicita",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "Zrušeno jako kritérium; vývojová neurotoxicita do 3 a 6, apel a marketing do K1."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Teratogenicity: after accounting for polydrug confounding, the meta-analysis fou",
+                "cil": "a",
+                "klicove_slovo": "polydrug"
+              },
+              {
+                "signal": "Teratogenicity well studied: meta-analysis of 33 studies found malformation, birth-weight…",
+                "cil": "a",
+                "klicove_slovo": "polydrug"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Teratogenicity: after accounting for polydrug confounding,…“ → kritérium a; „Teratogenicity well studied: meta-analysis of 33 studies…“ → kritérium a. Zjištění: Prenatal exposure (závažnost 3) — epidemiologické studie; Genotoxicity / carcinogenicity in humans — epidemiologické studie [datová mezera]; No human mutagenicity/carcinogenicity data retrieved and no IARC classification found in… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Prenatal exposure: small but significant less favourable adolescent behaviour and… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]."
+          },
+          {
+            "c": "3",
+            "nazev": "Jiná orgánová toxicita a biologická aktivita",
+            "kratky": "Jiná orgánová toxicita",
+            "model": "intranazalni",
+            "stupen": "4",
+            "znacka": "",
+            "jistota": 3,
+            "rozliseni_modelu": "",
+            "opora_typ": "lide",
+            "polozky": [
+              {
+                "signal": "Cardiovascular and cerebrovascular toxicity",
+                "detail": "Meta-analysis of 36 studies: cocaine use increased the odds of ischaemic stroke, intracerebral or subarachnoid haemorrhage (OR 5.05), with worse mortality (OR 1.77) (PMID 37629248). Systematic review: vasospasm, coronary thrombosis, MI, arrhythmia, sudden death; accelerated coronary atherosclerosis in young chronic users (PMID 28306693). Cohort of 1.3 million women: cocaine use disorder HR 1.55 for cardiovascular hospitalisation over up to 31 years, cardiac arrest HR 2.93 (PMID 35472377). QSAR blind spot: ProTox-3 predicted cardiotoxicity INACTIVE (p = 0.75) - contradicted by the human evidence, same acute-structural-model limitation documented for ethanol.",
+                "zdroj": "clinical (QSAR blind spot)",
+                "stupen_signalu": "4",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico",
+                  "klinicke",
+                  "epidemiologicke",
+                  "registry"
+                ],
+                "typy_evidence": [
+                  "neklinicka",
+                  "lide",
+                  "lide",
+                  "lide"
+                ],
+                "cil": "3",
+                "klicove_slovo": "cardiovascular",
+                "dalsi_kandidati": [
+                  "4",
+                  "1"
+                ],
+                "pasmo": "vysoke"
+              },
+              {
+                "signal": "[B] PMID 18174009: „False-positive results of immunoassays can lead to serious medical or social consequences if results are not…“",
+                "detail": "False-positive results of immunoassays can lead to serious medical or social consequences if results are not confirmed by secondary analysis, such as gas chromatography-mass spectrometry. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+                "zdroj": "pubmed:18174009",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "immun",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "18174009",
+                  "tier": "B",
+                  "rok": "2008",
+                  "journal": "Mayo Clinic proceedings",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                }
+              },
+              {
+                "signal": "ProTox-3's 'cardiotoxicity inactive' call is a QSAR blind spot and is not used.",
+                "detail": "ProTox-3's 'cardiotoxicity inactive' call is a QSAR blind spot and is not used.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "3",
+                "klicove_slovo": "cardiotox",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Route-dependent harm (smoked crack, injection)",
+                "cil": "b",
+                "klicove_slovo": "injection"
+              },
+              {
+                "signal": "ProTox-3 in silico signals (secondary only)",
+                "cil": "1",
+                "klicove_slovo": "ld50"
+              },
+              {
+                "signal": "Tier A: cardiovascular/cerebrovascular toxicity is the dominant documented harm - stroke…",
+                "cil": "1",
+                "klicove_slovo": "death"
+              }
+            ],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (1 položka), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Route-dependent harm (smoked crack, injection)“ → kritérium b; „ProTox-3 in silico signals (secondary only)“ → kritérium 1; „Tier A: cardiovascular/cerebrovascular toxicity is the…“ → kritérium 1. Zjištění: Cardiovascular and cerebrovascular toxicity (závažnost 4) — predikce in silico, experimentální a klinické studie, epidemiologické studie, rutinní statistiky a registry; [B] PMID 18174009: „False-positive results of immunoassays can lead to serious medical or social consequences if results are not…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; ProTox-3's 'cardiotoxicity inactive' call is a QSAR blind spot and is not used. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o predikce in silico."
+          },
+          {
+            "c": "4",
+            "nazev": "Závislostní potenciál a odvykací syndrom",
+            "kratky": "Závislost a odvykání",
+            "model": "intranazalni",
+            "stupen": "4",
+            "znacka": "",
+            "jistota": 4,
+            "rozliseni_modelu": "",
+            "opora_typ": "lide",
+            "polozky": [
+              {
+                "signal": "Dependence - fast transition",
+                "detail": "NESARC (US nationally representative): cumulative probability of transition from first use to dependence 20.9% for cocaine vs 22.7% alcohol, 8.9% cannabis, 67.5% nicotine; half of cocaine dependence cases appear within ~4 years of first use (PMID 21145178). Independent NCS data: 5-6% of users dependent within the first year (PMID 11927172). Remission is also common: lifetime remission probability 99.2%, half remit within ~5 years (PMID 21077975).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": "4",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Dependence is frequently time-limited: lifetime remission probability 99.2%, hal",
+                "detail": "Dependence is frequently time-limited: lifetime remission probability 99.2%, half of cases remit within ~5 years of onset - faster than alcohol (~14 years) or nicotine (~26 years) (PMID 21077975).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "[B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“",
+                "detail": "Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors despite negative physiological, medical, or social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
+                "zdroj": "pubmed:24112928",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "addiction",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "24112928",
+                  "tier": "B",
+                  "rok": "2013",
+                  "journal": "Handbook of clinical neurology",
+                  "cisla": [],
+                  "hledano_pod": "7"
+                }
+              },
+              {
+                "signal": "Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative…",
+                "detail": "Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative transition to dependence (alcohol 22.7%, cannabis 8.9%, nicotine 67.5%), with faster onset (half within ~4 years) (NESARC, PMID 21145178); 5-6% dependent within the first year (NCS, PMID 11927172). Comparable to alcohol's score (4).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko závislosti a kompulzivního užívání",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
+                }
+              },
+              {
+                "signal": "Remission also common and fast (PMID 21077975) - relevant for the panel's weighting.",
+                "detail": "Remission also common and fast (PMID 21077975) - relevant for the panel's weighting.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "4",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "remission",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko závislosti a kompulzivního užívání",
+                  "stary_stupen": "4",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 žádá obě složky zvlášť (capture rate, závažnost odvykání)."
+                }
+              },
+              {
+                "signal": "Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis…",
+                "detail": "Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis (PMID 11927172); review of adolescent/young-adult use (PMID 31679603).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "dependence",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko pro mladé / vývojová neurotoxicita",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "Zrušeno jako kritérium; vývojová neurotoxicita do 3 a 6, apel a marketing do K1."
+                }
+              },
+              {
+                "signal": "Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income…",
+                "detail": "Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income countries (PMID 41545593).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "use disorder",
+                "dalsi_kandidati": [
+                  "7"
+                ],
+                "pasmo": "vysoke",
+                "prevod": {
+                  "stary_radek": "Poptávka po látce",
+                  "stary_stupen": "4",
+                  "prenesen": false,
+                  "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Cardiovascular and cerebrovascular toxicity",
+                "cil": "3",
+                "klicove_slovo": "cardiovascular"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Stupeň se opírá o evidenci u lidí (2 položky), která má podle pravidla S2 přednost; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Cardiovascular and cerebrovascular toxicity“ → kritérium 3. Zjištění: Dependence - fast transition (závažnost 4) — epidemiologické studie; Dependence is frequently time-limited: lifetime remission probability 99.2%, hal — typ evidence k určení [uklidňující zjištění]; [B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Tier A/B epidemiology from two independent US national surveys: 20.9% cumulative… (závažnost 4) — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Remission also common and fast (PMID 21077975) - relevant for the panel's weighting. (závažnost 4) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko závislosti a kompulzivního užívání“]; Youth onset: peak risk of cocaine dependence at age 23-25, later than alcohol/cannabis… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro mladé / vývojová neurotoxicita“]; Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]."
+          },
+          {
+            "c": "5",
+            "nazev": "Akutní psychiatrická toxicita",
+            "kratky": "Akutní psychiatrická toxicita",
+            "model": "intranazalni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "[B] PMID 36400700: „INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context…“",
+                "detail": "INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context of substance abuse but persists for days and weeks with no substance use.",
+                "zdroj": "pubmed:36400700",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "5",
+                "klicove_slovo": "substance-induced psychos",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "36400700",
+                  "tier": "B",
+                  "rok": "2022",
+                  "journal": "Revista de psiquiatria y salud mental",
+                  "cisla": [],
+                  "hledano_pod": "5"
+                }
+              },
+              {
+                "signal": "[B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“",
+                "detail": "Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though distinct regional variations suggest partially divergent mechanisms.",
+                "zdroj": "pubmed:42060030",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "5",
+                "klicove_slovo": "substance-induced psychos",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "42060030",
+                  "tier": "B",
+                  "rok": "2026",
+                  "journal": "Current psychiatry reports",
+                  "cisla": [],
+                  "hledano_pod": "5"
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Associations exist but are mixed: crack-cocaine systematic review found mixed…",
+                "cil": "6",
+                "klicove_slovo": "depress"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [B] PMID 36400700: „INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; [B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+          },
+          {
+            "c": "6",
+            "nazev": "Chronické poruchy duševního zdraví a kognice",
+            "kratky": "Chronické duševní zdraví a kognice",
+            "model": "intranazalni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Associations exist but are mixed: crack-cocaine systematic review found mixed…",
+                "detail": "Associations exist but are mixed: crack-cocaine systematic review found mixed associations for mental-health outcomes (PMID 28982092); cocaine common among patients with substance-induced psychosis that later converts to severe mental disorder (PMID 36400700); cocaine use associated with higher depressive symptoms in a longitudinal cohort (PMID 28550378).",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "6",
+                "klicove_slovo": "depress",
+                "dalsi_kandidati": [
+                  "5"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
+                }
+              },
+              {
+                "signal": "Causality and direction (self-medication, PMID 3904487) unresolved.",
+                "detail": "Causality and direction (self-medication, PMID 3904487) unresolved.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "6",
+                "klicove_slovo": "self-medication",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "v4 dělí psychiatrii na akutní (5) a chronickou (6); starý řádek obojí míchal, takže se stupeň nepřenáší."
+                }
+              },
+              {
+                "signal": "Self-medication hypotheses (ADHD, depression) are described (PMID 42877221, 3904487) but…",
+                "detail": "Self-medication hypotheses (ADHD, depression) are described (PMID 42877221, 3904487) but not established as benefit.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "6",
+                "klicove_slovo": "depress",
+                "dalsi_kandidati": [
+                  "popis"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Potenciální přínosy / substituční efekt",
+                  "stary_stupen": "?",
+                  "prenesen": false,
+                  "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Associations exist but are mixed: crack-cocaine systematic review found mixed… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]; Causality and direction (self-medication, PMID 3904487) unresolved. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)“]; Self-medication hypotheses (ADHD, depression) are described (PMID 42877221, 3904487) but… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“]."
+          },
+          {
+            "c": "7",
+            "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+            "kratky": "Sociální škody uživateli",
+            "model": "intranazalni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Global Burden of Disease 2023 tracks cocaine use disorder burden, higher in high-income…",
+                "cil": "4",
+                "klicove_slovo": "use disorder"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "evidence přiřazena jinam",
+            "zduvodneni": "Ke kritériu se nenašlo vlastní zjištění, ale 1 položka evidence si na ně dělala nárok a podle pravidla S4 skončila v jiném kritériu, protože jedna věta popisuje následek na hranici dvou kritérií. Není to nedostatek dat ve smyslu pravidla S3. „Global Burden of Disease 2023 tracks cocaine use disorder burden,…“ → kritérium 4 — Závislostní potenciál a odvykací syndrom (podle slova „use disorder“). Hranici je potřeba rozhodnout ručně."
+          },
+          {
+            "c": "8",
+            "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+            "kratky": "Blízcí a děti",
+            "model": "intranazalni",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Sociální škody 145 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Sociální škody 145 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "9",
+            "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+            "kratky": "Násilí a kriminalita pod vlivem",
+            "model": "intranazalni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Violence: a 2023 systematic review found only weak evidence that cocaine acutely",
+                "detail": "Violence: a 2023 systematic review found only weak evidence that cocaine acutely induces violent behaviour, alone or with alcohol; contextual factors explain more of the association (PMID 37832170).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "9",
+                "klicove_slovo": "violence",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Treatment of heroin/crack/cocaine users reduces reoffending (meta-analysis of 28…",
+                "detail": "Treatment of heroin/crack/cocaine users reduces reoffending (meta-analysis of 28 evaluations, PMID 17296096), indicating a real crime link among dependent users.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "9",
+                "klicove_slovo": "offend",
+                "dalsi_kandidati": [],
+                "pasmo": "vysoke",
+                "prevod": {
+                  "stary_radek": "Kriminogenní a sociální dopady",
+                  "stary_stupen": "4",
+                  "prenesen": false,
+                  "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Route-dependent harm (smoked crack, injection)",
+                "cil": "b",
+                "klicove_slovo": "injection"
+              },
+              {
+                "signal": "Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID…",
+                "cil": "b",
+                "klicove_slovo": "injection"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Violence: a 2023 systematic review found only weak evidence that cocaine acutely — epidemiologické studie [uklidňující zjištění]; Treatment of heroin/crack/cocaine users reduces reoffending (meta-analysis of 28… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“]."
+          },
+          {
+            "c": "10",
+            "nazev": "Nehody: doprava, práce, obsluha zařízení",
+            "kratky": "Nehody",
+            "model": "intranazalni",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "Driving / accidents",
+                "detail": "No cocaine-specific meta-analysis of crash or culpability risk was retrieved in this pass.",
+                "zdroj": "",
+                "stupen_signalu": null,
+                "povaha": "mezera",
+                "podtypy_evidence": [
+                  "epidemiologicke"
+                ],
+                "typy_evidence": [
+                  "lide"
+                ],
+                "cil": "10",
+                "klicove_slovo": "driving",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Nutt et al. 2010 (MCDA): crack cocaine third most harmful to others (part score 17;…",
+                "detail": "Nutt et al. 2010 (MCDA): crack cocaine third most harmful to others (part score 17; alcohol 46) (PMID 21036393). Driving risk not retrieved this pass.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "10",
+                "klicove_slovo": "driving",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+                  "stary_stupen": "3",
+                  "prenesen": false,
+                  "pozn": "Starý řádek mísil tři různé následky; v4 je rozdělují: nehody → 10, násilí → 9, infekce → modifikátor b. Evidence se rozděluje po jednotlivých zjištěních, stupeň se nepřenáší."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Zjištění: Driving / accidents — epidemiologické studie [datová mezera]; Nutt et al. 2010 (MCDA): crack cocaine third most harmful to others (part score 17;… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko pro okolí (nehody, násilí, sekundární infekce)“]."
+          }
+        ]
+      }
+    ],
+    "modifikatory": {
+      "a": {
+        "nazev": "Interakce a kombinované užívání",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Co-use with alcohol (cocaethylene)",
+            "detail": "Cocaethylene, formed only when cocaine and alcohol are co-used, carries an 18- to 25-fold higher risk of sudden death than cocaine alone and is associated with myocardial injury and cardiac arrest (systematic review, PMID 38592322). Co-use is highly prevalent, so this is a real-world pattern, not an edge case.",
+            "zdroj": "clinical",
+            "stupen_signalu": "4",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "klinicke",
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide",
+              "lide"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cocaethylene",
+            "dalsi_kandidati": [
+              "1"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Teratogenicity: after accounting for polydrug confounding, the meta-analysis fou",
+            "detail": "Teratogenicity: after accounting for polydrug confounding, the meta-analysis found no cocaine-attributable increase in major malformations (PMID 11489591); a 2024 meta-analysis found no significant association with cleft lip/palate (PMID 38317147).",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "a",
+            "klicove_slovo": "polydrug",
+            "dalsi_kandidati": [
+              "2"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322).",
+            "detail": "Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cocaethylene",
+            "dalsi_kandidati": [
+              "1"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+            }
+          },
+          {
+            "signal": "Teratogenicity well studied: meta-analysis of 33 studies found malformation, birth-weight…",
+            "detail": "Teratogenicity well studied: meta-analysis of 33 studies found malformation, birth-weight and prematurity effects largely nullified by polydrug confounding; only placental abruption and PROM attributable to cocaine (PMID 11489591); no significant association with cleft lip/palate (PMID 38317147).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "a",
+            "klicove_slovo": "polydrug",
+            "dalsi_kandidati": [
+              "2"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+              "stary_stupen": "2",
+              "prenesen": false,
+              "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+            }
+          }
+        ],
+        "popis": "Zjištění: Co-use with alcohol (cocaethylene) (závažnost 4) — experimentální a klinické studie, epidemiologické studie; Teratogenicity: after accounting for polydrug confounding, the meta-analysis fou — epidemiologické studie [uklidňující zjištění]; Co-use with alcohol (cocaethylene) raises sudden-death risk 18-25x (PMID 38592322). — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]; Teratogenicity well studied: meta-analysis of 33 studies found malformation, birth-weight… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“].",
+        "chybi_povinna_data": false
+      },
+      "b": {
+        "nazev": "Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Route-dependent harm (smoked crack, injection)",
+            "detail": "Systematic review/meta-analyses (302 studies, GRADE): conclusive evidence linking crack-cocaine use with HIV and hepatitis C; moderate evidence for neonatal harm and violence; underlying studies mostly of limited quality (PMID 28982092). Cohort of 1,686 HIV-positive women: persistent crack users over 3x more likely to die of AIDS-related causes (PMID 18580615). Snorted powder carries a different, mostly local (nasal) and cardiovascular profile - risk depends strongly on preparation and route.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": "4",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "injection",
+            "dalsi_kandidati": [
+              "9",
+              "3"
+            ],
+            "pasmo": "nizke"
+          },
+          {
+            "signal": "Adulteration (levamisole)",
+            "detail": "Levamisole is increasingly used as an adulterant worldwide; documented neutropenia/agranulocytosis, necrotising vasculitis and leukoencephalopathy in users of levamisole-adulterated cocaine (review and risk assessment, PMID 28314885). Street cocaine increasingly sold in impure forms (PMID 28619473).",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": "3",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "[B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“",
+            "detail": "Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many adverse effects that ensue from local anesthetic, vasoconstrictive, sympathomimetic, psychoactive, and prothrombotic mechanisms. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „insufflation“.]",
+            "zdroj": "pubmed:22998988",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "insufflation",
+            "dalsi_kandidati": [
+              "K4",
+              "popis"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "22998988",
+              "tier": "B",
+              "rok": "2012",
+              "journal": "Critical care clinics",
+              "cisla": [],
+              "hledano_pod": "popis"
+            }
+          },
+          {
+            "signal": "Strongly route- and preparation-dependent.",
+            "detail": "Strongly route- and preparation-dependent.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "převod starého řádku",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          },
+          {
+            "signal": "Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic…",
+            "detail": "Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic review/meta-analyses, GRADE, PMID 28982092); persistent crack use >3x AIDS mortality (cohort n = 1,686, PMID 18580615); pulmonary complications of smoking (systematic review, PMID 31883817).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "injection",
+            "dalsi_kandidati": [
+              "1"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          },
+          {
+            "signal": "Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV…",
+            "detail": "Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV profile above. Score reflects smoked/injected use; the panel may wish to score powder insufflation separately.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "insufflation",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          },
+          {
+            "signal": "Consistent case-series and review evidence: levamisole adulteration causes…",
+            "detail": "Consistent case-series and review evidence: levamisole adulteration causes agranulocytosis, necrotising vasculitis and leukoencephalopathy (review and risk assessment, PMID 28314885; PMID 39274328); street cocaine increasingly sold in impure forms (PMID 28619473). Higher than ethanol (3) because the illicit market has no quality control.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [
+              "K2"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko adulterace / nestabilní složení",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
+            }
+          },
+          {
+            "signal": "Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID…",
+            "detail": "Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID 28982092), and infectious-disease transmission via smoking/injection (row above); but a 2023 systematic review found only weak evidence that cocaine acutely induces violence (PMID 37832170).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "epidemiologicke"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "injection",
+            "dalsi_kandidati": [
+              "9"
+            ],
+            "pasmo": "nizke",
+            "prevod": {
+              "stary_radek": "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Starý řádek mísil tři různé následky; v4 je rozdělují: nehody → 10, násilí → 9, infekce → modifikátor b. Evidence se rozděluje po jednotlivých zjištěních, stupeň se nepřenáší."
+            }
+          },
+          {
+            "signal": "Cocaine one of the most available illicit drugs on the European market, increasingly…",
+            "detail": "Cocaine one of the most available illicit drugs on the European market, increasingly adulterated (PMID 28619473).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "b",
+            "klicove_slovo": "adulterat",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Nabídka látky",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: Route-dependent harm (smoked crack, injection) (závažnost 4) — epidemiologické studie; Adulteration (levamisole) (závažnost 3) — typ evidence k určení; [B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Strongly route- and preparation-dependent. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Smoked crack and injection: conclusive evidence for HIV and HCV associations (systematic… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Snorted powder: mainly nasal/midline destructive lesions (PMID 39274328) and the CV… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Consistent case-series and review evidence: levamisole adulteration causes… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“]; Mixed: moderate evidence linking crack use with violence and neonatal harm (PMID… — epidemiologické studie [převedeno ze staré Přílohy C, řádek „Riziko pro okolí (nehody, násilí, sekundární infekce)“]; Cocaine one of the most available illicit drugs on the European market, increasingly… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "chybi_povinna_data": false
+      }
+    },
+    "kontext": {
+      "K1": {
+        "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "[B] PMID 35448887: „This review provides a brief overview of cocaine's prevalence and patterns of use, its physical-chemical…“",
+            "detail": "This review provides a brief overview of cocaine's prevalence and patterns of use, its physical-chemical properties and methods for analysis, pharmacokinetics, pharmacodynamics, and multi-level toxicity. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „prevalence“.]",
+            "zdroj": "pubmed:35448887",
+            "stupen_signalu": null,
+            "povaha": "extrakce",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K1",
+            "klicove_slovo": "prevalence",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null,
+            "extrakce": {
+              "pmid": "35448887",
+              "tier": "B",
+              "rok": "2022",
+              "journal": "Toxins",
+              "cisla": [],
+              "hledano_pod": "popis"
+            }
+          },
+          {
+            "signal": "Cocaine is Europe's most widely used stimulant, ~4.6 million adults (15-64) past-year use…",
+            "detail": "Cocaine is Europe's most widely used stimulant, ~4.6 million adults (15-64) past-year use (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K1",
+            "klicove_slovo": "past-year use",
+            "dalsi_kandidati": [
+              "K5"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Poptávka po látce",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          },
+          {
+            "signal": "Czech prevalence (NMS) not retrieved - needed before the panel scores this row.",
+            "detail": "Czech prevalence (NMS) not retrieved - needed before the panel scores this row.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K1",
+            "klicove_slovo": "prevalence",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Poptávka po látce",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: [B] PMID 35448887: „This review provides a brief overview of cocaine's prevalence and patterns of use, its physical-chemical…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]; Cocaine is Europe's most widely used stimulant, ~4.6 million adults (15-64) past-year use… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“]; Czech prevalence (NMS) not retrieved - needed before the panel scores this row. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Poptávka po látce“].",
+        "chybi_povinna_data": false
+      },
+      "K2": {
+        "nazev": "Nabídka a trh: dostupnost, legální režim, výroba, organizovaný zločin a kriminalita spojená s trhem",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Czech national data",
+            "detail": "Czech prevalence, treatment-demand and drug-induced-death figures for cocaine (NMS, Zpráva o nelegálních drogách v ČR) were not retrieved in this pass - needed for rows Poptávka and Nabídka.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "nabídka",
+            "dalsi_kandidati": [
+              "1",
+              "K1"
+            ],
+            "pasmo": null
+          },
+          {
+            "signal": "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in…",
+            "detail": "Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in 2023, seventh consecutive record year (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "trafficking",
+            "dalsi_kandidati": [
+              "1",
+              "K5"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Kriminogenní a sociální dopady",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Starý řádek mísil kriminalitu pod vlivem (9), systémovou a ekonomicky motivovanou kriminalitu (K2) a sociální škody uživateli (7). Evidence se rozděluje, stupeň se nepřenáší."
+            }
+          },
+          {
+            "signal": "Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record…",
+            "detail": "Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record year; main entry points Germany, France, Portugal (EUDA European Drug Report 2025 as reported in secondary sources (euda.europa.eu blocks automated access, same MANUAL CHECK status the pipeline's regulatory step already reports for EUDA) - verify against the EDR 2025 cocaine chapter).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "seizures of",
+            "dalsi_kandidati": [
+              "1",
+              "K5"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Nabídka látky",
+              "stary_stupen": "4",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: Czech national data — typ evidence k určení [datová mezera]; Illicit-market and trafficking harms are substantial: EU seizures at a record 419 t in… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Kriminogenní a sociální dopady“]; Record EU seizures of 419 t in 2023 (up from 323 t in 2022), seventh consecutive record… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "chybi_povinna_data": false
+      },
+      "K3": {
+        "nazev": "Substituční a tržní potenciál",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 96 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K4": {
+        "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Legitimate medical use exists: topical cocaine as a local anaesthetic/vasoconstrictor…",
+            "detail": "Legitimate medical use exists: topical cocaine as a local anaesthetic/vasoconstrictor (FDA-labelled products found by the regulatory step) and as an ophthalmic diagnostic (PMID 30651655).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K4",
+            "klicove_slovo": "medical use",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Potenciální přínosy / substituční efekt",
+              "stary_stupen": "?",
+              "prenesen": false,
+              "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
+            }
+          }
+        ],
+        "popis": "Zjištění: Legitimate medical use exists: topical cocaine as a local anaesthetic/vasoconstrictor… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
+        "chybi_povinna_data": false
+      },
+      "K5": {
+        "nazev": "Mezinárodní rámec: zahraniční právní status a hodnocení WHO a EUDA",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "EUDA figures - secondary citation",
+            "detail": "EDR 2025 figures (record 419 t seized in 2023; ~4.6 million past-year adult users) come from press reporting of the EDR because euda.europa.eu blocks automated access. Verify against the report.",
+            "zdroj": "",
+            "stupen_signalu": null,
+            "povaha": "mezera",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K5",
+            "klicove_slovo": "euda",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          }
+        ],
+        "popis": "Zjištění: EUDA figures - secondary citation — typ evidence k určení [datová mezera].",
+        "chybi_povinna_data": false
+      }
+    },
+    "popis_latky": {
+      "nazev": "Popis látky (volitelný)",
+      "druh": "popis látky",
+      "polozky": [
+        {
+          "signal": "[B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“",
+          "detail": "The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the qualitative properties of the antibodies.",
+          "zdroj": "pubmed:18991962",
+          "stupen_signalu": null,
+          "povaha": "extrakce",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "benefit",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "extrakce": {
+            "pmid": "18991962",
+            "tier": "B",
+            "rok": "2008",
+            "journal": "Annals of the New York Academy of Sciences",
+            "cisla": [],
+            "hledano_pod": "popis"
+          }
+        }
+      ],
+      "popis": "Zjištění: [B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena].",
+      "chybi_povinna_data": false
+    },
+    "odvozene_produkty": {
+      "pocet": 0,
+      "pozn": "",
+      "zjisteni": []
+    },
+    "nezarazeno": [
+      {
+        "signal": "P0 community data",
+        "detail": "Erowid and Bluelight returned 0 hits for cocaine - almost certainly a search failure for such a widely discussed substance, not an absence of reports.",
+        "zdroj": "",
+        "stupen_signalu": null,
+        "povaha": "mezera",
+        "podtypy_evidence": [
+          "neurceno"
+        ],
+        "typy_evidence": [
+          "neurceno"
+        ],
+        "cil": null,
+        "klicove_slovo": "",
+        "dalsi_kandidati": [],
+        "pasmo": null
+      },
+      {
+        "signal": "[stará Příloha C: Kriminogenní a sociální dopady]",
+        "detail": "Nutt 2010: crack ranked third overall (54) after alcohol (72) and heroin (55) (PMID 21036393). Czech-specific figures not verified this pass.",
+        "zdroj": "panel_matrix",
+        "stupen_signalu": null,
+        "povaha": "sop14",
+        "podtypy_evidence": [
+          "neurceno"
+        ],
+        "typy_evidence": [],
+        "cil": null,
+        "klicove_slovo": "",
+        "dalsi_kandidati": [],
+        "pasmo": null,
+        "duvod_nezarazeni": "věta se nehodí k žádnému kritériu v4 a starý řádek mísil víc následků"
+      }
+    ],
+    "vynechane_vety_o_stavu_pipeline": 2,
+    "stav_potvrzeni": {
+      "S1": "k potvrzení VM a JM",
+      "S2": "k potvrzení VM a JM",
+      "S5": "k potvrzení VM a JM",
+      "4": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "5": "k potvrzení VM (panické a disociativní stavy, akutní suicidalita)",
+      "6": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "10": "otázka pro externí experty: oddělovat 9 a 10 podle úmyslu, nebo sloučit"
+    },
+    "auto_note": "Strojový návrh podle kritérií VODPAL v4 (schůzka 25. 11. 2026), sestavený z dat, která pipeline už má (risk_rows, uklidňující zjištění, datové mezery, výsledky rešerše PubMed). Stupně jsou NÁVRH ke kontrole, ne hodnocení. Modifikátory a, b a kontext K1–K5 se podle v4 neskórují; přínosy nemají stupeň. U kritérií, kde v4 čeká expertní odhad, stupeň nedoplňujeme. Pravidla S1, S2 a S5 a kritérium 5 jsou v pracovní tabulce zatím označené k potvrzení."
+  },
+  "extrahovana_evidence": [
+    {
+      "signal": "[B] PMID 36400700: „INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context…“",
+      "detail": "INTRODUCTION: Substance-induced psychosis (SIP) is the name given to a psychosis that starts in the context of substance abuse but persists for days and weeks with no substance use.",
+      "zdroj": "pubmed:36400700",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "5",
+      "klicove_slovo": "substance-induced psychos",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "36400700",
+        "tier": "B",
+        "rok": "2022",
+        "journal": "Revista de psiquiatria y salud mental",
+        "cisla": [],
+        "hledano_pod": "5"
+      }
+    },
+    {
+      "signal": "[B] PMID 42060030: „Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though…“",
+      "detail": "Substance-induced psychoses exhibit neuroanatomical signatures largely similar to primary psychoses, though distinct regional variations suggest partially divergent mechanisms.",
+      "zdroj": "pubmed:42060030",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "5",
+      "klicove_slovo": "substance-induced psychos",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "42060030",
+        "tier": "B",
+        "rok": "2026",
+        "journal": "Current psychiatry reports",
+        "cisla": [],
+        "hledano_pod": "5"
+      }
+    },
+    {
+      "signal": "[B] PMID 18174009: „False-positive results of immunoassays can lead to serious medical or social consequences if results are not…“",
+      "detail": "False-positive results of immunoassays can lead to serious medical or social consequences if results are not confirmed by secondary analysis, such as gas chromatography-mass spectrometry. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „immun“.]",
+      "zdroj": "pubmed:18174009",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "3",
+      "klicove_slovo": "immun",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "18174009",
+        "tier": "B",
+        "rok": "2008",
+        "journal": "Mayo Clinic proceedings",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[B] PMID 24112928: „Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors…“",
+      "detail": "Drug and alcohol addiction is a debilitating disorder characterized by persistent drug-seeking behaviors despite negative physiological, medical, or social consequences. [Hledáno pod kritérium 7 — Sociální škody uživateli: práce, příjem, bydlení a vztahy, ale podle pravidla S4 patří věta sem, podle slova „addiction“.]",
+      "zdroj": "pubmed:24112928",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "addiction",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "24112928",
+        "tier": "B",
+        "rok": "2013",
+        "journal": "Handbook of clinical neurology",
+        "cisla": [],
+        "hledano_pod": "7"
+      }
+    },
+    {
+      "signal": "[B] PMID 35448887: „This review provides a brief overview of cocaine's prevalence and patterns of use, its physical-chemical…“",
+      "detail": "This review provides a brief overview of cocaine's prevalence and patterns of use, its physical-chemical properties and methods for analysis, pharmacokinetics, pharmacodynamics, and multi-level toxicity. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „prevalence“.]",
+      "zdroj": "pubmed:35448887",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "K1",
+      "klicove_slovo": "prevalence",
+      "dalsi_kandidati": [
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "35448887",
+        "tier": "B",
+        "rok": "2022",
+        "journal": "Toxins",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 18991962: „The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the…“",
+      "detail": "The benefits of such antibodies on drug pharmacodynamics will be influenced by both the quantitative and the qualitative properties of the antibodies.",
+      "zdroj": "pubmed:18991962",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "popis",
+      "klicove_slovo": "benefit",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "18991962",
+        "tier": "B",
+        "rok": "2008",
+        "journal": "Annals of the New York Academy of Sciences",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    },
+    {
+      "signal": "[B] PMID 22998988: „Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many…“",
+      "detail": "Cocaine is commonly abused by inhalation, nasal insufflation, and intravenous injection, resulting in many adverse effects that ensue from local anesthetic, vasoconstrictive, sympathomimetic, psychoactive, and prothrombotic mechanisms. [Hledáno pod Popis látky (volitelný), ale podle pravidla S4 patří věta sem, podle slova „insufflation“.]",
+      "zdroj": "pubmed:22998988",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "b",
+      "klicove_slovo": "insufflation",
+      "dalsi_kandidati": [
+        "K4",
+        "popis"
+      ],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "22998988",
+        "tier": "B",
+        "rok": "2012",
+        "journal": "Critical care clinics",
+        "cisla": [],
+        "hledano_pod": "popis"
+      }
+    }
+  ],
+  "extrakce_bez_vysledku": [
+    {
+      "druh": "kriterium",
+      "klic": "8",
+      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K3",
+      "nazev": "Substituční a tržní potenciál",
+      "duvod": "prohledáno 5 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    }
+  ]
+}

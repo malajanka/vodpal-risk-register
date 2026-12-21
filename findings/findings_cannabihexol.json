@@ -1,0 +1,1227 @@
+{
+  "substance_name": "Cannabihexol (THC-H, THCH)",
+  "iupac": "(6aR,10aR)-3-hexyl-6,6,9-trimethyl-6a,7,8,10a-tetrahydrobenzo[c]chromen-1-ol",
+  "synonyms": "THC-H, THCH, cannabihexol, tetrahydrocannabihexol",
+  "cas": "41367-91-3",
+  "formula": "C22H28O2",
+  "mw": "324.46 g/mol",
+  "chem_class": "Synthetic cannabinoid; homologue of delta-9-THC with 6-carbon (hexyl) alkyl side chain (vs. 5-carbon pentyl in THC)",
+  "pharmacology_label": "CB1/CB2 binding",
+  "pharmacology_value": "CB1 and CB2 cannabinoid receptor agonist. Specific Ki not yet published; higher CB1 affinity than delta-9-THC predicted from cannabinoid chain-length SAR. BBB: log BB +0.83 (pkCSM) — BBB penetrant. Very high lipophilicity (LogP ~5.9).",
+  "description": "Cannabihexol (THC-H) is a synthetic cannabinoid that is the C6 alkyl chain homologue of delta-9-THC. It appeared in European NPS markets approximately 2022-2023 and is now controlled in the Czech Republic (NV 11/2025 as THCH). No approved medical use. No published human clinical data. Correction: first isolated directly from cannabis in 2020 (trace, under 0.1% content); commercial product is synthesized at scale from hemp-derived CBD, not extracted from the plant.",
+  "pubmed_interp": "Cannabihexol has minimal dedicated published literature. Risk profile extrapolated from cannabinoid chain-length SAR: C5 (THC) < C6 (THC-H) < C7 (THC-P) in CB1 affinity series. No clinical or pharmacokinetic human studies identified.",
+  "reg_rows": [
+    [
+      "Czech Republic (NV 11/2025)",
+      "FOUND — THCH listed as controlled substance (zařazená psychoaktivní látka) in NV 11/2025 Sb.",
+      "found",
+      ""
+    ],
+    [
+      "EU (EUDA/EWS)",
+      "MANUAL CHECK — EUDA blocks automated access.",
+      "amber",
+      ""
+    ],
+    [
+      "WHO-ECDD",
+      "NOT FOUND — not reviewed by WHO Expert Committee on Drug Dependence.",
+      "ok",
+      ""
+    ],
+    [
+      "DEA (USA)",
+      "FOUND — covered by DEA Schedule I Tetrahydrocannabinols class provision.",
+      "found",
+      ""
+    ],
+    [
+      "FDA (USA)",
+      "NOT FOUND — no approved drug labels.",
+      "ok",
+      ""
+    ],
+    [
+      "EMA",
+      "NOT FOUND — not in EPAR or herbal medicines database.",
+      "ok",
+      ""
+    ],
+    [
+      "INCB",
+      "NOT FOUND — not in Green List or Yellow List.",
+      "ok",
+      ""
+    ]
+  ],
+  "risk_rows": [
+    [
+      "4",
+      "CB1 receptor potency (predicted)",
+      "Higher CB1 affinity than delta-9-THC predicted from C6 chain-length SAR; specific Ki not published.",
+      "pharmacology"
+    ],
+    [
+      "4",
+      "BBB penetration",
+      "pkCSM log BB +0.83 — BBB penetrant. CNS activity confirmed.",
+      "admet"
+    ],
+    [
+      "4",
+      "Very high lipophilicity",
+      "LogP ~5.9 (SwissADME consensus). Adipose accumulation and prolonged duration expected.",
+      "admet"
+    ],
+    [
+      "3",
+      "hERG II inhibition",
+      "pkCSM: Yes. Cardiac risk signal.",
+      "pkcsm"
+    ],
+    [
+      "3",
+      "CYP inhibition",
+      "CYP1A2, CYP2C19, CYP2C9, CYP3A4 inhibition (pkCSM). Drug interaction risk.",
+      "admet"
+    ],
+    [
+      "3",
+      "Respiratory toxicity",
+      "Predicted from cannabinoid class pharmacology; no specific in silico data.",
+      "pharmacology"
+    ],
+    [
+      "2",
+      "LD50 (acute, oral)",
+      "Not separately modelled from published data. Read-across from THC: GHS Class 4 expected.",
+      "protox"
+    ]
+  ],
+  "reassuring": [
+    "AMES mutagenicity: Negative (pkCSM).",
+    "PAINS and Brenk structural alerts: 0 (RDKit/SwissADME).",
+    "Not under UN international scheduling convention.",
+    "Low acute toxicity expected based on cannabinoid class (no mass-casualty events from THC analogues at typical doses)."
+  ],
+  "gap_rows": [
+    [
+      "CB1 Ki",
+      "No published CB1 binding affinity data for cannabihexol. Potency relative to THC is estimated only."
+    ],
+    [
+      "Human data",
+      "No published human pharmacokinetic, pharmacodynamic, or clinical studies."
+    ],
+    [
+      "User experience",
+      "No Erowid reports, PsychonautWiki stub. P1 required before any quantitative risk estimate."
+    ],
+    [
+      "ProTox-3 / pkCSM sidecars",
+      "JSON sidecars for in silico toxicity not available for this substance (docx only); quantitative endpoint data limited."
+    ]
+  ],
+  "rec_text": "Cannabihexol (THC-H) is a potent synthetic cannabinoid controlled in the Czech Republic and covered by DEA Schedule I. No human data exists. Advance to Tier 1: (a) CB1/CB2 binding assay (Ki); (b) structured user survey; (c) EUDA EWS manual review.",
+  "admet_rows": [
+    [
+      "Molecular formula / weight",
+      "C22H28O2  |  324.46 g/mol",
+      ""
+    ],
+    [
+      "LogP",
+      "5.91 (SwissADME consensus)",
+      "very high — adipose accumulation"
+    ],
+    [
+      "GI absorption",
+      "High (SwissADME); 92.1% (pkCSM)",
+      ""
+    ],
+    [
+      "BBB penetration",
+      "Yes (pkCSM log BB +0.83)",
+      "CNS penetrant"
+    ],
+    [
+      "Half-life (derived)",
+      "11.8 h (pkCSM)",
+      "long half-life"
+    ],
+    [
+      "CYP inhibitors",
+      "CYP1A2, 2C19, 2C9, 3A4 Yes (pkCSM)",
+      "drug interaction risk"
+    ],
+    [
+      "hERG II inhibition",
+      "Yes (pkCSM)",
+      "cardiac signal"
+    ],
+    [
+      "AMES mutagenicity",
+      "Negative (pkCSM)",
+      ""
+    ],
+    [
+      "Structural alerts",
+      "0 PAINS, 0 Brenk (SwissADME)",
+      "clean scaffold"
+    ]
+  ],
+  "moe_na": {
+    "reasoning": "No toxicological or pharmacological dose-response study of any kind exists for cannabihexol - not even a potency/efficacy study like THC-P's Citti 2019 tetrad data. CB1/CB2 binding affinity itself has never been directly measured (SAR-predicted only). There is no reference point, in either direction, to build a margin from. The only real anchor found this pass is that Delta9-THCH-acetate has been forensically identified in actual vape-cartridge products (GC-MS/LC-HRMS) - confirming real market exposure exists, just with no toxicological benchmark to compare it against."
+  },
+  "panel_matrix_sop14_archiv": {
+    "intro": null,
+    "rows": [
+      [
+        "Riziko předávkování (MoE / rozpětí expozice)",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No toxicological or pharmacological reference point exists at all - not even a potency study like THC-P's. Weakest evidentiary base of the four novel substances. See MOE section.",
+        "gap"
+      ],
+      [
+        "Riziko závislosti a kompulzivního užívání",
+        "?",
+        "3",
+        "2",
+        "NEEDS SYNTHESIS — checked 3 candidate abstract(s) under this criterion's mapped PubMed parameter(s); none contained a sentence specifically on-topic for this criterion (extraction is keyword-based, not full reading comprehension — a human reviewing the same abstracts may still find relevant content extraction missed). Literature exists, just not isolated here — see pubmed_cannabihexol.docx for the full abstract text. Not marked n.a.",
+        "needs_synthesis"
+      ],
+      [
+        "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+        "2",
+        "1",
+        "2",
+        "Upgraded from a pure data gap: no ProTox-3 sidecar still exists for this substance, but Deep-PK now provides directly-modelled Tier F data — AMES Safe (p=0.063, High Confidence), Carcinogenesis Safe (p=0.13, High Confidence). 3 PubMed results also exist under 'Chronická toxicita', unsynthesized. Single-tier, uncorroborated by a second QSAR tool (unlike THC-P's equivalent row, which has both pkCSM and ProTox-3) — genuinely the weakest \"1\" in this register, but no longer a pure gap. (This brings findings_cannabihexol.json back in sync with risk_register.html, which already carried this fix from the Deep-PK integration pass — findings_*.json is the source of truth and was missed then.)",
+        ""
+      ],
+      [
+        "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+        "3",
+        "1",
+        "2",
+        "hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition (pkCSM: yes) - genuine SwissADME/pkCSM data modelled directly on cannabihexol's own structure. Tier F, single-tier, no case reports or animal data of any kind identified.",
+        ""
+      ],
+      [
+        "Jiné nežádoucí účinky na zdraví (psychiatrická komorbidita)",
+        "?",
+        "3",
+        "2",
+        "NEEDS SYNTHESIS — no existing risk_row characterizes this criterion, but the pipeline's own PubMed search found real literature: 22 in 'Zdravotní škody'. Not a data gap — flagged for literature synthesis (see t1_literature_synthesis.py) rather than marked n.a. (S9 psychiatric-comorbidity-specific query found 0.)",
+        "needs_synthesis"
+      ],
+      [
+        "Riziko pro mladé / vývojová neurotoxicita",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No data. Data gap.",
+        "gap"
+      ],
+      [
+        "Riziko způsobu podání (injekce, kouření...)",
+        "3",
+        "3",
+        "2",
+        "Delta9-THCH-acetate has been identified via GC-MS/LC-HRMS in commercial e-cigarette cartridge products (Tier C-equivalent forensic identification) - vaping is a documented real route, carrying its own risk class (EVALI precedent).",
+        ""
+      ],
+      [
+        "Riziko adulterace / nestabilní složení",
+        "3",
+        "1",
+        "2",
+        "Broader (not cannabihexol-specific) forensic analyses of seized cannabinoid vape carts found pesticide contamination orders of magnitude above licensed-market limits - a real product-category signal, not confirmed for cannabihexol specifically.",
+        ""
+      ],
+      [
+        "Riziko pro okolí (nehody, násilí, sekundární infekce)",
+        "2",
+        "1",
+        "2",
+        "No tier present - absence read, not a confirmed finding.",
+        ""
+      ],
+      [
+        "Kriminogenní a sociální dopady",
+        "n.a.",
+        "n.a.",
+        "n.a.",
+        "No data. Data gap.",
+        "gap"
+      ],
+      [
+        "Poptávka po látce",
+        "?",
+        "3",
+        "2",
+        "NEEDS SYNTHESIS — no existing risk_row characterizes this criterion, but the pipeline's own PubMed search found real literature: 3 in 'Prevalence / poptávka'. Not a data gap — flagged for literature synthesis (see t1_literature_synthesis.py) rather than marked n.a.",
+        "needs_synthesis"
+      ],
+      [
+        "Nabídka látky",
+        "?",
+        "1",
+        "2",
+        "EVIDENCE EXTRACTED (no severity auto-scored — panel review required): 5 of 5 candidate abstracts had an on-topic sentence. Tiers represented: F. [F] PMID 39039910: \"A number of synthetic cannabinoids have been appearing in the recreational drug market for more than a decade.\" [F] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB), Δ9-tetrahydrocannabihexol (Δ9-THCH), and Δ9-tetrahydrocannabiphorol (Δ9-THCP) in unregulated products has raised questions about the impact of alkyl sidechain length not only on potency, but on metabolism. Δ9-THC homologs were metabolized in vitro with human liver microsomes, and multiple time points were collected.\" [F] PMID 40098275: \"Unambiguous identification of these cannabinoids will increase forensic toxicology reporting accuracy while navigating the changing landscape of cannabis regulation and product formulation.\" [F] PMID 39085059: \"In the future, there are concerns about the distribution of products containing new THC analogs.\" [F] PMID 38735004: \"Cultivation of industrial low-Δ9-tetrahydrocannabinol (Δ9-THC) hemp has created an oversupply of cannabidiol (CBD)-rich products.\"",
+        "evidence_extracted"
+      ],
+      [
+        "Nejistota evidence (inverzní skóre jistoty dat)",
+        "4",
+        "—",
+        "—",
+        "The weakest evidentiary base of any substance in this register: no measured receptor binding, no dose-response data of any kind, no case reports, and even the QSAR layer is read-across rather than directly modelled. 8 of the other 13 rows are pure gaps.",
+        "meta"
+      ],
+      [
+        "Potenciální přínosy / substituční efekt",
+        "?",
+        "1",
+        "2",
+        "No benefit evidence identified - absence, not disproof.",
+        ""
+      ]
+    ]
+  },
+  "hodnoceni_v4": {
+    "verze": "VODPAL kritéria v4 (schůzka 25. 11. 2026, listy Kritéria v4 a Pravidla v4; číslování kritérií 2 a 3 podle podkladu pro externí experty, 30. 11. 2026)",
+    "verze_datum": "2026-11-25",
+    "auto_generated": true,
+    "model_uzivatele": [
+      {
+        "model": {
+          "id": "nestanoven",
+          "nazev": "model nestanoven",
+          "forma": "čistá látka (polosyntetický kanabinoid)",
+          "cesta": "k doplnění",
+          "davka": "k doplnění",
+          "frekvence": "k doplnění",
+          "delka": "k doplnění",
+          "zdroj": "model nestanoven"
+        },
+        "nedoplnena_pole": [
+          "cesta",
+          "davka",
+          "frekvence",
+          "delka"
+        ],
+        "kriteria": [
+          {
+            "c": "1",
+            "nazev": "Akutní toxicita: selhání základních životních funkcí a závažné otravy",
+            "kratky": "Akutní toxicita a otravy",
+            "model": "nestanoven",
+            "stupen": "3",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "hERG II inhibition",
+                "detail": "pkCSM: Yes. Cardiac risk signal.",
+                "zdroj": "pkcsm",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "herg",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Respiratory toxicity",
+                "detail": "Predicted from cannabinoid class pharmacology; no specific in silico data.",
+                "zdroj": "pharmacology",
+                "stupen_signalu": "3",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "read_across",
+                  "in_silico"
+                ],
+                "typy_evidence": [
+                  "neklinicka",
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "respiratory tox",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "LD50 (acute, oral)",
+                "detail": "Not separately modelled from published data. Read-across from THC: GHS Class 4 expected.",
+                "zdroj": "protox",
+                "stupen_signalu": "2",
+                "povaha": "riziko",
+                "podtypy_evidence": [
+                  "in_silico",
+                  "read_across"
+                ],
+                "typy_evidence": [
+                  "neklinicka",
+                  "neklinicka"
+                ],
+                "cil": "1",
+                "klicove_slovo": "ld50",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Low acute toxicity expected based on cannabinoid class (no mass-casualty events ",
+                "detail": "Low acute toxicity expected based on cannabinoid class (no mass-casualty events from THC analogues at typical doses).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "acute toxicity",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "No toxicological or pharmacological reference point exists at all - not even a potency…",
+                "detail": "No toxicological or pharmacological reference point exists at all - not even a potency study like THC-P's. Weakest evidentiary base of the four novel substances. See MOE section.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": null,
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "1",
+                "klicove_slovo": "moe",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Riziko předávkování (MoE / rozpětí expozice)",
+                  "stary_stupen": "n.a.",
+                  "prenesen": false,
+                  "pozn": "Stejný předmět; v4 kritérium 1 navíc výslovně pokrývá nefatální otravy."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition (pkCSM: yes) - genuine…",
+                "cil": "a",
+                "klicove_slovo": "cyp1a2"
+              }
+            ],
+            "oznaceni_S2": "Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o odvození z chemické třídy nebo z podobných látek (read-across) a o predikce in silico.",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (3 položky), proto je označený „?“; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition…“ → kritérium a. Zjištění: hERG II inhibition (závažnost 3) — predikce in silico; Respiratory toxicity (závažnost 3) — odvození z podobných látek nebo chemické třídy (read-across), predikce in silico; LD50 (acute, oral) (závažnost 2) — predikce in silico, odvození z podobných látek nebo chemické třídy (read-across); Low acute toxicity expected based on cannabinoid class (no mass-casualty events  — typ evidence k určení [uklidňující zjištění]; No toxicological or pharmacological reference point exists at all - not even a potency… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Riziko předávkování (MoE / rozpětí expozice)“]. Označení podle pravidla S2: hodnocení se u tohoto kritéria opírá o odvození z chemické třídy nebo z podobných látek (read-across) a o predikce in silico."
+          },
+          {
+            "c": "2",
+            "nazev": "Genotoxicita, karcinogenita a reprodukční toxicita",
+            "kratky": "Genotoxicita a karcinogenita",
+            "model": "nestanoven",
+            "stupen": "2",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "AMES mutagenicity: Negative (pkCSM).",
+                "detail": "AMES mutagenicity: Negative (pkCSM).",
+                "zdroj": "pubmed_review",
+                "stupen_signalu": null,
+                "povaha": "uklidnujici",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "mutagen",
+                "dalsi_kandidati": [],
+                "pasmo": null
+              },
+              {
+                "signal": "Upgraded from a pure data gap: no ProTox-3 sidecar still exists for this substance, but…",
+                "detail": "Upgraded from a pure data gap: no ProTox-3 sidecar still exists for this substance, but Deep-PK now provides directly-modelled Tier F data — AMES Safe (p=0.063, High Confidence), Carcinogenesis Safe (p=0.13, High Confidence). 3 PubMed results also exist under 'Chronická toxicita', unsynthesized.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "carcinogen",
+                "dalsi_kandidati": [
+                  "3"
+                ],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              },
+              {
+                "signal": "Single-tier, uncorroborated by a second QSAR tool (unlike THC-P's equivalent row, which…",
+                "detail": "Single-tier, uncorroborated by a second QSAR tool (unlike THC-P's equivalent row, which has both pkCSM and ProTox-3) — genuinely the weakest \"1\" in this register, but no longer a pure gap.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              },
+              {
+                "signal": "(This brings findings_cannabihexol.json back in sync with risk_register.html, which…",
+                "detail": "(This brings findings_cannabihexol.json back in sync with risk_register.html, which already carried this fix from the Deep-PK integration pass — findings_*.json is the source of truth and was missed then.)",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "2",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "2",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Genotoxicita (mutagenita, karcinogenita, teratogenita)",
+                  "stary_stupen": "2",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá poruchy plodnosti a nízkou porodní hmotnost."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (3 položky), proto je označený „?“. Zjištění: AMES mutagenicity: Negative (pkCSM). — typ evidence k určení [uklidňující zjištění]; Upgraded from a pure data gap: no ProTox-3 sidecar still exists for this substance, but… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; Single-tier, uncorroborated by a second QSAR tool (unlike THC-P's equivalent row, which… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]; (This brings findings_cannabihexol.json back in sync with risk_register.html, which… (závažnost 2) — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Genotoxicita (mutagenita, karcinogenita, teratogenita)“]."
+          },
+          {
+            "c": "3",
+            "nazev": "Jiná orgánová toxicita a biologická aktivita",
+            "kratky": "Jiná orgánová toxicita",
+            "model": "nestanoven",
+            "stupen": "3",
+            "znacka": "?",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": "neklinicka",
+            "polozky": [
+              {
+                "signal": "Tier F, single-tier, no case reports or animal data of any kind identified.",
+                "detail": "Tier F, single-tier, no case reports or animal data of any kind identified.",
+                "zdroj": "panel_matrix (ručně ověřeno)",
+                "stupen_signalu": "3",
+                "povaha": "sop14",
+                "podtypy_evidence": [
+                  "zvirata"
+                ],
+                "typy_evidence": [
+                  "neklinicka"
+                ],
+                "cil": "3",
+                "klicove_slovo": "převod starého řádku",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "prevod": {
+                  "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+                  "stary_stupen": "3",
+                  "prenesen": true,
+                  "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [
+              {
+                "signal": "Upgraded from a pure data gap: no ProTox-3 sidecar still exists for this substance, but…",
+                "cil": "2",
+                "klicove_slovo": "carcinogen"
+              }
+            ],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "návrh",
+            "zduvodneni": "Evidence u lidí ke kritériu není; stupeň stojí na neklinické evidenci (1 položka), proto je označený „?“; na toto kritérium si dělala nárok ještě další evidence, která podle pravidla S4 skončila jinde: „Upgraded from a pure data gap: no ProTox-3 sidecar still…“ → kritérium 2. Zjištění: Tier F, single-tier, no case reports or animal data of any kind identified. (závažnost 3) — studie na zvířatech [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“]."
+          },
+          {
+            "c": "4",
+            "nazev": "Závislostní potenciál a odvykací syndrom",
+            "kratky": "Závislost a odvykání",
+            "model": "nestanoven",
+            "stupen": null,
+            "znacka": "",
+            "jistota": 2,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [
+              {
+                "signal": "[F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“",
+                "detail": "As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1 cannabinoid receptor with a β-arrestin2 recruitment bioassay (picomolar-micromolar concentrations).",
+                "zdroj": "pubmed:38735004",
+                "stupen_signalu": null,
+                "povaha": "extrakce",
+                "podtypy_evidence": [
+                  "neurceno"
+                ],
+                "typy_evidence": [
+                  "neurceno"
+                ],
+                "cil": "4",
+                "klicove_slovo": "hledáno pod parametry tohoto místa",
+                "dalsi_kandidati": [],
+                "pasmo": null,
+                "extrakce": {
+                  "pmid": "38735004",
+                  "tier": "F",
+                  "rok": "2024",
+                  "journal": "Archives of toxicology",
+                  "cisla": [],
+                  "hledano_pod": "4"
+                }
+              }
+            ],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": null,
+            "stav": "k posouzení",
+            "zduvodneni": "Evidence ke kritériu existuje, ale žádná položka nenese závažnost, ze které by šel stupeň odvodit. Všechna zjištění u tohoto kritéria jsou věty vytažené z abstraktů podle klíčových slov, ne podle smyslu, a nikdo je nevážil — číst je jako materiál k posouzení, ne jako hodnocení. Zjištění: [F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“ — typ evidence k určení [věta vytažená z abstraktu, závažnost neurčena]."
+          },
+          {
+            "c": "5",
+            "nazev": "Akutní psychiatrická toxicita",
+            "kratky": "Akutní psychiatrická toxicita",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "studie neexistuje",
+              "detail": "Vlastní rešerše pipeline nenašla k parametrům Psychiatric comorbidity / dual diagnosis žádný výsledek."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Psychiatric comorbidity / dual diagnosis žádný výsledek. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "6",
+            "nazev": "Chronické poruchy duševního zdraví a kognice",
+            "kratky": "Chronické duševní zdraví a kognice",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "nebyla dohledána",
+              "detail": "Rešerše pipeline našla k parametrům Zdravotní škody, Psychiatric comorbidity / dual diagnosis 22 výsledků, ale žádný z nich není ve zjištěních zpracovaný."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Zdravotní škody, Psychiatric comorbidity / dual diagnosis 22 výsledků, ale žádný z nich není ve zjištěních zpracovaný. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "7",
+            "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+            "kratky": "Sociální škody uživateli",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "studie neexistuje",
+              "detail": "Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "8",
+            "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+            "kratky": "Blízcí a děti",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "studie neexistuje",
+              "detail": "Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "9",
+            "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+            "kratky": "Násilí a kriminalita pod vlivem",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "studie neexistuje",
+              "detail": "Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek. Podle pravidla S3 se nezapisuje nulové riziko."
+          },
+          {
+            "c": "10",
+            "nazev": "Nehody: doprava, práce, obsluha zařízení",
+            "kratky": "Nehody",
+            "model": "nestanoven",
+            "stupen": "nedostatek dat",
+            "znacka": "",
+            "jistota": null,
+            "rozliseni_modelu": "",
+            "opora_typ": null,
+            "polozky": [],
+            "polozky_jine_pasmo": [],
+            "prirazeno_jinam": [],
+            "oznaceni_S2": "",
+            "nedostatek_dat": {
+              "duvod": "studie neexistuje",
+              "detail": "Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek."
+            },
+            "stav": "nedostatek dat",
+            "zduvodneni": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Sociální škody žádný výsledek. Podle pravidla S3 se nezapisuje nulové riziko."
+          }
+        ]
+      }
+    ],
+    "modifikatory": {
+      "a": {
+        "nazev": "Interakce a kombinované užívání",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "CYP inhibition",
+            "detail": "CYP1A2, CYP2C19, CYP2C9, CYP3A4 inhibition (pkCSM). Drug interaction risk.",
+            "zdroj": "admet",
+            "stupen_signalu": "3",
+            "povaha": "riziko",
+            "podtypy_evidence": [
+              "in_silico"
+            ],
+            "typy_evidence": [
+              "neklinicka"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp inhibit",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition (pkCSM: yes) - genuine…",
+            "detail": "hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition (pkCSM: yes) - genuine SwissADME/pkCSM data modelled directly on cannabihexol's own structure.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "a",
+            "klicove_slovo": "cyp1a2",
+            "dalsi_kandidati": [
+              "1"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Stejný předmět; v4 přibírá alergenitu, imunitu, hormonální aktivitu a vývojovou neurotoxicitu."
+            }
+          }
+        ],
+        "popis": "Zjištění: CYP inhibition (závažnost 3) — predikce in silico; hERG II inhibition and CYP1A2/2C19/2C9/3A4 inhibition (pkCSM: yes) - genuine… — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Jiné toxické účinky (neuro-, hepato-, kardiotoxicita)“].",
+        "chybi_povinna_data": false
+      },
+      "b": {
+        "nazev": "Rizika způsobu užívání: cesta podání, příměsi a nestabilní složení, přenos infekcí",
+        "druh": "modifikátor",
+        "polozky": [
+          {
+            "signal": "Delta9-THCH-acetate has been identified via GC-MS/LC-HRMS in commercial e-cigarette…",
+            "detail": "Delta9-THCH-acetate has been identified via GC-MS/LC-HRMS in commercial e-cigarette cartridge products (Tier C-equivalent forensic identification) - vaping is a documented real route, carrying its own risk class (EVALI precedent).",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "registry"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "vaping",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko způsobu podání (injekce, kouření...)",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 modifikátor, zapisuje se slovně u kritérií 1 a 3, neskóruje se."
+            }
+          },
+          {
+            "signal": "Broader (not cannabihexol-specific) forensic analyses of seized cannabinoid vape carts…",
+            "detail": "Broader (not cannabihexol-specific) forensic analyses of seized cannabinoid vape carts found pesticide contamination orders of magnitude above licensed-market limits - a real product-category signal, not confirmed for cannabihexol specifically.",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "registry"
+            ],
+            "typy_evidence": [
+              "lide"
+            ],
+            "cil": "b",
+            "klicove_slovo": "contaminat",
+            "dalsi_kandidati": [],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Riziko adulterace / nestabilní složení",
+              "stary_stupen": "3",
+              "prenesen": false,
+              "pozn": "Ve v4 součást modifikátoru b, neskóruje se."
+            }
+          }
+        ],
+        "popis": "Zjištění: Delta9-THCH-acetate has been identified via GC-MS/LC-HRMS in commercial e-cigarette… — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko způsobu podání (injekce, kouření...)“]; Broader (not cannabihexol-specific) forensic analyses of seized cannabinoid vape carts… — rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Riziko adulterace / nestabilní složení“].",
+        "chybi_povinna_data": false
+      }
+    },
+    "kontext": {
+      "K1": {
+        "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Prevalence / poptávka 3 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K2": {
+        "nazev": "Nabídka a trh: dostupnost, legální režim, výroba, organizovaný zločin a kriminalita spojená s trhem",
+        "druh": "kontext",
+        "polozky": [
+          {
+            "signal": "Not under UN international scheduling convention.",
+            "detail": "Not under UN international scheduling convention.",
+            "zdroj": "pubmed_review",
+            "stupen_signalu": null,
+            "povaha": "uklidnujici",
+            "podtypy_evidence": [
+              "neurceno"
+            ],
+            "typy_evidence": [
+              "neurceno"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "scheduling",
+            "dalsi_kandidati": [],
+            "pasmo": null
+          },
+          {
+            "signal": "[F] PMID 39039910: \"A number of synthetic cannabinoids have been appearing in the…",
+            "detail": "[F] PMID 39039910: \"A number of synthetic cannabinoids have been appearing in the recreational drug market for more than a decade.\" [F] PMID 42286420: \"Increasing availability of delta-9-tetrahydrocannabinol (Δ9-THC) analogs including Δ9-tetrahydrocannabutol (Δ9-THCB), Δ9-tetrahydrocannabihexol (Δ9-THCH), and Δ9-tetrahydrocannabiphorol (Δ9-THCP) in unregulated products has raised questions about the impact of alkyl sidechain length not only on potency, but on metabolism. Δ9-THC homologs were metabolized in vitro with human liver microsomes, and multiple time points were collected.\" [F] PMID 40098275: \"Unambiguous identification of these cannabinoids will increase forensic toxicology reporting accuracy while navigating the changing landscape of cannabis regulation and product formulation.\" [F] PMID 39085059: \"In the future, there are concerns about the distribution of products containing new THC analogs.\" [F] PMID 38735004: \"Cultivation of industrial low-Δ9-tetrahydrocannabinol (Δ9-THC) hemp has created an oversupply of cannabidiol (CBD)-rich products.\"",
+            "zdroj": "panel_matrix (ručně ověřeno)",
+            "stupen_signalu": null,
+            "povaha": "sop14",
+            "podtypy_evidence": [
+              "in_vitro",
+              "registry"
+            ],
+            "typy_evidence": [
+              "neklinicka",
+              "lide"
+            ],
+            "cil": "K2",
+            "klicove_slovo": "drug market",
+            "dalsi_kandidati": [
+              "popis"
+            ],
+            "pasmo": null,
+            "prevod": {
+              "stary_radek": "Nabídka látky",
+              "stary_stupen": "?",
+              "prenesen": false,
+              "pozn": "Ve v4 kontext, popisuje se, neskóruje."
+            }
+          }
+        ],
+        "popis": "Zjištění: Not under UN international scheduling convention. — typ evidence k určení [uklidňující zjištění]; [F] PMID 39039910: \"A number of synthetic cannabinoids have been appearing in the… — test in vitro, rutinní statistiky a registry [převedeno ze staré Přílohy C, řádek „Nabídka látky“].",
+        "chybi_povinna_data": false
+      },
+      "K3": {
+        "nazev": "Substituční a tržní potenciál",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Market evolution — concentrated / adulterated products 3 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K4": {
+        "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: nebyla dohledána. Rešerše pipeline našla k parametrům Legitimní využití látky, Self-medication / perceived-benefit motive 5 výsledků, ale žádný z nich není ve zjištěních zpracovaný.",
+        "chybi_povinna_data": false
+      },
+      "K5": {
+        "nazev": "Mezinárodní rámec: zahraniční právní status a hodnocení WHO a EUDA",
+        "druh": "kontext",
+        "polozky": [],
+        "popis": "nedostatek dat: studie neexistuje. Vlastní rešerše pipeline nenašla k parametrům Mezinárodní status žádný výsledek.",
+        "chybi_povinna_data": false
+      }
+    },
+    "popis_latky": {
+      "nazev": "Popis látky (volitelný)",
+      "druh": "popis látky",
+      "polozky": [
+        {
+          "signal": "CB1 receptor potency (predicted)",
+          "detail": "Higher CB1 affinity than delta-9-THC predicted from C6 chain-length SAR; specific Ki not published.",
+          "zdroj": "pharmacology",
+          "stupen_signalu": "4",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "read_across"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "ki ",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "BBB penetration",
+          "detail": "pkCSM log BB +0.83 — BBB penetrant. CNS activity confirmed.",
+          "zdroj": "admet",
+          "stupen_signalu": "4",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "in_silico"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "bbb",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "Very high lipophilicity",
+          "detail": "LogP ~5.9 (SwissADME consensus). Adipose accumulation and prolonged duration expected.",
+          "zdroj": "admet",
+          "stupen_signalu": "4",
+          "povaha": "riziko",
+          "podtypy_evidence": [
+            "in_silico"
+          ],
+          "typy_evidence": [
+            "neklinicka"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "accumulation",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "CB1 Ki",
+          "detail": "No published CB1 binding affinity data for cannabihexol. Potency relative to THC is estimated only.",
+          "zdroj": "",
+          "stupen_signalu": null,
+          "povaha": "mezera",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "binding affinity",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "Human data",
+          "detail": "No published human pharmacokinetic, pharmacodynamic, or clinical studies.",
+          "zdroj": "",
+          "stupen_signalu": null,
+          "povaha": "mezera",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "pharmacokinetic",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "User experience",
+          "detail": "No Erowid reports, PsychonautWiki stub. P1 required before any quantitative risk estimate.",
+          "zdroj": "",
+          "stupen_signalu": null,
+          "povaha": "mezera",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "ki ",
+          "dalsi_kandidati": [],
+          "pasmo": null
+        },
+        {
+          "signal": "No benefit evidence identified - absence, not disproof.",
+          "detail": "No benefit evidence identified - absence, not disproof.",
+          "zdroj": "panel_matrix (ručně ověřeno)",
+          "stupen_signalu": null,
+          "povaha": "sop14",
+          "podtypy_evidence": [
+            "neurceno"
+          ],
+          "typy_evidence": [
+            "neurceno"
+          ],
+          "cil": "popis",
+          "klicove_slovo": "benefit",
+          "dalsi_kandidati": [],
+          "pasmo": null,
+          "prevod": {
+            "stary_radek": "Potenciální přínosy / substituční efekt",
+            "stary_stupen": "?",
+            "prenesen": false,
+            "pozn": "Ve v4 se přínosy neskórují: substituční potenciál → K3, legitimní využití → K4, přínosy uživateli a společnosti → popis látky, bez škály."
+          }
+        }
+      ],
+      "popis": "Zjištění: CB1 receptor potency (predicted) (závažnost 4) — odvození z podobných látek nebo chemické třídy (read-across); BBB penetration (závažnost 4) — predikce in silico; Very high lipophilicity (závažnost 4) — predikce in silico; CB1 Ki — typ evidence k určení [datová mezera]; Human data — typ evidence k určení [datová mezera]; User experience — typ evidence k určení [datová mezera]; No benefit evidence identified - absence, not disproof. — typ evidence k určení [převedeno ze staré Přílohy C, řádek „Potenciální přínosy / substituční efekt“].",
+      "chybi_povinna_data": false
+    },
+    "odvozene_produkty": {
+      "pocet": 0,
+      "pozn": "",
+      "zjisteni": []
+    },
+    "nezarazeno": [
+      {
+        "signal": "PAINS and Brenk structural alerts: 0 (RDKit/SwissADME).",
+        "detail": "PAINS and Brenk structural alerts: 0 (RDKit/SwissADME).",
+        "zdroj": "pubmed_review",
+        "stupen_signalu": null,
+        "povaha": "uklidnujici",
+        "podtypy_evidence": [
+          "neurceno"
+        ],
+        "typy_evidence": [
+          "neurceno"
+        ],
+        "cil": null,
+        "klicove_slovo": "",
+        "dalsi_kandidati": [],
+        "pasmo": null
+      },
+      {
+        "signal": "ProTox-3 / pkCSM sidecars",
+        "detail": "JSON sidecars for in silico toxicity not available for this substance (docx only); quantitative endpoint data limited.",
+        "zdroj": "",
+        "stupen_signalu": null,
+        "povaha": "mezera",
+        "podtypy_evidence": [
+          "in_silico"
+        ],
+        "typy_evidence": [
+          "neklinicka"
+        ],
+        "cil": null,
+        "klicove_slovo": "",
+        "dalsi_kandidati": [],
+        "pasmo": null
+      }
+    ],
+    "vynechane_vety_o_stavu_pipeline": 10,
+    "stav_potvrzeni": {
+      "S1": "k potvrzení VM a JM",
+      "S2": "k potvrzení VM a JM",
+      "S5": "k potvrzení VM a JM",
+      "4": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "5": "k potvrzení VM (panické a disociativní stavy, akutní suicidalita)",
+      "6": "ukazatele ze studií na zvířatech k potvrzení VM",
+      "10": "otázka pro externí experty: oddělovat 9 a 10 podle úmyslu, nebo sloučit"
+    },
+    "auto_note": "Strojový návrh podle kritérií VODPAL v4 (schůzka 25. 11. 2026), sestavený z dat, která pipeline už má (risk_rows, uklidňující zjištění, datové mezery, výsledky rešerše PubMed). Stupně jsou NÁVRH ke kontrole, ne hodnocení. Modifikátory a, b a kontext K1–K5 se podle v4 neskórují; přínosy nemají stupeň. U kritérií, kde v4 čeká expertní odhad, stupeň nedoplňujeme. Pravidla S1, S2 a S5 a kritérium 5 jsou v pracovní tabulce zatím označené k potvrzení."
+  },
+  "extrahovana_evidence": [
+    {
+      "signal": "[F] PMID 38735004: „As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1…“",
+      "detail": "As a proxy for the abuse potential of these compounds, we assessed their potential to activate the CB1 cannabinoid receptor with a β-arrestin2 recruitment bioassay (picomolar-micromolar concentrations).",
+      "zdroj": "pubmed:38735004",
+      "stupen_signalu": null,
+      "povaha": "extrakce",
+      "podtypy_evidence": [
+        "neurceno"
+      ],
+      "typy_evidence": [
+        "neurceno"
+      ],
+      "cil": "4",
+      "klicove_slovo": "hledáno pod parametry tohoto místa",
+      "dalsi_kandidati": [],
+      "pasmo": null,
+      "extrakce": {
+        "pmid": "38735004",
+        "tier": "F",
+        "rok": "2024",
+        "journal": "Archives of toxicology",
+        "cisla": [],
+        "hledano_pod": "4"
+      }
+    }
+  ],
+  "extrakce_bez_vysledku": [
+    {
+      "druh": "kriterium",
+      "klic": "5",
+      "nazev": "Akutní psychiatrická toxicita",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "6",
+      "nazev": "Chronické poruchy duševního zdraví a kognice",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "7",
+      "nazev": "Sociální škody uživateli: práce, příjem, bydlení a vztahy",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "8",
+      "nazev": "Dopady na blízké a děti: rodina a zanedbání péče",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "9",
+      "nazev": "Násilí, kriminalita a narušení veřejného pořádku pod vlivem",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kriterium",
+      "klic": "10",
+      "nazev": "Nehody: doprava, práce, obsluha zařízení",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K1",
+      "nazev": "Poptávka: prevalence, rozsah a vzorce užívání",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K3",
+      "nazev": "Substituční a tržní potenciál",
+      "duvod": "prohledáno 2 abstraktů, žádný neobsahoval větu k tomuto místu; vytahování jde po klíčových slovech, ne po smyslu, takže člověk nad týmiž abstrakty může relevantní obsah najít"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K4",
+      "nazev": "Legitimní využití, existující i potenciální: léčivo, potravina, průmysl, výzkum",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    },
+    {
+      "druh": "kontext",
+      "klic": "K5",
+      "nazev": "Mezinárodní rámec: zahraniční právní status a hodnocení WHO a EUDA",
+      "duvod": "rešerše pipeline k mapovaným parametrům nic nevrátila"
+    }
+  ]
+}
