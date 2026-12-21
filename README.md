@@ -6,7 +6,7 @@ podkladu pro externí experty, potvrzeno 30. 11. 2026).
 
 ## Obsah
 
-- `risk_register.html` — samotný artefakt, stačí otevřít v prohlížeči. Jedna
+- `index.html` — samotný artefakt, stačí otevřít v prohlížeči. Jedna
   karta na látku, uvnitř hodnocení podle deseti skórovaných kritérií v4 po
   modelových uživatelích, modifikátory, kontext a popis látky.
 - `findings/` — strojové podklady (`findings_<látka>.json`) pro každou látku:
